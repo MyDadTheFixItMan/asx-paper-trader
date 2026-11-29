@@ -159,19 +159,81 @@
  ],
  "day": {
   "date": "2026-11-30",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9319.39,
   "universe_size": 246,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "KLS",
+    "rvol": 9.43,
+    "or_high": 4.15500020980835,
+    "or_low": 4.119999885559082,
+    "or_open": 4.130000114440918,
+    "or_close": 4.15500020980835,
+    "atr": 0.1107,
+    "gap_pct": 0.0,
+    "news": null
+   },
+   {
+    "sym": "NAN",
+    "rvol": 8.28,
+    "or_high": 3.0199999809265137,
+    "or_low": 2.990000009536743,
+    "or_open": 2.990000009536743,
+    "or_close": 3.0,
+    "atr": 0.0796,
+    "gap_pct": 0.34,
+    "news": null
+   },
+   {
+    "sym": "MP1",
+    "rvol": 8.27,
+    "or_high": 15.119999885559082,
+    "or_low": 14.609999656677246,
+    "or_open": 14.649999618530273,
+    "or_close": 15.0600004196167,
+    "atr": 1.1964,
+    "gap_pct": 0.96,
+    "news": {
+     "category": "Acquisition / sale",
+     "headline": "Aryaka Networks Acquisition",
+     "time": "2026-11-30T08:26:33+11:00"
+    }
+   },
+   {
+    "sym": "GLF",
+    "rvol": 5.14,
+    "or_high": 4.079999923706055,
+    "or_low": 4.019999980926514,
+    "or_open": 4.019999980926514,
+    "or_close": 4.070000171661377,
+    "atr": 0.1132,
+    "gap_pct": 1.26,
+    "news": null
+   },
+   {
+    "sym": "CLW",
+    "rvol": 3.84,
+    "or_high": 3.5850000381469727,
+    "or_low": 3.559999942779541,
+    "or_open": 3.569999933242798,
+    "or_close": 3.5799999237060547,
+    "atr": 0.0564,
+    "gap_pct": -0.0,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.55,
+  "last_ts": "2026-11-30T10:05:00+11:00",
   "log": [
    "09:15 Read 75 price-sensitive ASX announcements; 3 are for shares the bot can trade.",
-   "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters."
+   "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
+   "Stocks in play: KLS (9.43x), NAN (8.28x), MP1 (8.27x, news: Acquisition / sale), GLF (5.14x), CLW (3.84x)",
+   "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "DVP": {
@@ -206,10 +268,44 @@
     "Acquisition / sale"
    ]
   },
-  "news_refreshed": true
+  "news_refreshed": true,
+  "tracks": {
+   "MP1": {
+    "pv": 8183288.448812485,
+    "v": 547648.0,
+    "low": 14.609999656677246,
+    "vwap": 14.942606288733794
+   },
+   "CLW": {
+    "pv": 197378.81826225916,
+    "v": 55216.0,
+    "low": 3.559999942779541,
+    "vwap": 3.574667093999188
+   },
+   "GLF": {
+    "pv": 93230.25094477335,
+    "v": 23006.0,
+    "low": 4.019999980926514,
+    "vwap": 4.052432015333971
+   },
+   "NAN": {
+    "pv": 176277.64648008347,
+    "v": 58694.0,
+    "low": 2.990000009536743,
+    "vwap": 3.003333330154419
+   },
+   "KLS": {
+    "pv": 81545.4896903038,
+    "v": 19725.0,
+    "low": 4.119999885559082,
+    "vwap": 4.1341186154780125
+   }
+  },
+  "news_checked_at": "2026-11-30T10:30:05.581713+11:00",
+  "news_today": []
  },
- "status": "Building the opening range (prices are ~20 min delayed)",
- "last_run": "2026-11-30T10:25:06.461918+11:00",
+ "status": "Watching 5 stocks in play for breakouts",
+ "last_run": "2026-11-30T10:30:05.581713+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
