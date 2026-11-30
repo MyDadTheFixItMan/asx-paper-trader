@@ -862,5 +862,29 @@
   "news_headline": null,
   "setup": "orb",
   "reason": "Stop loss"
+ },
+ {
+  "id": 39,
+  "date": "2026-11-30",
+  "sym": "KLS",
+  "qty": 467,
+  "entry_time": "2026-11-30T10:30:00+11:00",
+  "entry_price": 4.2,
+  "exit_time": "2026-11-30T15:50:00+11:00",
+  "exit_price": 4.18,
+  "initial_stop": 4.14,
+  "fees": 10.0,
+  "gross": -9.34,
+  "net": -19.34,
+  "pct": -0.99,
+  "r": -0.33,
+  "rvol": 9.43,
+  "gap_pct": 0.0,
+  "stop_pct": 1.43,
+  "market_pct": 0.55,
+  "news_cat": null,
+  "news_headline": null,
+  "setup": "orb",
+  "reason": "End of day exit"
  }
 ]
