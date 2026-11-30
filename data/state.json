@@ -166,121 +166,51 @@
   }
  ],
  "day": {
-  "date": "2026-11-30",
-  "phase": "closed",
-  "start_equity": 9319.39,
-  "universe_size": 246,
-  "watchlist": [
-   {
-    "sym": "KLS",
-    "rvol": 9.43,
-    "or_high": 4.15500020980835,
-    "or_low": 4.119999885559082,
-    "or_open": 4.130000114440918,
-    "or_close": 4.15500020980835,
-    "atr": 0.1107,
-    "gap_pct": 0.0,
-    "news": null
-   },
-   {
-    "sym": "NAN",
-    "rvol": 8.28,
-    "or_high": 3.0199999809265137,
-    "or_low": 2.990000009536743,
-    "or_open": 2.990000009536743,
-    "or_close": 3.0,
-    "atr": 0.0796,
-    "gap_pct": 0.34,
-    "news": null
-   },
-   {
-    "sym": "MP1",
-    "rvol": 8.27,
-    "or_high": 15.119999885559082,
-    "or_low": 14.609999656677246,
-    "or_open": 14.649999618530273,
-    "or_close": 15.0600004196167,
-    "atr": 1.1964,
-    "gap_pct": 0.96,
-    "news": {
-     "category": "Acquisition / sale",
-     "headline": "Aryaka Networks Acquisition",
-     "time": "2026-11-30T08:26:33+11:00"
-    }
-   },
-   {
-    "sym": "GLF",
-    "rvol": 5.14,
-    "or_high": 4.079999923706055,
-    "or_low": 4.019999980926514,
-    "or_open": 4.019999980926514,
-    "or_close": 4.070000171661377,
-    "atr": 0.1132,
-    "gap_pct": 1.26,
-    "news": null
-   },
-   {
-    "sym": "CLW",
-    "rvol": 3.84,
-    "or_high": 3.5850000381469727,
-    "or_low": 3.559999942779541,
-    "or_open": 3.569999933242798,
-    "or_close": 3.5799999237060547,
-    "atr": 0.0564,
-    "gap_pct": -0.0,
-    "news": null
-   }
-  ],
-  "entered": [
-   "KLS",
-   "NAN",
-   "CLW"
-  ],
-  "realized": -103.99,
-  "losses_in_row": 3,
+  "date": "2026-12-01",
+  "phase": "waiting_open",
+  "start_equity": 9215.4,
+  "universe_size": 244,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.55,
-  "last_ts": "2026-11-30T15:50:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:15 Read 75 price-sensitive ASX announcements; 3 are for shares the bot can trade.",
-   "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
-   "Stocks in play: KLS (9.43x), NAN (8.28x), MP1 (8.27x, news: Acquisition / sale), GLF (5.14x), CLW (3.84x)",
-   "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
-   "10:30 BUY 467 KLS @ $4.200, stop $4.140 (breakout above $4.155)",
-   "10:30 BUY 653 NAN @ $3.040, stop $3.000 (breakout above $3.020)",
-   "10:30 BUY 640 CLW @ $3.610, stop $3.570 (breakout above $3.585)",
-   "11:30 Hourly news check: 9 new price-sensitive announcements, 2 for shares the bot trades.",
-   "11:15 SELL 653 NAN @ $2.990 (Stop loss) net $-42.65",
-   "11:55 SELL 640 CLW @ $3.560 (Stop loss) net $-42.00",
-   "12:35 Hourly news check: 4 new price-sensitive announcements, 0 for shares the bot trades.",
-   "13:40 Hourly news check: 1 new price-sensitive announcements, 1 for shares the bot trades.",
-   "14:45 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:50 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:50 SELL 467 KLS @ $4.180 (End of day exit) net $-19.34",
-   "15:50 Day closed. Equity $9,215.40 (-103.99).",
-   "16:15 Daily review done. See 'Learning from losses' on the dashboard.",
-   "16:15 News review done: today's announcements and price reactions recorded."
+   "09:17 Read 70 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
+   "09:17 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters."
   ],
   "news": {
-   "DVP": {
-    "category": "Management change",
-    "headline": "Appointment of Chief Executive Officer",
-    "time": "2026-11-30T08:20:47+11:00"
-   },
-   "MP1": {
-    "category": "Acquisition / sale",
-    "headline": "Aryaka Networks Acquisition",
-    "time": "2026-11-30T08:26:33+11:00"
-   },
-   "SMR": {
-    "category": "Acquisition / sale",
-    "headline": "Completion of Moranbah South transaction",
-    "time": "2026-11-30T08:43:18+11:00"
-   },
-   "CDA": {
+   "MGH": {
     "category": "Results",
-    "headline": "Trading Update",
-    "time": "2026-11-30T09:40:03+11:00"
+    "headline": "Aerotropolis & Corporate Update including earnings guidance",
+    "time": "2026-11-30T10:42:23+11:00"
+   },
+   "KCN": {
+    "category": "Management change",
+    "headline": "Annual General Meeting Presentation",
+    "time": "2026-11-30T13:17:04+11:00"
+   },
+   "CWP": {
+    "category": "Acquisition / sale",
+    "headline": "Acquisitions Update",
+    "time": "2026-12-01T08:18:23+11:00"
+   },
+   "GMD": {
+    "category": "Exploration / drilling",
+    "headline": "Leonora and Laverton Drilling Update",
+    "time": "2026-12-01T08:19:23+11:00"
+   },
+   "SLX": {
+    "category": "Contract / deal",
+    "headline": "US NRC Issues Licence for the PLEF",
+    "time": "2026-12-01T08:23:58+11:00"
+   },
+   "BOQ": {
+    "category": "Management change",
+    "headline": "2026 Annual General Meeting Presentation",
+    "time": "2026-12-01T09:17:43+11:00"
    }
   },
   "news_rules": {
@@ -293,69 +223,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "MP1": {
-    "pv": 72572482.35726419,
-    "v": 4833314.0,
-    "low": 14.460000038146973,
-    "vwap": 15.015056410004439
-   },
-   "CLW": {
-    "pv": 3781684.4923016233,
-    "v": 1058417.0,
-    "low": 3.549999952316284,
-    "vwap": 3.572962728585825
-   },
-   "GLF": {
-    "pv": 2410417.412968795,
-    "v": 593316.0,
-    "low": 4.014999866485596,
-    "vwap": 4.062619941091754
-   },
-   "NAN": {
-    "pv": 4286711.979404688,
-    "v": 1434337.0,
-    "low": 2.930000066757202,
-    "vwap": 2.9886365473418643
-   },
-   "KLS": {
-    "pv": 734247.4289441109,
-    "v": 175416.0,
-    "low": 4.119999885559082,
-    "vwap": 4.185749469513105
-   }
-  },
-  "news_checked_at": "2026-11-30T15:50:06.247725+11:00",
-  "news_today": [
-   {
-    "key": "2924-03168488-2A1713717",
-    "sym": "MGH",
-    "time": "2026-11-30T10:42:23+11:00",
-    "category": "Results",
-    "headline": "Aerotropolis & Corporate Update including earnings guidance"
-   },
-   {
-    "key": "2924-03168500-2A1713727",
-    "sym": "MGH",
-    "time": "2026-11-30T10:57:43+11:00",
-    "category": "Other",
-    "headline": "Reinstatement to Quotation"
-   },
-   {
-    "key": "2924-03168605-2A1713780",
-    "sym": "KCN",
-    "time": "2026-11-30T13:17:04+11:00",
-    "category": "Management change",
-    "headline": "Annual General Meeting Presentation"
-   }
-  ],
-  "end_equity": 9215.4,
-  "reviewed": true
+  }
  },
- "status": "Day finished. Equity $9,215.40",
- "last_run": "2026-11-30T16:15:06.070388+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-01T09:17:35.656656+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
