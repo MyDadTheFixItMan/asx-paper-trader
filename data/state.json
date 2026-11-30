@@ -13,7 +13,7 @@
    "risk_ps": 0.06,
    "high": 4.21999979019165,
    "setup": "orb",
-   "last": 4.199999809265137,
+   "last": 4.210000038146973,
    "fees": 5.0,
    "rvol": 9.43,
    "atr": 0.1107,
@@ -254,7 +254,7 @@
   "losses_in_row": 2,
   "no_new_entries": false,
   "market_change_pct": 0.55,
-  "last_ts": "2026-11-30T14:15:00+11:00",
+  "last_ts": "2026-11-30T14:20:00+11:00",
   "log": [
    "09:15 Read 75 price-sensitive ASX announcements; 3 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
@@ -267,7 +267,8 @@
    "11:15 SELL 653 NAN @ $2.990 (Stop loss) net $-42.65",
    "11:55 SELL 640 CLW @ $3.560 (Stop loss) net $-42.00",
    "12:35 Hourly news check: 4 new price-sensitive announcements, 0 for shares the bot trades.",
-   "13:40 Hourly news check: 1 new price-sensitive announcements, 1 for shares the bot trades."
+   "13:40 Hourly news check: 1 new price-sensitive announcements, 1 for shares the bot trades.",
+   "14:45 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "DVP": {
@@ -305,37 +306,37 @@
   "news_refreshed": true,
   "tracks": {
    "MP1": {
-    "pv": 43103271.37959828,
-    "v": 2901573.0,
+    "pv": 43348309.07184281,
+    "v": 2917620.0,
     "low": 14.460000038146973,
-    "vwap": 14.855139394941393
+    "vwap": 14.857421141835747
    },
    "CLW": {
-    "pv": 1923603.8379174871,
-    "v": 536997.0,
+    "pv": 1938138.6746619546,
+    "v": 541076.0,
     "low": 3.559999942779541,
-    "vwap": 3.5821500639994026
+    "vwap": 3.5820082107910065
    },
    "GLF": {
-    "pv": 1333531.683924357,
-    "v": 329133.0,
+    "pv": 1417670.7762018838,
+    "v": 349891.0,
     "low": 4.014999866485596,
-    "vwap": 4.051649892062956
+    "vwap": 4.051749762645749
    },
    "NAN": {
-    "pv": 3527056.4991161022,
-    "v": 1177150.0,
+    "pv": 3533728.532342195,
+    "v": 1179399.0,
     "low": 2.9600000381469727,
-    "vwap": 2.996267679663681
+    "vwap": 2.996211233299498
    },
    "KLS": {
-    "pv": 536757.7625012398,
-    "v": 128333.0,
+    "pv": 537822.0491582552,
+    "v": 128586.0,
     "low": 4.119999885559082,
-    "vwap": 4.182538883227539
+    "vwap": 4.182586355888318
    }
   },
-  "news_checked_at": "2026-11-30T13:40:06.153142+11:00",
+  "news_checked_at": "2026-11-30T14:45:05.600363+11:00",
   "news_today": [
    {
     "key": "2924-03168488-2A1713717",
@@ -361,7 +362,7 @@
   ]
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-11-30T14:40:05.650564+11:00",
+ "last_run": "2026-11-30T14:45:05.600363+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
