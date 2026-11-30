@@ -211,6 +211,16 @@
     "category": "Management change",
     "headline": "2026 Annual General Meeting Presentation",
     "time": "2026-12-01T09:17:43+11:00"
+   },
+   "SX2": {
+    "category": "Other",
+    "headline": "Sunday Creek Model Repeats - Visible Gold 3.5km Along Trend",
+    "time": "2026-12-01T09:22:53+11:00"
+   },
+   "EOS": {
+    "category": "Contract / deal",
+    "headline": "UPDATE ON KUWAIT CONTRACT",
+    "time": "2026-12-01T09:33:03+11:00"
    }
   },
   "news_rules": {
@@ -223,10 +233,11 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  }
+  },
+  "news_refreshed": true
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-01T09:17:35.656656+11:00",
+ "status": "Building the opening range (prices are ~20 min delayed)",
+ "last_run": "2026-12-01T10:00:05.791895+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
