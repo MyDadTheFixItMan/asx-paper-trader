@@ -167,19 +167,77 @@
  ],
  "day": {
   "date": "2026-12-01",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9215.4,
   "universe_size": 244,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "CBO",
+    "rvol": 17.16,
+    "or_high": 2.4700000286102295,
+    "or_low": 2.440000057220459,
+    "or_open": 2.440000057220459,
+    "or_close": 2.4700000286102295,
+    "atr": 0.0961,
+    "gap_pct": 0.0,
+    "news": null
+   },
+   {
+    "sym": "360",
+    "rvol": 12.13,
+    "or_high": 19.729999542236328,
+    "or_low": 19.450000762939453,
+    "or_open": 19.524999618530273,
+    "or_close": 19.65999984741211,
+    "atr": 0.9318,
+    "gap_pct": 0.7,
+    "news": null
+   },
+   {
+    "sym": "PWH",
+    "rvol": 8.36,
+    "or_high": 12.5600004196167,
+    "or_low": 12.180000305175781,
+    "or_open": 12.3100004196167,
+    "or_close": 12.510000228881836,
+    "atr": 0.4071,
+    "gap_pct": 1.23,
+    "news": null
+   },
+   {
+    "sym": "TPW",
+    "rvol": 7.78,
+    "or_high": 7.119999885559082,
+    "or_low": 6.945000171661377,
+    "or_open": 7.010000228881836,
+    "or_close": 7.090000152587891,
+    "atr": 0.3214,
+    "gap_pct": 2.94,
+    "news": null
+   },
+   {
+    "sym": "VCX",
+    "rvol": 6.29,
+    "or_high": 2.450000047683716,
+    "or_low": 2.4100000858306885,
+    "or_open": 2.4149999618530273,
+    "or_close": 2.444999933242798,
+    "atr": 0.065,
+    "gap_pct": 1.05,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.37,
+  "last_ts": "2026-12-01T10:05:00+11:00",
   "log": [
    "09:17 Read 70 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
-   "09:17 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters."
+   "09:17 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
+   "Stocks in play: CBO (17.16x), 360 (12.13x), PWH (8.36x), TPW (7.78x), VCX (6.29x)",
+   "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "MGH": {
@@ -234,10 +292,44 @@
     "Acquisition / sale"
    ]
   },
-  "news_refreshed": true
+  "news_refreshed": true,
+  "tracks": {
+   "VCX": {
+    "pv": 1721150.0045115948,
+    "v": 707535.0,
+    "low": 2.4100000858306885,
+    "vwap": 2.4326005137718907
+   },
+   "360": {
+    "pv": 12599469.457534155,
+    "v": 642926.0,
+    "low": 19.450000762939453,
+    "vwap": 19.597075647172698
+   },
+   "TPW": {
+    "pv": 1121943.4839801788,
+    "v": 160111.0,
+    "low": 6.945000171661377,
+    "vwap": 7.007285470580902
+   },
+   "CBO": {
+    "pv": 158224.66914892197,
+    "v": 64331.0,
+    "low": 2.440000057220459,
+    "vwap": 2.4595400219011356
+   },
+   "PWH": {
+    "pv": 320090.7462940216,
+    "v": 25774.0,
+    "low": 12.180000305175781,
+    "vwap": 12.419133479243486
+   }
+  },
+  "news_checked_at": "2026-12-01T10:30:05.782164+11:00",
+  "news_today": []
  },
- "status": "Building the opening range (prices are ~20 min delayed)",
- "last_run": "2026-12-01T10:25:05.592086+11:00",
+ "status": "Watching 5 stocks in play for breakouts",
+ "last_run": "2026-12-01T10:30:05.782164+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
