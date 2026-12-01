@@ -13,7 +13,7 @@
    "risk_ps": 0.31,
    "high": 19.959999084472656,
    "setup": "orb",
-   "last": 19.899999618530273,
+   "last": 19.889999389648438,
    "fees": 5.0,
    "rvol": 12.13,
    "atr": 0.9318,
@@ -278,14 +278,15 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.37,
-  "last_ts": "2026-12-01T11:00:00+11:00",
+  "last_ts": "2026-12-01T11:05:00+11:00",
   "log": [
    "09:17 Read 70 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
    "09:17 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
    "Stocks in play: CBO (17.16x), 360 (12.13x), PWH (8.36x), TPW (7.78x), VCX (6.29x)",
    "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
    "10:30 BUY 100 360 @ $19.760, stop $19.450 (breakout above $19.730)",
-   "10:30 BUY 657 VCX @ $2.470, stop $2.430 (breakout above $2.450)"
+   "10:30 BUY 657 VCX @ $2.470, stop $2.430 (breakout above $2.450)",
+   "11:30 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "MGH": {
@@ -343,41 +344,41 @@
   "news_refreshed": true,
   "tracks": {
    "VCX": {
-    "pv": 5724304.877176682,
-    "v": 2337004.0,
+    "pv": 5851273.475019455,
+    "v": 2388443.0,
     "low": 2.4100000858306885,
-    "vwap": 2.449420230849704
+    "vwap": 2.4498275550303923
    },
    "360": {
-    "pv": 41456583.8487409,
-    "v": 2099426.0,
+    "pv": 41557042.11963972,
+    "v": 2104475.0,
     "low": 19.450000762939453,
-    "vwap": 19.746627815765308
+    "vwap": 19.746987785381016
    },
    "TPW": {
-    "pv": 6367975.306593736,
-    "v": 909643.0,
+    "pv": 6898528.775681336,
+    "v": 985799.0,
     "low": 6.945000171661377,
-    "vwap": 7.000521420594382
+    "vwap": 6.99790603934609
    },
    "CBO": {
-    "pv": 216495.17805004123,
-    "v": 88072.0,
+    "pv": 224252.64491939548,
+    "v": 91260.0,
     "low": 2.4200000762939453,
-    "vwap": 2.4581612549963805
+    "vwap": 2.4572939395068536
    },
    "PWH": {
-    "pv": 678412.209886233,
-    "v": 54991.0,
+    "pv": 680795.7598911921,
+    "v": 55186.0,
     "low": 12.050000190734863,
-    "vwap": 12.336786199309577
+    "vwap": 12.336385313144495
    }
   },
-  "news_checked_at": "2026-12-01T10:30:05.782164+11:00",
+  "news_checked_at": "2026-12-01T11:30:06.338311+11:00",
   "news_today": []
  },
  "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-01T11:25:05.682934+11:00",
+ "last_run": "2026-12-01T11:30:06.338311+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
