@@ -175,19 +175,81 @@
  ],
  "day": {
   "date": "2026-12-02",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9224.96,
   "universe_size": 244,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "STO",
+    "rvol": 33.63,
+    "or_high": 10.449999809265137,
+    "or_low": 10.109999656677246,
+    "or_open": 10.1899995803833,
+    "or_close": 10.300000190734863,
+    "atr": 0.1971,
+    "gap_pct": 13.47,
+    "news": null
+   },
+   {
+    "sym": "HMC",
+    "rvol": 13.27,
+    "or_high": 3.700000047683716,
+    "or_low": 3.5999999046325684,
+    "or_open": 3.619999885559082,
+    "or_close": 3.690000057220459,
+    "atr": 0.145,
+    "gap_pct": 0.28,
+    "news": null
+   },
+   {
+    "sym": "ILU",
+    "rvol": 10.49,
+    "or_high": 6.25,
+    "or_low": 5.989999771118164,
+    "or_open": 6.050000190734863,
+    "or_close": 6.15500020980835,
+    "atr": 0.2386,
+    "gap_pct": 4.49,
+    "news": null
+   },
+   {
+    "sym": "DTL",
+    "rvol": 10.4,
+    "or_high": 15.109999656677246,
+    "or_low": 14.890000343322754,
+    "or_open": 14.890000343322754,
+    "or_close": 14.970000267028809,
+    "atr": 0.445,
+    "gap_pct": 0.88,
+    "news": null
+   },
+   {
+    "sym": "SRG",
+    "rvol": 9.81,
+    "or_high": 3.490000009536743,
+    "or_low": 3.4100000858306885,
+    "or_open": 3.4100000858306885,
+    "or_close": 3.4200000762939453,
+    "atr": 0.1157,
+    "gap_pct": 4.92,
+    "news": {
+     "category": "Contract / deal",
+     "headline": "$1.25b of Contracts Secured in Diverse Sectors",
+     "time": "2026-12-02T08:18:22+11:00"
+    }
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.54,
+  "last_ts": "2026-12-02T10:05:00+11:00",
   "log": [
    "09:15 Read 43 price-sensitive ASX announcements; 4 are for shares the bot can trade.",
-   "09:15 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters."
+   "09:15 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
+   "Stocks in play: STO (33.63x), HMC (13.27x), ILU (10.49x), DTL (10.4x), SRG (9.81x, news: Contract / deal)",
+   "10:30 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "SRG": {
@@ -222,10 +284,44 @@
     "Acquisition / sale"
    ]
   },
-  "news_refreshed": true
+  "news_refreshed": true,
+  "tracks": {
+   "STO": {
+    "pv": 58369238.63487689,
+    "v": 5657690.0,
+    "low": 10.109999656677246,
+    "vwap": 10.316796896768274
+   },
+   "ILU": {
+    "pv": 1524264.276254018,
+    "v": 247495.0,
+    "low": 5.989999771118164,
+    "vwap": 6.158767959975022
+   },
+   "DTL": {
+    "pv": 548039.8860788345,
+    "v": 36525.0,
+    "low": 14.890000343322754,
+    "vwap": 15.004514334807242
+   },
+   "SRG": {
+    "pv": 298835.7072131634,
+    "v": 86544.0,
+    "low": 3.4100000858306885,
+    "vwap": 3.452991625221429
+   },
+   "HMC": {
+    "pv": 276206.3606889248,
+    "v": 75438.0,
+    "low": 3.5999999046325684,
+    "vwap": 3.661369080422662
+   }
+  },
+  "news_checked_at": "2026-12-02T10:30:05.744747+11:00",
+  "news_today": []
  },
- "status": "Building the opening range (prices are ~20 min delayed)",
- "last_run": "2026-12-02T10:25:06.056862+11:00",
+ "status": "Watching 5 stocks in play for breakouts",
+ "last_run": "2026-12-02T10:30:05.744747+11:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
