@@ -174,134 +174,41 @@
   }
  ],
  "day": {
-  "date": "2026-12-01",
-  "phase": "closed",
-  "start_equity": 9215.4,
+  "date": "2026-12-02",
+  "phase": "waiting_open",
+  "start_equity": 9224.96,
   "universe_size": 244,
-  "watchlist": [
-   {
-    "sym": "CBO",
-    "rvol": 17.16,
-    "or_high": 2.4700000286102295,
-    "or_low": 2.440000057220459,
-    "or_open": 2.440000057220459,
-    "or_close": 2.4700000286102295,
-    "atr": 0.0961,
-    "gap_pct": 0.0,
-    "news": null
-   },
-   {
-    "sym": "360",
-    "rvol": 12.13,
-    "or_high": 19.729999542236328,
-    "or_low": 19.450000762939453,
-    "or_open": 19.524999618530273,
-    "or_close": 19.65999984741211,
-    "atr": 0.9318,
-    "gap_pct": 0.7,
-    "news": null
-   },
-   {
-    "sym": "PWH",
-    "rvol": 8.36,
-    "or_high": 12.5600004196167,
-    "or_low": 12.180000305175781,
-    "or_open": 12.3100004196167,
-    "or_close": 12.510000228881836,
-    "atr": 0.4071,
-    "gap_pct": 1.23,
-    "news": null
-   },
-   {
-    "sym": "TPW",
-    "rvol": 7.78,
-    "or_high": 7.119999885559082,
-    "or_low": 6.945000171661377,
-    "or_open": 7.010000228881836,
-    "or_close": 7.090000152587891,
-    "atr": 0.3214,
-    "gap_pct": 2.94,
-    "news": null
-   },
-   {
-    "sym": "VCX",
-    "rvol": 6.29,
-    "or_high": 2.450000047683716,
-    "or_low": 2.4100000858306885,
-    "or_open": 2.4149999618530273,
-    "or_close": 2.444999933242798,
-    "atr": 0.065,
-    "gap_pct": 1.05,
-    "news": null
-   }
-  ],
-  "entered": [
-   "360",
-   "VCX"
-  ],
-  "realized": 9.56,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.37,
-  "last_ts": "2026-12-01T15:50:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:17 Read 70 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
-   "09:17 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
-   "Stocks in play: CBO (17.16x), 360 (12.13x), PWH (8.36x), TPW (7.78x), VCX (6.29x)",
-   "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
-   "10:30 BUY 100 360 @ $19.760, stop $19.450 (breakout above $19.730)",
-   "10:30 BUY 657 VCX @ $2.470, stop $2.430 (breakout above $2.450)",
-   "11:30 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "12:35 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades.",
-   "13:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "14:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:40 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:50 SELL 100 360 @ $19.530 (End of day exit) net $-33.00",
-   "15:50 SELL 657 VCX @ $2.550 (End of day exit) net $+42.56",
-   "15:50 Day closed. Equity $9,224.96 (+9.56).",
-   "16:15 Daily review done. See 'Learning from losses' on the dashboard.",
-   "16:15 News review done: today's announcements and price reactions recorded."
+   "09:15 Read 43 price-sensitive ASX announcements; 4 are for shares the bot can trade.",
+   "09:15 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters."
   ],
   "news": {
-   "MGH": {
-    "category": "Results",
-    "headline": "Aerotropolis & Corporate Update including earnings guidance",
-    "time": "2026-11-30T10:42:23+11:00"
+   "SRG": {
+    "category": "Contract / deal",
+    "headline": "$1.25b of Contracts Secured in Diverse Sectors",
+    "time": "2026-12-02T08:18:22+11:00"
    },
-   "KCN": {
-    "category": "Management change",
-    "headline": "Annual General Meeting Presentation",
-    "time": "2026-11-30T13:17:04+11:00"
-   },
-   "CWP": {
-    "category": "Acquisition / sale",
-    "headline": "Acquisitions Update",
-    "time": "2026-12-01T08:18:23+11:00"
-   },
-   "GMD": {
+   "CMM": {
     "category": "Exploration / drilling",
-    "headline": "Leonora and Laverton Drilling Update",
-    "time": "2026-12-01T08:19:23+11:00"
+    "headline": "High-grade results confirm Lexington underground potential",
+    "time": "2026-12-02T08:19:02+11:00"
    },
-   "SLX": {
-    "category": "Contract / deal",
-    "headline": "US NRC Issues Licence for the PLEF",
-    "time": "2026-12-01T08:23:58+11:00"
+   "ZIP": {
+    "category": "Takeover / merger",
+    "headline": "Proposed demerger and 2Q27 trading update",
+    "time": "2026-12-02T08:36:08+11:00"
    },
-   "BOQ": {
-    "category": "Management change",
-    "headline": "2026 Annual General Meeting Presentation",
-    "time": "2026-12-01T09:17:43+11:00"
-   },
-   "SX2": {
+   "VEA": {
     "category": "Other",
-    "headline": "Sunday Creek Model Repeats - Visible Gold 3.5km Along Trend",
-    "time": "2026-12-01T09:22:53+11:00"
-   },
-   "EOS": {
-    "category": "Contract / deal",
-    "headline": "UPDATE ON KUWAIT CONTRACT",
-    "time": "2026-12-01T09:33:03+11:00"
+    "headline": "Geelong Refinery - Insurance Claim Progress and October GRM",
+    "time": "2026-12-02T08:45:18+11:00"
    }
   },
   "news_rules": {
@@ -314,47 +221,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "VCX": {
-    "pv": 41109290.807596765,
-    "v": 16304309.0,
-    "low": 2.4100000858306885,
-    "vwap": 2.521375840435603
-   },
-   "360": {
-    "pv": 75047897.10187596,
-    "v": 3808183.0,
-    "low": 19.450000762939453,
-    "vwap": 19.707009117438936
-   },
-   "TPW": {
-    "pv": 12084449.046646122,
-    "v": 1725127.0,
-    "low": 6.889999866485596,
-    "vwap": 7.00496198056498
-   },
-   "CBO": {
-    "pv": 1413261.1664563022,
-    "v": 580390.0,
-    "low": 2.4000000953674316,
-    "vwap": 2.4350198426166925
-   },
-   "PWH": {
-    "pv": 4206882.373248418,
-    "v": 346488.0,
-    "low": 12.020000457763672,
-    "vwap": 12.141495154950295
-   }
-  },
-  "news_checked_at": "2026-12-01T15:40:06.123471+11:00",
-  "news_today": [],
-  "end_equity": 9224.96,
-  "reviewed": true
+  }
  },
- "status": "Day finished. Equity $9,224.96",
- "last_run": "2026-12-01T16:15:05.851307+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-02T09:15:05.615344+11:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
