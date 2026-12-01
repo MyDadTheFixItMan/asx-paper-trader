@@ -1,51 +1,8 @@
 {
  "start_capital": 10000,
- "cash": 5606.61,
+ "cash": 9224.96,
  "created": "2026-11-03T12:05:51.257495+11:00",
- "positions": [
-  {
-   "sym": "360",
-   "qty": 100,
-   "entry": 19.76,
-   "entry_time": "2026-12-01T10:30:00+11:00",
-   "stop": 19.45,
-   "initial_stop": 19.45,
-   "risk_ps": 0.31,
-   "high": 19.959999084472656,
-   "setup": "orb",
-   "last": 19.56999969482422,
-   "fees": 5.0,
-   "rvol": 12.13,
-   "atr": 0.9318,
-   "stop_note": "initial",
-   "gap_pct": 0.7,
-   "stop_pct": 1.57,
-   "market_pct": 0.37,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "VCX",
-   "qty": 657,
-   "entry": 2.47,
-   "entry_time": "2026-12-01T10:30:00+11:00",
-   "stop": 2.43,
-   "initial_stop": 2.43,
-   "risk_ps": 0.04,
-   "high": 2.559999942779541,
-   "setup": "orb",
-   "last": 2.555000066757202,
-   "fees": 5.0,
-   "rvol": 6.29,
-   "atr": 0.065,
-   "stop_note": "initial",
-   "gap_pct": 1.05,
-   "stop_pct": 1.62,
-   "market_pct": 0.37,
-   "news_cat": null,
-   "news_headline": null
-  }
- ],
+ "positions": [],
  "daily": [
   {
    "date": "2026-11-03",
@@ -206,11 +163,19 @@
    "pnl": -103.99,
    "trades": 3,
    "market_change_pct": 0.55
+  },
+  {
+   "date": "2026-12-01",
+   "start_equity": 9215.4,
+   "end_equity": 9224.96,
+   "pnl": 9.56,
+   "trades": 2,
+   "market_change_pct": 0.37
   }
  ],
  "day": {
   "date": "2026-12-01",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9215.4,
   "universe_size": 244,
   "watchlist": [
@@ -274,11 +239,11 @@
    "360",
    "VCX"
   ],
-  "realized": 0.0,
+  "realized": 9.56,
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.37,
-  "last_ts": "2026-12-01T15:45:00+11:00",
+  "last_ts": "2026-12-01T15:50:00+11:00",
   "log": [
    "09:17 Read 70 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
    "09:17 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
@@ -290,7 +255,12 @@
    "12:35 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades.",
    "13:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
    "14:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:40 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades."
+   "15:40 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades.",
+   "15:50 SELL 100 360 @ $19.530 (End of day exit) net $-33.00",
+   "15:50 SELL 657 VCX @ $2.550 (End of day exit) net $+42.56",
+   "15:50 Day closed. Equity $9,224.96 (+9.56).",
+   "16:15 Daily review done. See 'Learning from losses' on the dashboard.",
+   "16:15 News review done: today's announcements and price reactions recorded."
   ],
   "news": {
    "MGH": {
@@ -348,43 +318,45 @@
   "news_refreshed": true,
   "tracks": {
    "VCX": {
-    "pv": 36414330.27253731,
-    "v": 14470340.0,
+    "pv": 41109290.807596765,
+    "v": 16304309.0,
     "low": 2.4100000858306885,
-    "vwap": 2.516480626753574
+    "vwap": 2.521375840435603
    },
    "360": {
-    "pv": 74932346.4700451,
-    "v": 3802275.0,
+    "pv": 75047897.10187596,
+    "v": 3808183.0,
     "low": 19.450000762939453,
-    "vwap": 19.707240131249083
+    "vwap": 19.707009117438936
    },
    "TPW": {
-    "pv": 12029297.961099152,
-    "v": 1717306.0,
+    "pv": 12084449.046646122,
+    "v": 1725127.0,
     "low": 6.889999866485596,
-    "vwap": 7.004749276540786
+    "vwap": 7.00496198056498
    },
    "CBO": {
-    "pv": 1394948.6663370929,
-    "v": 572890.0,
+    "pv": 1413261.1664563022,
+    "v": 580390.0,
     "low": 2.4000000953674316,
-    "vwap": 2.43493282538898
+    "vwap": 2.4350198426166925
    },
    "PWH": {
-    "pv": 4160920.168775876,
-    "v": 342717.0,
+    "pv": 4206882.373248418,
+    "v": 346488.0,
     "low": 12.020000457763672,
-    "vwap": 12.140979784416519
+    "vwap": 12.141495154950295
    }
   },
   "news_checked_at": "2026-12-01T15:40:06.123471+11:00",
-  "news_today": []
+  "news_today": [],
+  "end_equity": 9224.96,
+  "reviewed": true
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-01T16:10:05.760715+11:00",
+ "status": "Day finished. Equity $9,224.96",
+ "last_run": "2026-12-01T16:15:05.851307+11:00",
  "learning": {
-  "risk_multiplier": 0.5,
+  "risk_multiplier": 0.75,
   "blocks": [],
   "lessons": [
    {
@@ -663,6 +635,15 @@
     "notes": [
      "A normal stop-out: the breakout didn't follow through. Small, planned losses like this are part of the strategy."
     ]
+   },
+   {
+    "trade_id": 40,
+    "date": "2026-12-01",
+    "sym": "360",
+    "net": -33.0,
+    "notes": [
+     "A normal stop-out: the breakout didn't follow through. Small, planned losses like this are part of the strategy."
+    ]
    }
   ],
   "changes": [
@@ -701,16 +682,20 @@
    {
     "date": "2026-11-18",
     "text": "Cut risk per trade to 0.50% of equity after a losing day (-68.11)."
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Raised risk per trade to 0.75% of equity after a winning day (+9.56)."
    }
   ],
   "buckets": [
    {
     "feature": "Entry time",
     "label": "10:30\u201311:00",
-    "n": 13,
-    "win_rate": 23,
-    "avg_r": -0.3,
-    "net": -208.83
+    "n": 15,
+    "win_rate": 27,
+    "avg_r": -0.17,
+    "net": -199.27
    },
    {
     "feature": "Entry time",
@@ -739,18 +724,18 @@
    {
     "feature": "Market at open",
     "label": "market up",
-    "n": 17,
-    "win_rate": 41,
-    "avg_r": 0.27,
-    "net": 46.0
+    "n": 19,
+    "win_rate": 42,
+    "avg_r": 0.3,
+    "net": 55.56
    },
    {
     "feature": "Opening gap",
     "label": "gap 0\u20132%",
-    "n": 21,
-    "win_rate": 24,
-    "avg_r": -0.52,
-    "net": -559.87
+    "n": 23,
+    "win_rate": 26,
+    "avg_r": -0.42,
+    "net": -550.31
    },
    {
     "feature": "Opening gap",
@@ -795,10 +780,10 @@
    {
     "feature": "Overnight news",
     "label": "no news",
-    "n": 35,
-    "win_rate": 26,
-    "avg_r": -0.22,
-    "net": -590.12
+    "n": 37,
+    "win_rate": 27,
+    "avg_r": -0.18,
+    "net": -580.56
    },
    {
     "feature": "Relative volume",
@@ -819,34 +804,34 @@
    {
     "feature": "Relative volume",
     "label": "5\u201310\u00d7 volume",
-    "n": 14,
-    "win_rate": 7,
-    "avg_r": -0.51,
-    "net": -322.47
+    "n": 15,
+    "win_rate": 13,
+    "avg_r": -0.34,
+    "net": -279.91
    },
    {
     "feature": "Relative volume",
     "label": "over 10\u00d7 volume",
-    "n": 9,
-    "win_rate": 22,
-    "avg_r": -0.13,
-    "net": -118.78
+    "n": 10,
+    "win_rate": 20,
+    "avg_r": -0.19,
+    "net": -151.78
    },
    {
     "feature": "Share price",
     "label": "$1\u2013$5",
-    "n": 12,
-    "win_rate": 17,
-    "avg_r": -0.67,
-    "net": -345.38
+    "n": 13,
+    "win_rate": 23,
+    "avg_r": -0.46,
+    "net": -302.82
    },
    {
     "feature": "Share price",
     "label": "$5\u2013$20",
-    "n": 23,
-    "win_rate": 30,
-    "avg_r": -0.02,
-    "net": -249.51
+    "n": 24,
+    "win_rate": 29,
+    "avg_r": -0.05,
+    "net": -282.51
    },
    {
     "feature": "Share price",
@@ -867,10 +852,10 @@
    {
     "feature": "Stop distance",
     "label": "stop 1\u20132%",
-    "n": 25,
-    "win_rate": 20,
-    "avg_r": -0.23,
-    "net": -430.14
+    "n": 27,
+    "win_rate": 22,
+    "avg_r": -0.17,
+    "net": -420.58
    },
    {
     "feature": "Stop distance",
