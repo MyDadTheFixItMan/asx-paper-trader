@@ -238,7 +238,7 @@
   "news_refreshed": true
  },
  "status": "Building the opening range (prices are ~20 min delayed)",
- "last_run": "2026-12-03T10:20:05.561076+11:00",
+ "last_run": "2026-12-03T10:25:06.243919+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
