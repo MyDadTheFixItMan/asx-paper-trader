@@ -183,19 +183,77 @@
  ],
  "day": {
   "date": "2026-12-03",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9208.39,
   "universe_size": 246,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "DRR",
+    "rvol": 13.03,
+    "or_high": 3.9000000953674316,
+    "or_low": 3.880000114440918,
+    "or_open": 3.880000114440918,
+    "or_close": 3.8949999809265137,
+    "atr": 0.0989,
+    "gap_pct": 0.0,
+    "news": null
+   },
+   {
+    "sym": "SRG",
+    "rvol": 11.22,
+    "or_high": 3.6050000190734863,
+    "or_low": 3.5299999713897705,
+    "or_open": 3.559999942779541,
+    "or_close": 3.6050000190734863,
+    "atr": 0.1271,
+    "gap_pct": 2.01,
+    "news": null
+   },
+   {
+    "sym": "CLW",
+    "rvol": 6.56,
+    "or_high": 3.6500000953674316,
+    "or_low": 3.609999895095825,
+    "or_open": 3.619999885559082,
+    "or_close": 3.6449999809265137,
+    "atr": 0.0582,
+    "gap_pct": -0.28,
+    "news": null
+   },
+   {
+    "sym": "AVH",
+    "rvol": 6.07,
+    "or_high": 5.070000171661377,
+    "or_low": 5.039999961853027,
+    "or_open": 5.039999961853027,
+    "or_close": 5.050000190734863,
+    "atr": 0.2171,
+    "gap_pct": 2.23,
+    "news": null
+   },
+   {
+    "sym": "CBO",
+    "rvol": 5.12,
+    "or_high": 2.4800000190734863,
+    "or_low": 2.440000057220459,
+    "or_open": 2.450000047683716,
+    "or_close": 2.4700000286102295,
+    "atr": 0.0893,
+    "gap_pct": 0.41,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.83,
+  "last_ts": "2026-12-03T10:05:00+11:00",
   "log": [
    "09:15 Read 52 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
-   "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters."
+   "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
+   "Stocks in play: DRR (13.03x), SRG (11.22x), CLW (6.56x), AVH (6.07x), CBO (5.12x)",
+   "10:30 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "RWC": {
@@ -235,10 +293,44 @@
     "Acquisition / sale"
    ]
   },
-  "news_refreshed": true
+  "news_refreshed": true,
+  "tracks": {
+   "DRR": {
+    "pv": 1781306.1490596137,
+    "v": 457722.0,
+    "low": 3.880000114440918,
+    "vwap": 3.891676932853596
+   },
+   "CLW": {
+    "pv": 465859.6759259701,
+    "v": 128218.0,
+    "low": 3.609999895095825,
+    "vwap": 3.633340684817811
+   },
+   "SRG": {
+    "pv": 383396.5199152629,
+    "v": 107557.0,
+    "low": 3.5299999713897705,
+    "vwap": 3.5645891937787675
+   },
+   "CBO": {
+    "pv": 63792.6907389164,
+    "v": 25827.0,
+    "low": 2.440000057220459,
+    "vwap": 2.4700000286102295
+   },
+   "AVH": {
+    "pv": 324906.8300666809,
+    "v": 64294.0,
+    "low": 5.039999961853027,
+    "vwap": 5.053454911293136
+   }
+  },
+  "news_checked_at": "2026-12-03T10:30:06.324419+11:00",
+  "news_today": []
  },
- "status": "Building the opening range (prices are ~20 min delayed)",
- "last_run": "2026-12-03T10:25:06.243919+11:00",
+ "status": "Watching 5 stocks in play for breakouts",
+ "last_run": "2026-12-03T10:30:06.324419+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
