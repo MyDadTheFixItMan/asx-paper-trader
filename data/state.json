@@ -1,8 +1,30 @@
 {
  "start_capital": 10000,
- "cash": 9224.96,
+ "cash": 6913.89,
  "created": "2026-11-03T12:05:51.257495+11:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "SRG",
+   "qty": 657,
+   "entry": 3.51,
+   "entry_time": "2026-12-02T12:05:00+11:00",
+   "stop": 3.45,
+   "initial_stop": 3.45,
+   "risk_ps": 0.06,
+   "high": 3.509999990463257,
+   "setup": "orb",
+   "last": 3.509999990463257,
+   "fees": 5.0,
+   "rvol": 9.81,
+   "atr": 0.1157,
+   "stop_note": "initial",
+   "gap_pct": 4.92,
+   "stop_pct": 1.71,
+   "market_pct": 0.54,
+   "news_cat": "Contract / deal",
+   "news_headline": "$1.25b of Contracts Secured in Diverse Sectors"
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-03",
@@ -239,18 +261,22 @@
     }
    }
   ],
-  "entered": [],
+  "entered": [
+   "SRG"
+  ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.54,
-  "last_ts": "2026-12-02T12:00:00+11:00",
+  "last_ts": "2026-12-02T12:05:00+11:00",
   "log": [
    "09:15 Read 43 price-sensitive ASX announcements; 4 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
    "Stocks in play: STO (33.63x), HMC (13.27x), ILU (10.49x), DTL (10.4x), SRG (9.81x, news: Contract / deal)",
    "10:30 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
-   "11:30 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades."
+   "11:30 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
+   "12:05 BUY 657 SRG @ $3.510, stop $3.450 (breakout above $3.490)",
+   "12:30 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "SRG": {
@@ -288,41 +314,41 @@
   "news_refreshed": true,
   "tracks": {
    "STO": {
-    "pv": 210868507.62121457,
-    "v": 20519735.0,
+    "pv": 216631898.46897858,
+    "v": 21087650.0,
     "low": 10.109999656677246,
-    "vwap": 10.276375772943197
+    "vwap": 10.272927446585019
    },
    "ILU": {
-    "pv": 6513580.289000192,
-    "v": 1062730.0,
+    "pv": 6724674.728879132,
+    "v": 1097459.0,
     "low": 5.989999771118164,
-    "vwap": 6.129101737035928
+    "vwap": 6.12749517647505
    },
    "DTL": {
-    "pv": 3399769.035479545,
-    "v": 226489.0,
-    "low": 14.779999732971191,
-    "vwap": 15.010746815428321
+    "pv": 3411782.4654588695,
+    "v": 227302.0,
+    "low": 14.760000228881836,
+    "vwap": 15.009909571666196
    },
    "SRG": {
-    "pv": 1716145.0642164547,
-    "v": 498092.0,
+    "pv": 1844322.4511164029,
+    "v": 534784.0,
     "low": 3.390000104904175,
-    "vwap": 3.4454379195338505
+    "vwap": 3.4487240663826944
    },
    "HMC": {
-    "pv": 714350.4504065514,
-    "v": 196020.0,
+    "pv": 720196.4839189053,
+    "v": 197629.0,
     "low": 3.5999999046325684,
-    "vwap": 3.644273290513985
+    "vwap": 3.644184223564888
    }
   },
-  "news_checked_at": "2026-12-02T11:30:05.802727+11:00",
+  "news_checked_at": "2026-12-02T12:30:06.292225+11:00",
   "news_today": []
  },
- "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-02T12:25:05.856152+11:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-02T12:30:06.292225+11:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
