@@ -1,30 +1,8 @@
 {
  "start_capital": 10000,
- "cash": 6913.89,
+ "cash": 9208.39,
  "created": "2026-11-03T12:05:51.257495+11:00",
- "positions": [
-  {
-   "sym": "SRG",
-   "qty": 657,
-   "entry": 3.51,
-   "entry_time": "2026-12-02T12:05:00+11:00",
-   "stop": 3.45,
-   "initial_stop": 3.45,
-   "risk_ps": 0.06,
-   "high": 3.5299999713897705,
-   "setup": "orb",
-   "last": 3.4600000381469727,
-   "fees": 5.0,
-   "rvol": 9.81,
-   "atr": 0.1157,
-   "stop_note": "initial",
-   "gap_pct": 4.92,
-   "stop_pct": 1.71,
-   "market_pct": 0.54,
-   "news_cat": "Contract / deal",
-   "news_headline": "$1.25b of Contracts Secured in Diverse Sectors"
-  }
- ],
+ "positions": [],
  "daily": [
   {
    "date": "2026-11-03",
@@ -193,11 +171,19 @@
    "pnl": 9.56,
    "trades": 2,
    "market_change_pct": 0.37
+  },
+  {
+   "date": "2026-12-02",
+   "start_equity": 9224.96,
+   "end_equity": 9208.39,
+   "pnl": -16.57,
+   "trades": 1,
+   "market_change_pct": 0.54
   }
  ],
  "day": {
   "date": "2026-12-02",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9224.96,
   "universe_size": 244,
   "watchlist": [
@@ -264,11 +250,11 @@
   "entered": [
    "SRG"
   ],
-  "realized": 0.0,
-  "losses_in_row": 0,
+  "realized": -16.57,
+  "losses_in_row": 1,
   "no_new_entries": false,
   "market_change_pct": 0.54,
-  "last_ts": "2026-12-02T15:45:00+11:00",
+  "last_ts": "2026-12-02T15:50:00+11:00",
   "log": [
    "09:15 Read 43 price-sensitive ASX announcements; 4 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
@@ -279,7 +265,11 @@
    "12:30 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
    "13:35 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
    "14:35 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:40 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades."
+   "15:40 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
+   "15:50 SELL 657 SRG @ $3.500 (End of day exit) net $-16.57",
+   "15:50 Day closed. Equity $9,208.39 (-16.57).",
+   "16:15 Daily review done. See 'Learning from losses' on the dashboard.",
+   "16:15 News review done: today's announcements and price reactions recorded."
   ],
   "news": {
    "SRG": {
@@ -317,43 +307,45 @@
   "news_refreshed": true,
   "tracks": {
    "STO": {
-    "pv": 374493575.70707655,
-    "v": 36688870.0,
-    "low": 10.050000190734863,
-    "vwap": 10.207280183529134
+    "pv": 382247788.8063986,
+    "v": 37461972.0,
+    "low": 10.010000228881836,
+    "vwap": 10.203621656820378
    },
    "ILU": {
-    "pv": 16477670.986023424,
-    "v": 2708332.0,
+    "pv": 16854999.448735714,
+    "v": 2770529.0,
     "low": 5.989999771118164,
-    "vwap": 6.084066128533512
+    "vwap": 6.083675517829163
    },
    "DTL": {
-    "pv": 6125214.1532866135,
-    "v": 408702.0,
+    "pv": 6219086.083280879,
+    "v": 414965.0,
     "low": 14.760000228881836,
-    "vwap": 14.986993343038726
+    "vwap": 14.98701356326649
    },
    "SRG": {
-    "pv": 4657052.387409209,
-    "v": 1341670.0,
+    "pv": 5419039.215462684,
+    "v": 1559796.0,
     "low": 3.390000104904175,
-    "vwap": 3.4710863233203466
+    "vwap": 3.4741974049572404
    },
    "HMC": {
-    "pv": 1450305.1575429442,
-    "v": 399013.0,
-    "low": 3.5950000286102295,
-    "vwap": 3.6347315940657174
+    "pv": 1611642.2268798354,
+    "v": 443912.0,
+    "low": 3.5799999237060547,
+    "vwap": 3.630544402674033
    }
   },
   "news_checked_at": "2026-12-02T15:40:06.443160+11:00",
-  "news_today": []
+  "news_today": [],
+  "end_equity": 9208.39,
+  "reviewed": true
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-02T16:10:06.147006+11:00",
+ "status": "Day finished. Equity $9,208.39",
+ "last_run": "2026-12-02T16:15:06.029257+11:00",
  "learning": {
-  "risk_multiplier": 0.75,
+  "risk_multiplier": 0.562,
   "blocks": [],
   "lessons": [
    {
@@ -641,6 +633,15 @@
     "notes": [
      "A normal stop-out: the breakout didn't follow through. Small, planned losses like this are part of the strategy."
     ]
+   },
+   {
+    "trade_id": 42,
+    "date": "2026-12-02",
+    "sym": "SRG",
+    "net": -16.57,
+    "notes": [
+     "Late entry: breakouts after 11am tend to have less follow-through."
+    ]
    }
   ],
   "changes": [
@@ -683,6 +684,10 @@
    {
     "date": "2026-12-01",
     "text": "Raised risk per trade to 0.75% of equity after a winning day (+9.56)."
+   },
+   {
+    "date": "2026-12-02",
+    "text": "Cut risk per trade to 0.56% of equity after a losing day (-16.57)."
    }
   ],
   "buckets": [
@@ -697,10 +702,10 @@
    {
     "feature": "Entry time",
     "label": "after 11:00",
-    "n": 10,
-    "win_rate": 30,
-    "avg_r": 0.03,
-    "net": -42.59
+    "n": 11,
+    "win_rate": 27,
+    "avg_r": 0.01,
+    "net": -59.16
    },
    {
     "feature": "Entry time",
@@ -721,10 +726,10 @@
    {
     "feature": "Market at open",
     "label": "market up",
-    "n": 19,
-    "win_rate": 42,
-    "avg_r": 0.3,
-    "net": 55.56
+    "n": 20,
+    "win_rate": 40,
+    "avg_r": 0.28,
+    "net": 38.99
    },
    {
     "feature": "Opening gap",
@@ -737,10 +742,10 @@
    {
     "feature": "Opening gap",
     "label": "gap 2\u20135%",
-    "n": 5,
-    "win_rate": 40,
-    "avg_r": 0.78,
-    "net": 69.79
+    "n": 6,
+    "win_rate": 33,
+    "avg_r": 0.62,
+    "net": 53.22
    },
    {
     "feature": "Opening gap",
@@ -753,10 +758,10 @@
    {
     "feature": "Overnight news",
     "label": "news: Contract / deal",
-    "n": 1,
+    "n": 2,
     "win_rate": 0,
-    "avg_r": -1.11,
-    "net": -42.8
+    "avg_r": -0.64,
+    "net": -59.37
    },
    {
     "feature": "Overnight news",
@@ -801,10 +806,10 @@
    {
     "feature": "Relative volume",
     "label": "5\u201310\u00d7 volume",
-    "n": 15,
-    "win_rate": 13,
-    "avg_r": -0.34,
-    "net": -279.91
+    "n": 16,
+    "win_rate": 12,
+    "avg_r": -0.33,
+    "net": -296.48
    },
    {
     "feature": "Relative volume",
@@ -817,10 +822,10 @@
    {
     "feature": "Share price",
     "label": "$1\u2013$5",
-    "n": 13,
-    "win_rate": 23,
-    "avg_r": -0.46,
-    "net": -302.82
+    "n": 14,
+    "win_rate": 21,
+    "avg_r": -0.44,
+    "net": -319.39
    },
    {
     "feature": "Share price",
@@ -849,10 +854,10 @@
    {
     "feature": "Stop distance",
     "label": "stop 1\u20132%",
-    "n": 27,
-    "win_rate": 22,
+    "n": 28,
+    "win_rate": 21,
     "avg_r": -0.17,
-    "net": -420.58
+    "net": -437.15
    },
    {
     "feature": "Stop distance",

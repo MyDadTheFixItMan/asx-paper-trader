@@ -934,5 +934,29 @@
   "news_headline": null,
   "setup": "orb",
   "reason": "End of day exit"
+ },
+ {
+  "id": 42,
+  "date": "2026-12-02",
+  "sym": "SRG",
+  "qty": 657,
+  "entry_time": "2026-12-02T12:05:00+11:00",
+  "entry_price": 3.51,
+  "exit_time": "2026-12-02T15:50:00+11:00",
+  "exit_price": 3.5,
+  "initial_stop": 3.45,
+  "fees": 10.0,
+  "gross": -6.57,
+  "net": -16.57,
+  "pct": -0.72,
+  "r": -0.17,
+  "rvol": 9.81,
+  "gap_pct": 4.92,
+  "stop_pct": 1.71,
+  "market_pct": 0.54,
+  "news_cat": "Contract / deal",
+  "news_headline": "$1.25b of Contracts Secured in Diverse Sectors",
+  "setup": "orb",
+  "reason": "End of day exit"
  }
 ]
