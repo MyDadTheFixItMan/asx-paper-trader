@@ -244,12 +244,13 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.54,
-  "last_ts": "2026-12-02T11:00:00+11:00",
+  "last_ts": "2026-12-02T11:05:00+11:00",
   "log": [
    "09:15 Read 43 price-sensitive ASX announcements; 4 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
    "Stocks in play: STO (33.63x), HMC (13.27x), ILU (10.49x), DTL (10.4x), SRG (9.81x, news: Contract / deal)",
-   "10:30 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades."
+   "10:30 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
+   "11:30 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "SRG": {
@@ -287,41 +288,41 @@
   "news_refreshed": true,
   "tracks": {
    "STO": {
-    "pv": 162606927.22997636,
-    "v": 15794738.0,
+    "pv": 165000467.7489192,
+    "v": 16029169.0,
     "low": 10.109999656677246,
-    "vwap": 10.295006300831096
+    "vwap": 10.29376306088726
    },
    "ILU": {
-    "pv": 3889510.3511193586,
-    "v": 631910.0,
+    "pv": 4101494.452464739,
+    "v": 666652.0,
     "low": 5.989999771118164,
-    "vwap": 6.155165056921648
+    "vwap": 6.15237703099179
    },
    "DTL": {
-    "pv": 3068620.952823321,
-    "v": 204229.0,
+    "pv": 3087051.672870318,
+    "v": 205461.0,
     "low": 14.890000343322754,
-    "vwap": 15.025392832669802
+    "vwap": 15.025000719700177
    },
    "SRG": {
-    "pv": 775691.2209026018,
-    "v": 225517.0,
+    "pv": 791278.5545245806,
+    "v": 230057.0,
     "low": 3.390000104904175,
-    "vwap": 3.439613070866506
+    "vwap": 3.439489146274969
    },
    "HMC": {
-    "pv": 397721.0028810501,
-    "v": 108863.0,
+    "pv": 403385.36972117424,
+    "v": 110422.0,
     "low": 3.5999999046325684,
-    "vwap": 3.653408438873172
+    "vwap": 3.6531250087951155
    }
   },
-  "news_checked_at": "2026-12-02T10:30:05.744747+11:00",
+  "news_checked_at": "2026-12-02T11:30:05.802727+11:00",
   "news_today": []
  },
  "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-02T11:25:06.129331+11:00",
+ "last_run": "2026-12-02T11:30:05.802727+11:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
