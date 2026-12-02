@@ -1,8 +1,30 @@
 {
  "start_capital": 10000,
- "cash": 9208.39,
+ "cash": 6902.35,
  "created": "2026-11-03T12:05:51.257495+11:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "DRR",
+   "qty": 587,
+   "entry": 3.92,
+   "entry_time": "2026-12-03T10:30:00+11:00",
+   "stop": 3.88,
+   "initial_stop": 3.88,
+   "risk_ps": 0.04,
+   "high": 3.924999952316284,
+   "setup": "orb",
+   "last": 3.9100000858306885,
+   "fees": 5.0,
+   "rvol": 13.03,
+   "atr": 0.0989,
+   "stop_note": "initial",
+   "gap_pct": 0.0,
+   "stop_pct": 1.02,
+   "market_pct": 0.83,
+   "news_cat": null,
+   "news_headline": null
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-03",
@@ -243,17 +265,20 @@
     "news": null
    }
   ],
-  "entered": [],
+  "entered": [
+   "DRR"
+  ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.83,
-  "last_ts": "2026-12-03T10:25:00+11:00",
+  "last_ts": "2026-12-03T10:30:00+11:00",
   "log": [
    "09:15 Read 52 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
    "Stocks in play: DRR (13.03x), SRG (11.22x), CLW (6.56x), AVH (6.07x), CBO (5.12x)",
-   "10:30 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades."
+   "10:30 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades.",
+   "10:30 BUY 587 DRR @ $3.920, stop $3.880 (breakout above $3.900)"
   ],
   "news": {
    "RWC": {
@@ -296,28 +321,28 @@
   "news_refreshed": true,
   "tracks": {
    "DRR": {
-    "pv": 1963134.5032106242,
-    "v": 504211.0,
+    "pv": 1969171.4332743487,
+    "v": 505753.0,
     "low": 3.880000114440918,
-    "vwap": 3.8934781335802358
+    "vwap": 3.8935437521366136
    },
    "CLW": {
-    "pv": 597638.6814604601,
-    "v": 164368.0,
+    "pv": 655984.0675830047,
+    "v": 180419.0,
     "low": 3.609999895095825,
-    "vwap": 3.6359795182788623
+    "vwap": 3.635892381528579
    },
    "SRG": {
-    "pv": 561176.0909588337,
-    "v": 156803.0,
+    "pv": 580098.1542252699,
+    "v": 162064.0,
     "low": 3.5299999713897705,
-    "vwap": 3.5788606784234593
+    "vwap": 3.5794387046183602
    },
    "CBO": {
-    "pv": 122816.95553644499,
-    "v": 49735.0,
+    "pv": 144081.6471209526,
+    "v": 58350.0,
     "low": 2.440000057220459,
-    "vwap": 2.4694270742222777
+    "vwap": 2.469265589048031
    },
    "AVH": {
     "pv": 577104.2757773399,
@@ -330,7 +355,7 @@
   "news_today": []
  },
  "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-03T10:50:06.349258+11:00",
+ "last_run": "2026-12-03T10:55:06.042827+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
