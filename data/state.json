@@ -182,115 +182,46 @@
   }
  ],
  "day": {
-  "date": "2026-12-02",
-  "phase": "closed",
-  "start_equity": 9224.96,
-  "universe_size": 244,
-  "watchlist": [
-   {
-    "sym": "STO",
-    "rvol": 33.63,
-    "or_high": 10.449999809265137,
-    "or_low": 10.109999656677246,
-    "or_open": 10.1899995803833,
-    "or_close": 10.300000190734863,
-    "atr": 0.1971,
-    "gap_pct": 13.47,
-    "news": null
-   },
-   {
-    "sym": "HMC",
-    "rvol": 13.27,
-    "or_high": 3.700000047683716,
-    "or_low": 3.5999999046325684,
-    "or_open": 3.619999885559082,
-    "or_close": 3.690000057220459,
-    "atr": 0.145,
-    "gap_pct": 0.28,
-    "news": null
-   },
-   {
-    "sym": "ILU",
-    "rvol": 10.49,
-    "or_high": 6.25,
-    "or_low": 5.989999771118164,
-    "or_open": 6.050000190734863,
-    "or_close": 6.15500020980835,
-    "atr": 0.2386,
-    "gap_pct": 4.49,
-    "news": null
-   },
-   {
-    "sym": "DTL",
-    "rvol": 10.4,
-    "or_high": 15.109999656677246,
-    "or_low": 14.890000343322754,
-    "or_open": 14.890000343322754,
-    "or_close": 14.970000267028809,
-    "atr": 0.445,
-    "gap_pct": 0.88,
-    "news": null
-   },
-   {
-    "sym": "SRG",
-    "rvol": 9.81,
-    "or_high": 3.490000009536743,
-    "or_low": 3.4100000858306885,
-    "or_open": 3.4100000858306885,
-    "or_close": 3.4200000762939453,
-    "atr": 0.1157,
-    "gap_pct": 4.92,
-    "news": {
-     "category": "Contract / deal",
-     "headline": "$1.25b of Contracts Secured in Diverse Sectors",
-     "time": "2026-12-02T08:18:22+11:00"
-    }
-   }
-  ],
-  "entered": [
-   "SRG"
-  ],
-  "realized": -16.57,
-  "losses_in_row": 1,
+  "date": "2026-12-03",
+  "phase": "waiting_open",
+  "start_equity": 9208.39,
+  "universe_size": 246,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.54,
-  "last_ts": "2026-12-02T15:50:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:15 Read 43 price-sensitive ASX announcements; 4 are for shares the bot can trade.",
-   "09:15 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
-   "Stocks in play: STO (33.63x), HMC (13.27x), ILU (10.49x), DTL (10.4x), SRG (9.81x, news: Contract / deal)",
-   "10:30 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
-   "11:30 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
-   "12:05 BUY 657 SRG @ $3.510, stop $3.450 (breakout above $3.490)",
-   "12:30 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "13:35 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
-   "14:35 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:40 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:50 SELL 657 SRG @ $3.500 (End of day exit) net $-16.57",
-   "15:50 Day closed. Equity $9,208.39 (-16.57).",
-   "16:15 Daily review done. See 'Learning from losses' on the dashboard.",
-   "16:15 News review done: today's announcements and price reactions recorded."
+   "09:15 Read 52 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
+   "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters."
   ],
   "news": {
-   "SRG": {
-    "category": "Contract / deal",
-    "headline": "$1.25b of Contracts Secured in Diverse Sectors",
-    "time": "2026-12-02T08:18:22+11:00"
-   },
-   "CMM": {
-    "category": "Exploration / drilling",
-    "headline": "High-grade results confirm Lexington underground potential",
-    "time": "2026-12-02T08:19:02+11:00"
-   },
-   "ZIP": {
-    "category": "Takeover / merger",
-    "headline": "Proposed demerger and 2Q27 trading update",
-    "time": "2026-12-02T08:36:08+11:00"
-   },
-   "VEA": {
+   "RWC": {
     "category": "Other",
-    "headline": "Geelong Refinery - Insurance Claim Progress and October GRM",
-    "time": "2026-12-02T08:45:18+11:00"
+    "headline": "Reliance Worldwide to be removed from the S&P/ASX 200",
+    "time": "2026-12-02T17:05:14+11:00"
+   },
+   "WA1": {
+    "category": "Other",
+    "headline": "Corporate Presentation - Luni Niobium Project",
+    "time": "2026-12-03T08:26:12+11:00"
+   },
+   "TCL": {
+    "category": "Dividend / buy-back",
+    "headline": "Distribution for the six months ending 31 December 2026",
+    "time": "2026-12-03T08:32:37+11:00"
+   },
+   "NST": {
+    "category": "Takeover / merger",
+    "headline": "Response to Gold Fields Revised Offer",
+    "time": "2026-12-03T08:35:32+11:00"
+   },
+   "INA": {
+    "category": "Takeover / merger",
+    "headline": "Update on Warburg Pincus and AVID Non-Exclusive Proposals",
+    "time": "2026-12-03T08:48:42+11:00"
    }
   },
   "news_rules": {
@@ -303,47 +234,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "STO": {
-    "pv": 382247788.8063986,
-    "v": 37461972.0,
-    "low": 10.010000228881836,
-    "vwap": 10.203621656820378
-   },
-   "ILU": {
-    "pv": 16854999.448735714,
-    "v": 2770529.0,
-    "low": 5.989999771118164,
-    "vwap": 6.083675517829163
-   },
-   "DTL": {
-    "pv": 6219086.083280879,
-    "v": 414965.0,
-    "low": 14.760000228881836,
-    "vwap": 14.98701356326649
-   },
-   "SRG": {
-    "pv": 5419039.215462684,
-    "v": 1559796.0,
-    "low": 3.390000104904175,
-    "vwap": 3.4741974049572404
-   },
-   "HMC": {
-    "pv": 1611642.2268798354,
-    "v": 443912.0,
-    "low": 3.5799999237060547,
-    "vwap": 3.630544402674033
-   }
-  },
-  "news_checked_at": "2026-12-02T15:40:06.443160+11:00",
-  "news_today": [],
-  "end_equity": 9208.39,
-  "reviewed": true
+  }
  },
- "status": "Day finished. Equity $9,208.39",
- "last_run": "2026-12-02T16:15:06.029257+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-03T09:15:05.849038+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
