@@ -13,7 +13,7 @@
    "risk_ps": 0.06,
    "high": 3.5299999713897705,
    "setup": "orb",
-   "last": 3.4700000286102295,
+   "last": 3.4800000190734863,
    "fees": 5.0,
    "rvol": 9.81,
    "atr": 0.1157,
@@ -268,7 +268,7 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.54,
-  "last_ts": "2026-12-02T15:10:00+11:00",
+  "last_ts": "2026-12-02T15:15:00+11:00",
   "log": [
    "09:15 Read 43 price-sensitive ASX announcements; 4 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
@@ -278,7 +278,8 @@
    "12:05 BUY 657 SRG @ $3.510, stop $3.450 (breakout above $3.490)",
    "12:30 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
    "13:35 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
-   "14:35 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades."
+   "14:35 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
+   "15:40 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "SRG": {
@@ -316,41 +317,41 @@
   "news_refreshed": true,
   "tracks": {
    "STO": {
-    "pv": 338124634.7326502,
-    "v": 33079172.0,
+    "pv": 340801673.5407862,
+    "v": 33344927.0,
     "low": 10.0600004196167,
-    "vwap": 10.221677698965689
+    "vwap": 10.220495415713048
    },
    "ILU": {
-    "pv": 15324759.198744612,
-    "v": 2518010.0,
+    "pv": 15481342.88372119,
+    "v": 2543856.0,
     "low": 5.989999771118164,
-    "vwap": 6.086059705380285
+    "vwap": 6.0857780014753935
    },
    "DTL": {
-    "pv": 5500455.937074659,
-    "v": 367021.0,
+    "pv": 5544591.66950925,
+    "v": 369966.0,
     "low": 14.760000228881836,
-    "vwap": 14.986760804081127
+    "vwap": 14.986760052300076
    },
    "SRG": {
-    "pv": 4429286.766409715,
-    "v": 1275995.0,
+    "pv": 4451172.38321646,
+    "v": 1282290.0,
     "low": 3.390000104904175,
-    "vwap": 3.4712414754052445
+    "vwap": 3.4712681087869828
    },
    "HMC": {
-    "pv": 1316139.5067756178,
-    "v": 361785.0,
-    "low": 3.5999999046325684,
-    "vwap": 3.637905128116472
+    "pv": 1331468.0866944792,
+    "v": 366039.0,
+    "low": 3.5950000286102295,
+    "vwap": 3.6375033444372846
    }
   },
-  "news_checked_at": "2026-12-02T14:35:06.246770+11:00",
+  "news_checked_at": "2026-12-02T15:40:06.443160+11:00",
   "news_today": []
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-02T15:35:06.012064+11:00",
+ "last_run": "2026-12-02T15:40:06.443160+11:00",
  "learning": {
   "risk_multiplier": 0.75,
   "blocks": [],
