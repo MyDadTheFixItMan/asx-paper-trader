@@ -13,7 +13,7 @@
    "risk_ps": 0.04,
    "high": 3.944999933242798,
    "setup": "orb",
-   "last": 3.924999952316284,
+   "last": 3.930000066757202,
    "fees": 5.0,
    "rvol": 13.03,
    "atr": 0.0989,
@@ -316,7 +316,7 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.83,
-  "last_ts": "2026-12-03T11:45:00+11:00",
+  "last_ts": "2026-12-03T11:50:00+11:00",
   "log": [
    "09:15 Read 52 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
@@ -368,22 +368,22 @@
   "news_refreshed": true,
   "tracks": {
    "DRR": {
-    "pv": 2387640.4831200447,
-    "v": 612233.0,
+    "pv": 2388363.2964586425,
+    "v": 612417.0,
     "low": 3.880000114440918,
-    "vwap": 3.8998885769307514
+    "vwap": 3.8998971231344695
    },
    "CLW": {
-    "pv": 1162082.032632828,
-    "v": 320173.0,
+    "pv": 1181375.287259579,
+    "v": 325510.0,
     "low": 3.5999999046325684,
-    "vwap": 3.6295441296824777
+    "vwap": 3.6293056657539826
    },
    "SRG": {
-    "pv": 1862196.941527446,
-    "v": 516490.0,
+    "pv": 1873082.8350605168,
+    "v": 519482.0,
     "low": 3.5299999713897705,
-    "vwap": 3.605484988145842
+    "vwap": 3.605674181320078
    },
    "CBO": {
     "pv": 422606.6705692609,
@@ -410,7 +410,7 @@
   ]
  },
  "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-03T12:10:05.835018+11:00",
+ "last_run": "2026-12-03T12:15:05.919435+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
