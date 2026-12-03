@@ -191,19 +191,44 @@
  ],
  "day": {
   "date": "2026-12-04",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9186.27,
   "universe_size": 251,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "IMD",
+    "rvol": 9.51,
+    "or_high": 3.5399999618530273,
+    "or_low": 3.4600000381469727,
+    "or_open": 3.4600000381469727,
+    "or_close": 3.5199999809265137,
+    "atr": 0.1564,
+    "gap_pct": 0.58,
+    "news": null
+   },
+   {
+    "sym": "CTD",
+    "rvol": 9.38,
+    "or_high": 4.070000171661377,
+    "or_low": 3.9600000381469727,
+    "or_open": 3.9600000381469727,
+    "or_close": 4.019999980926514,
+    "atr": 0.2625,
+    "gap_pct": 0.25,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.2,
+  "last_ts": "2026-12-04T10:05:00+11:00",
   "log": [
    "09:15 Read 43 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
-   "09:15 Scanned 1836 ASX listings; 250 pass the liquidity and volatility filters."
+   "09:15 Scanned 1836 ASX listings; 250 pass the liquidity and volatility filters.",
+   "Stocks in play: IMD (9.51x), CTD (9.38x)",
+   "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "WAF": {
@@ -258,10 +283,26 @@
     "Acquisition / sale"
    ]
   },
-  "news_refreshed": true
+  "news_refreshed": true,
+  "tracks": {
+   "IMD": {
+    "pv": 413051.6505203247,
+    "v": 117172.0,
+    "low": 3.4600000381469727,
+    "vwap": 3.5251736807456107
+   },
+   "CTD": {
+    "pv": 1091638.4299262364,
+    "v": 270745.0,
+    "low": 3.9600000381469727,
+    "vwap": 4.031980017825764
+   }
+  },
+  "news_checked_at": "2026-12-04T10:30:06.438462+11:00",
+  "news_today": []
  },
- "status": "Building the opening range (prices are ~20 min delayed)",
- "last_run": "2026-12-04T10:25:05.995216+11:00",
+ "status": "Watching 2 stocks in play for breakouts",
+ "last_run": "2026-12-04T10:30:06.438462+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
