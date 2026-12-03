@@ -13,7 +13,7 @@
    "risk_ps": 0.04,
    "high": 3.9600000381469727,
    "setup": "orb",
-   "last": 3.950000047683716,
+   "last": 3.944999933242798,
    "fees": 5.0,
    "rvol": 13.03,
    "atr": 0.0989,
@@ -34,7 +34,7 @@
    "risk_ps": 0.07,
    "high": 3.680000066757202,
    "setup": "orb",
-   "last": 3.6600000858306885,
+   "last": 3.6549999713897705,
    "fees": 5.0,
    "rvol": 11.22,
    "atr": 0.1271,
@@ -76,7 +76,7 @@
    "risk_ps": 0.06,
    "high": 5.090000152587891,
    "setup": "orb",
-   "last": 5.090000152587891,
+   "last": 5.085000038146973,
    "fees": 5.0,
    "rvol": 6.07,
    "atr": 0.2171,
@@ -338,7 +338,7 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.83,
-  "last_ts": "2026-12-03T13:10:00+11:00",
+  "last_ts": "2026-12-03T13:15:00+11:00",
   "log": [
    "09:15 Read 52 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
@@ -349,7 +349,8 @@
    "11:10 BUY 478 SRG @ $3.620, stop $3.550 (breakout above $3.605)",
    "11:35 BUY 642 CBO @ $2.500, stop $2.450 (breakout above $2.480)",
    "12:35 Hourly news check: 4 new price-sensitive announcements, 0 for shares the bot trades.",
-   "12:15 BUY 452 AVH @ $5.090, stop $5.030 (breakout above $5.070)"
+   "12:15 BUY 452 AVH @ $5.090, stop $5.030 (breakout above $5.070)",
+   "13:40 Hourly news check: 2 new price-sensitive announcements, 1 for shares the bot trades."
   ],
   "news": {
    "RWC": {
@@ -398,16 +399,16 @@
     "vwap": 3.9069415659012856
    },
    "CLW": {
-    "pv": 1731832.4544999604,
-    "v": 478092.0,
+    "pv": 1734573.114490271,
+    "v": 478854.0,
     "low": 3.5899999141693115,
-    "vwap": 3.6223832536414755
+    "vwap": 3.6223423308362697
    },
    "SRG": {
-    "pv": 2649992.4020040035,
-    "v": 731756.0,
+    "pv": 2652569.1770398617,
+    "v": 732461.0,
     "low": 3.5299999713897705,
-    "vwap": 3.6214153379049896
+    "vwap": 3.621447663479505
    },
    "CBO": {
     "pv": 676436.10215346,
@@ -422,7 +423,7 @@
     "vwap": 5.0486738387735635
    }
   },
-  "news_checked_at": "2026-12-03T12:35:05.702432+11:00",
+  "news_checked_at": "2026-12-03T13:40:06.138776+11:00",
   "news_today": [
    {
     "key": "2924-03170484-6A1358767",
@@ -430,11 +431,18 @@
     "time": "2026-12-03T10:47:38+11:00",
     "category": "Exploration / drilling",
     "headline": "WAF hits 33m at 5.9 g/t below M5 South underground reserve"
+   },
+   {
+    "key": "2924-03170542-2A1714693",
+    "sym": "VNT",
+    "time": "2026-12-03T13:28:03+11:00",
+    "category": "Guidance upgrade",
+    "headline": "Ventia awarded new fibre upgrade contract with NBN Co."
    }
   ]
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-03T13:35:05.555325+11:00",
+ "last_run": "2026-12-03T13:40:06.138776+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
