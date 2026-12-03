@@ -1,93 +1,8 @@
 {
  "start_capital": 10000,
- "cash": 1251.31,
+ "cash": 9186.27,
  "created": "2026-11-03T12:05:51.257495+11:00",
- "positions": [
-  {
-   "sym": "DRR",
-   "qty": 587,
-   "entry": 3.92,
-   "entry_time": "2026-12-03T10:30:00+11:00",
-   "stop": 3.88,
-   "initial_stop": 3.88,
-   "risk_ps": 0.04,
-   "high": 3.9600000381469727,
-   "setup": "orb",
-   "last": 3.930000066757202,
-   "fees": 5.0,
-   "rvol": 13.03,
-   "atr": 0.0989,
-   "stop_note": "initial",
-   "gap_pct": 0.0,
-   "stop_pct": 1.02,
-   "market_pct": 0.83,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "SRG",
-   "qty": 478,
-   "entry": 3.62,
-   "entry_time": "2026-12-03T11:10:00+11:00",
-   "stop": 3.55,
-   "initial_stop": 3.55,
-   "risk_ps": 0.07,
-   "high": 3.680000066757202,
-   "setup": "orb",
-   "last": 3.6449999809265137,
-   "fees": 5.0,
-   "rvol": 11.22,
-   "atr": 0.1271,
-   "stop_note": "initial",
-   "gap_pct": 2.01,
-   "stop_pct": 1.93,
-   "market_pct": 0.83,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "CBO",
-   "qty": 642,
-   "entry": 2.5,
-   "entry_time": "2026-12-03T11:35:00+11:00",
-   "stop": 2.45,
-   "initial_stop": 2.45,
-   "risk_ps": 0.05,
-   "high": 2.555000066757202,
-   "setup": "orb",
-   "last": 2.5299999713897705,
-   "fees": 5.0,
-   "rvol": 5.12,
-   "atr": 0.0893,
-   "stop_note": "initial",
-   "gap_pct": 0.41,
-   "stop_pct": 2.0,
-   "market_pct": 0.83,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "AVH",
-   "qty": 452,
-   "entry": 5.09,
-   "entry_time": "2026-12-03T12:15:00+11:00",
-   "stop": 5.03,
-   "initial_stop": 5.03,
-   "risk_ps": 0.06,
-   "high": 5.099999904632568,
-   "setup": "orb",
-   "last": 5.090000152587891,
-   "fees": 5.0,
-   "rvol": 6.07,
-   "atr": 0.2171,
-   "stop_note": "initial",
-   "gap_pct": 2.23,
-   "stop_pct": 1.18,
-   "market_pct": 0.83,
-   "news_cat": null,
-   "news_headline": null
-  }
- ],
+ "positions": [],
  "daily": [
   {
    "date": "2026-11-03",
@@ -264,119 +179,62 @@
    "pnl": -16.57,
    "trades": 1,
    "market_change_pct": 0.54
+  },
+  {
+   "date": "2026-12-03",
+   "start_equity": 9208.39,
+   "end_equity": 9186.27,
+   "pnl": -22.12,
+   "trades": 4,
+   "market_change_pct": 0.83
   }
  ],
  "day": {
-  "date": "2026-12-03",
-  "phase": "trading",
-  "start_equity": 9208.39,
-  "universe_size": 246,
-  "watchlist": [
-   {
-    "sym": "DRR",
-    "rvol": 13.03,
-    "or_high": 3.9000000953674316,
-    "or_low": 3.880000114440918,
-    "or_open": 3.880000114440918,
-    "or_close": 3.8949999809265137,
-    "atr": 0.0989,
-    "gap_pct": 0.0,
-    "news": null
-   },
-   {
-    "sym": "SRG",
-    "rvol": 11.22,
-    "or_high": 3.6050000190734863,
-    "or_low": 3.5299999713897705,
-    "or_open": 3.559999942779541,
-    "or_close": 3.6050000190734863,
-    "atr": 0.1271,
-    "gap_pct": 2.01,
-    "news": null
-   },
-   {
-    "sym": "CLW",
-    "rvol": 6.56,
-    "or_high": 3.6500000953674316,
-    "or_low": 3.609999895095825,
-    "or_open": 3.619999885559082,
-    "or_close": 3.6449999809265137,
-    "atr": 0.0582,
-    "gap_pct": -0.28,
-    "news": null
-   },
-   {
-    "sym": "AVH",
-    "rvol": 6.07,
-    "or_high": 5.070000171661377,
-    "or_low": 5.039999961853027,
-    "or_open": 5.039999961853027,
-    "or_close": 5.050000190734863,
-    "atr": 0.2171,
-    "gap_pct": 2.23,
-    "news": null
-   },
-   {
-    "sym": "CBO",
-    "rvol": 5.12,
-    "or_high": 2.4800000190734863,
-    "or_low": 2.440000057220459,
-    "or_open": 2.450000047683716,
-    "or_close": 2.4700000286102295,
-    "atr": 0.0893,
-    "gap_pct": 0.41,
-    "news": null
-   }
-  ],
-  "entered": [
-   "DRR",
-   "SRG",
-   "CBO",
-   "AVH"
-  ],
+  "date": "2026-12-04",
+  "phase": "waiting_open",
+  "start_equity": 9186.27,
+  "universe_size": 251,
+  "watchlist": [],
+  "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.83,
-  "last_ts": "2026-12-03T13:45:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:15 Read 52 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
-   "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
-   "Stocks in play: DRR (13.03x), SRG (11.22x), CLW (6.56x), AVH (6.07x), CBO (5.12x)",
-   "10:30 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades.",
-   "10:30 BUY 587 DRR @ $3.920, stop $3.880 (breakout above $3.900)",
-   "11:30 Hourly news check: 2 new price-sensitive announcements, 1 for shares the bot trades.",
-   "11:10 BUY 478 SRG @ $3.620, stop $3.550 (breakout above $3.605)",
-   "11:35 BUY 642 CBO @ $2.500, stop $2.450 (breakout above $2.480)",
-   "12:35 Hourly news check: 4 new price-sensitive announcements, 0 for shares the bot trades.",
-   "12:15 BUY 452 AVH @ $5.090, stop $5.030 (breakout above $5.070)",
-   "13:40 Hourly news check: 2 new price-sensitive announcements, 1 for shares the bot trades."
+   "09:15 Read 43 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
+   "09:15 Scanned 1836 ASX listings; 250 pass the liquidity and volatility filters."
   ],
   "news": {
-   "RWC": {
-    "category": "Other",
-    "headline": "Reliance Worldwide to be removed from the S&P/ASX 200",
-    "time": "2026-12-02T17:05:14+11:00"
+   "WAF": {
+    "category": "Exploration / drilling",
+    "headline": "WAF hits 33m at 5.9 g/t below M5 South underground reserve",
+    "time": "2026-12-03T10:47:38+11:00"
    },
-   "WA1": {
-    "category": "Other",
-    "headline": "Corporate Presentation - Luni Niobium Project",
-    "time": "2026-12-03T08:26:12+11:00"
+   "VNT": {
+    "category": "Guidance upgrade",
+    "headline": "Ventia awarded new fibre upgrade contract with NBN Co.",
+    "time": "2026-12-03T13:28:03+11:00"
    },
-   "TCL": {
+   "SSM": {
+    "category": "Contract / deal",
+    "headline": "Service Stream secures multi-year agreement with NBN",
+    "time": "2026-12-03T13:53:48+11:00"
+   },
+   "DPM": {
     "category": "Dividend / buy-back",
-    "headline": "Distribution for the six months ending 31 December 2026",
-    "time": "2026-12-03T08:32:37+11:00"
+    "headline": "Dividend/Distribution - DPM",
+    "time": "2026-12-04T08:22:17+11:00"
    },
-   "NST": {
-    "category": "Takeover / merger",
-    "headline": "Response to Gold Fields Revised Offer",
-    "time": "2026-12-03T08:35:32+11:00"
+   "TPG": {
+    "category": "Other",
+    "headline": "Lower depreciation and amortisation outlook",
+    "time": "2026-12-04T08:49:37+11:00"
    },
-   "INA": {
-    "category": "Takeover / merger",
-    "headline": "Update on Warburg Pincus and AVID Non-Exclusive Proposals",
-    "time": "2026-12-03T08:48:42+11:00"
+   "CIP": {
+    "category": "Dividend / buy-back",
+    "headline": "December 2026 Distribution Declaration",
+    "time": "2026-12-04T08:51:22+11:00"
    }
   },
   "news_rules": {
@@ -389,60 +247,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "DRR": {
-    "pv": 3126197.2353946376,
-    "v": 799955.0,
-    "low": 3.880000114440918,
-    "vwap": 3.9079663673514604
-   },
-   "CLW": {
-    "pv": 1852459.7688620095,
-    "v": 511502.0,
-    "low": 3.5899999141693115,
-    "vwap": 3.6216080657788425
-   },
-   "SRG": {
-    "pv": 3359934.384901841,
-    "v": 926578.0,
-    "low": 3.5299999713897705,
-    "vwap": 3.626175437903599
-   },
-   "CBO": {
-    "pv": 806966.647574822,
-    "v": 323096.0,
-    "low": 2.440000057220459,
-    "vwap": 2.497606431447068
-   },
-   "AVH": {
-    "pv": 3071504.9839889207,
-    "v": 608253.0,
-    "low": 4.989999771118164,
-    "vwap": 5.049716127974578
-   }
-  },
-  "news_checked_at": "2026-12-03T13:40:06.138776+11:00",
-  "news_today": [
-   {
-    "key": "2924-03170484-6A1358767",
-    "sym": "WAF",
-    "time": "2026-12-03T10:47:38+11:00",
-    "category": "Exploration / drilling",
-    "headline": "WAF hits 33m at 5.9 g/t below M5 South underground reserve"
-   },
-   {
-    "key": "2924-03170542-2A1714693",
-    "sym": "VNT",
-    "time": "2026-12-03T13:28:03+11:00",
-    "category": "Guidance upgrade",
-    "headline": "Ventia awarded new fibre upgrade contract with NBN Co."
-   }
-  ]
+  }
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-03T14:10:06.052296+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-04T09:15:06.132830+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
