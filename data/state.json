@@ -235,6 +235,16 @@
     "category": "Dividend / buy-back",
     "headline": "December 2026 Distribution Declaration",
     "time": "2026-12-04T08:51:22+11:00"
+   },
+   "PMV": {
+    "category": "Management change",
+    "headline": "PMV FY26 AGM Chair's Address to Shareholders",
+    "time": "2026-12-04T09:30:07+11:00"
+   },
+   "NEU": {
+    "category": "Regulatory / clinical",
+    "headline": "US patent allowance for NNZ-2591 in Prader-Willi syndrome",
+    "time": "2026-12-04T09:49:17+11:00"
    }
   },
   "news_rules": {
@@ -247,10 +257,11 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  }
+  },
+  "news_refreshed": true
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-04T09:15:06.132830+11:00",
+ "status": "Building the opening range (prices are ~20 min delayed)",
+ "last_run": "2026-12-04T10:00:06.148559+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
