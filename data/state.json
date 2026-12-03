@@ -13,7 +13,7 @@
    "risk_ps": 0.04,
    "high": 3.9600000381469727,
    "setup": "orb",
-   "last": 3.940000057220459,
+   "last": 3.934999942779541,
    "fees": 5.0,
    "rvol": 13.03,
    "atr": 0.0989,
@@ -34,7 +34,7 @@
    "risk_ps": 0.07,
    "high": 3.680000066757202,
    "setup": "orb",
-   "last": 3.634999990463257,
+   "last": 3.6449999809265137,
    "fees": 5.0,
    "rvol": 11.22,
    "atr": 0.1271,
@@ -338,7 +338,7 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.83,
-  "last_ts": "2026-12-03T13:25:00+11:00",
+  "last_ts": "2026-12-03T13:30:00+11:00",
   "log": [
    "09:15 Read 52 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
@@ -393,22 +393,22 @@
   "news_refreshed": true,
   "tracks": {
    "DRR": {
-    "pv": 3061412.0458509135,
-    "v": 783503.0,
+    "pv": 3108506.635128658,
+    "v": 795461.0,
     "low": 3.880000114440918,
-    "vwap": 3.907339277387468
+    "vwap": 3.9078052036852315
    },
    "CLW": {
-    "pv": 1747052.1810799446,
-    "v": 482314.0,
+    "pv": 1781941.1554652061,
+    "v": 491983.0,
     "low": 3.5899999141693115,
-    "vwap": 3.622229877382669
+    "vwap": 3.6219567657118357
    },
    "SRG": {
-    "pv": 3138421.1301657357,
-    "v": 865743.0,
+    "pv": 3214027.5839608507,
+    "v": 886495.0,
     "low": 3.5299999713897705,
-    "vwap": 3.625118690149081
+    "vwap": 3.625545078044265
    },
    "CBO": {
     "pv": 688346.058665196,
@@ -442,7 +442,7 @@
   ]
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-03T13:50:06.209497+11:00",
+ "last_run": "2026-12-03T13:55:05.911369+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
