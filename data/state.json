@@ -13,7 +13,7 @@
    "risk_ps": 0.04,
    "high": 3.944999933242798,
    "setup": "orb",
-   "last": 3.9200000762939453,
+   "last": 3.924999952316284,
    "fees": 5.0,
    "rvol": 13.03,
    "atr": 0.0989,
@@ -34,7 +34,7 @@
    "risk_ps": 0.07,
    "high": 3.6600000858306885,
    "setup": "orb",
-   "last": 3.6500000953674316,
+   "last": 3.6449999809265137,
    "fees": 5.0,
    "rvol": 11.22,
    "atr": 0.1271,
@@ -53,9 +53,9 @@
    "stop": 2.45,
    "initial_stop": 2.45,
    "risk_ps": 0.05,
-   "high": 2.5199999809265137,
+   "high": 2.5299999713897705,
    "setup": "orb",
-   "last": 2.5199999809265137,
+   "last": 2.5299999713897705,
    "fees": 5.0,
    "rvol": 5.12,
    "atr": 0.0893,
@@ -316,7 +316,7 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.83,
-  "last_ts": "2026-12-03T12:05:00+11:00",
+  "last_ts": "2026-12-03T12:10:00+11:00",
   "log": [
    "09:15 Read 52 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
@@ -325,7 +325,8 @@
    "10:30 BUY 587 DRR @ $3.920, stop $3.880 (breakout above $3.900)",
    "11:30 Hourly news check: 2 new price-sensitive announcements, 1 for shares the bot trades.",
    "11:10 BUY 478 SRG @ $3.620, stop $3.550 (breakout above $3.605)",
-   "11:35 BUY 642 CBO @ $2.500, stop $2.450 (breakout above $2.480)"
+   "11:35 BUY 642 CBO @ $2.500, stop $2.450 (breakout above $2.480)",
+   "12:35 Hourly news check: 4 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "RWC": {
@@ -368,28 +369,28 @@
   "news_refreshed": true,
   "tracks": {
    "DRR": {
-    "pv": 2472683.968138775,
-    "v": 633925.0,
+    "pv": 2472746.768138012,
+    "v": 633941.0,
     "low": 3.880000114440918,
-    "vwap": 3.9005938685787354
+    "vwap": 3.9005944845624625
    },
    "CLW": {
-    "pv": 1515617.6346668405,
-    "v": 418076.0,
+    "pv": 1530530.2060578668,
+    "v": 422205.0,
     "low": 3.5999999046325684,
-    "vwap": 3.625220377794565
+    "vwap": 3.6250878271405282
    },
    "SRG": {
-    "pv": 2040387.9155635831,
-    "v": 565315.0,
+    "pv": 2043051.1988806722,
+    "v": 566045.0,
     "low": 3.5299999713897705,
-    "vwap": 3.6092937841090067
+    "vwap": 3.6093441314395007
    },
    "CBO": {
-    "pv": 511753.25376399356,
-    "v": 206536.0,
+    "pv": 568929.3541239102,
+    "v": 229180.0,
     "low": 2.440000057220459,
-    "vwap": 2.4777920254289496
+    "vwap": 2.4824563841692564
    },
    "AVH": {
     "pv": 2475385.8672979674,
@@ -398,7 +399,7 @@
     "vwap": 5.043193294918614
    }
   },
-  "news_checked_at": "2026-12-03T11:30:06.485657+11:00",
+  "news_checked_at": "2026-12-03T12:35:05.702432+11:00",
   "news_today": [
    {
     "key": "2924-03170484-6A1358767",
@@ -410,7 +411,7 @@
   ]
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-03T12:30:05.634408+11:00",
+ "last_run": "2026-12-03T12:35:05.702432+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
