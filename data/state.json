@@ -1,6 +1,6 @@
 {
  "start_capital": 10000,
- "cash": 3556.99,
+ "cash": 1251.31,
  "created": "2026-11-03T12:05:51.257495+11:00",
  "positions": [
   {
@@ -13,7 +13,7 @@
    "risk_ps": 0.04,
    "high": 3.944999933242798,
    "setup": "orb",
-   "last": 3.924999952316284,
+   "last": 3.930000066757202,
    "fees": 5.0,
    "rvol": 13.03,
    "atr": 0.0989,
@@ -34,7 +34,7 @@
    "risk_ps": 0.07,
    "high": 3.6600000858306885,
    "setup": "orb",
-   "last": 3.6449999809265137,
+   "last": 3.640000104904175,
    "fees": 5.0,
    "rvol": 11.22,
    "atr": 0.1271,
@@ -53,15 +53,36 @@
    "stop": 2.45,
    "initial_stop": 2.45,
    "risk_ps": 0.05,
-   "high": 2.5299999713897705,
+   "high": 2.5399999618530273,
    "setup": "orb",
-   "last": 2.5299999713897705,
+   "last": 2.5399999618530273,
    "fees": 5.0,
    "rvol": 5.12,
    "atr": 0.0893,
    "stop_note": "initial",
    "gap_pct": 0.41,
    "stop_pct": 2.0,
+   "market_pct": 0.83,
+   "news_cat": null,
+   "news_headline": null
+  },
+  {
+   "sym": "AVH",
+   "qty": 452,
+   "entry": 5.09,
+   "entry_time": "2026-12-03T12:15:00+11:00",
+   "stop": 5.03,
+   "initial_stop": 5.03,
+   "risk_ps": 0.06,
+   "high": 5.079999923706055,
+   "setup": "orb",
+   "last": 5.070000171661377,
+   "fees": 5.0,
+   "rvol": 6.07,
+   "atr": 0.2171,
+   "stop_note": "initial",
+   "gap_pct": 2.23,
+   "stop_pct": 1.18,
    "market_pct": 0.83,
    "news_cat": null,
    "news_headline": null
@@ -310,13 +331,14 @@
   "entered": [
    "DRR",
    "SRG",
-   "CBO"
+   "CBO",
+   "AVH"
   ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.83,
-  "last_ts": "2026-12-03T12:10:00+11:00",
+  "last_ts": "2026-12-03T12:15:00+11:00",
   "log": [
    "09:15 Read 52 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
@@ -326,7 +348,8 @@
    "11:30 Hourly news check: 2 new price-sensitive announcements, 1 for shares the bot trades.",
    "11:10 BUY 478 SRG @ $3.620, stop $3.550 (breakout above $3.605)",
    "11:35 BUY 642 CBO @ $2.500, stop $2.450 (breakout above $2.480)",
-   "12:35 Hourly news check: 4 new price-sensitive announcements, 0 for shares the bot trades."
+   "12:35 Hourly news check: 4 new price-sensitive announcements, 0 for shares the bot trades.",
+   "12:15 BUY 452 AVH @ $5.090, stop $5.030 (breakout above $5.070)"
   ],
   "news": {
    "RWC": {
@@ -369,34 +392,34 @@
   "news_refreshed": true,
   "tracks": {
    "DRR": {
-    "pv": 2472746.768138012,
-    "v": 633941.0,
+    "pv": 2474007.2281604614,
+    "v": 634262.0,
     "low": 3.880000114440918,
-    "vwap": 3.9005944845624625
+    "vwap": 3.900607679729294
    },
    "CLW": {
-    "pv": 1530530.2060578668,
-    "v": 422205.0,
+    "pv": 1538273.6192480726,
+    "v": 424349.0,
     "low": 3.5999999046325684,
-    "vwap": 3.6250878271405282
+    "vwap": 3.6250200171275826
    },
    "SRG": {
-    "pv": 2043051.1988806722,
-    "v": 566045.0,
+    "pv": 2056294.7159171102,
+    "v": 569680.0,
     "low": 3.5299999713897705,
-    "vwap": 3.6093441314395007
+    "vwap": 3.609561009544148
    },
    "CBO": {
-    "pv": 568929.3541239102,
-    "v": 229180.0,
+    "pv": 569599.0341146786,
+    "v": 229444.0,
     "low": 2.440000057220459,
-    "vwap": 2.4824563841692564
+    "vwap": 2.4825187588896576
    },
    "AVH": {
-    "pv": 2475385.8672979674,
-    "v": 490837.0,
+    "pv": 2626471.867676894,
+    "v": 520637.0,
     "low": 4.989999771118164,
-    "vwap": 5.043193294918614
+    "vwap": 5.044727646473252
    }
   },
   "news_checked_at": "2026-12-03T12:35:05.702432+11:00",
@@ -411,7 +434,7 @@
   ]
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-03T12:35:05.702432+11:00",
+ "last_run": "2026-12-03T12:40:06.436085+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
