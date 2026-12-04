@@ -223,7 +223,7 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.2,
-  "last_ts": "2026-12-04T12:00:00+11:00",
+  "last_ts": "2026-12-04T12:05:00+11:00",
   "log": [
    "09:15 Read 43 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 250 pass the liquidity and volatility filters.",
@@ -287,23 +287,23 @@
   "news_refreshed": true,
   "tracks": {
    "IMD": {
-    "pv": 1560500.7975237372,
-    "v": 444448.0,
+    "pv": 1569759.1444323065,
+    "v": 447072.0,
     "low": 3.4600000381469727,
-    "vwap": 3.5110987056387635
+    "vwap": 3.5111998613921394
    },
    "CTD": {
-    "pv": 2412077.315980196,
-    "v": 602522.0,
+    "pv": 2416127.2592941127,
+    "v": 603540.0,
     "low": 3.940000057220459,
-    "vwap": 4.0033016487036095
+    "vwap": 4.0032595342381825
    }
   },
   "news_checked_at": "2026-12-04T11:35:05.598949+11:00",
   "news_today": []
  },
- "status": "Watching 2 stocks in play for breakouts",
- "last_run": "2026-12-04T12:25:05.985355+11:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-04T12:30:05.820132+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
