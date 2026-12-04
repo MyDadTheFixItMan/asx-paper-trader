@@ -223,12 +223,13 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.2,
-  "last_ts": "2026-12-04T11:05:00+11:00",
+  "last_ts": "2026-12-04T11:10:00+11:00",
   "log": [
    "09:15 Read 43 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 250 pass the liquidity and volatility filters.",
    "Stocks in play: IMD (9.51x), CTD (9.38x)",
-   "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades."
+   "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
+   "11:35 Hourly news check: 4 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "WAF": {
@@ -286,23 +287,23 @@
   "news_refreshed": true,
   "tracks": {
    "IMD": {
-    "pv": 1194398.128540834,
-    "v": 340125.0,
+    "pv": 1196560.2885839145,
+    "v": 340741.0,
     "low": 3.4600000381469727,
-    "vwap": 3.5116446263604084
+    "vwap": 3.511641653290665
    },
    "CTD": {
-    "pv": 2139795.435378631,
-    "v": 534199.0,
+    "pv": 2149451.5108381114,
+    "v": 536608.0,
     "low": 3.940000057220459,
-    "vwap": 4.005614827767613
+    "vwap": 4.005627032839822
    }
   },
-  "news_checked_at": "2026-12-04T10:30:06.438462+11:00",
+  "news_checked_at": "2026-12-04T11:35:05.598949+11:00",
   "news_today": []
  },
  "status": "Watching 2 stocks in play for breakouts",
- "last_run": "2026-12-04T11:30:05.781520+11:00",
+ "last_run": "2026-12-04T11:35:05.598949+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
