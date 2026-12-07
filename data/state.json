@@ -1,8 +1,30 @@
 {
  "start_capital": 10000,
- "cash": 9186.27,
+ "cash": 7020.55,
  "created": "2026-11-03T12:05:51.257495+11:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "MAD",
+   "qty": 340,
+   "entry": 6.23,
+   "entry_time": "2026-12-07T10:30:00+11:00",
+   "stop": 6.13,
+   "initial_stop": 6.13,
+   "risk_ps": 0.1,
+   "high": 6.269999980926514,
+   "setup": "orb",
+   "last": 6.135000228881836,
+   "fees": 5.0,
+   "rvol": 4.5,
+   "atr": 0.1982,
+   "stop_note": "initial",
+   "gap_pct": 0.74,
+   "stop_pct": 1.61,
+   "market_pct": 0.29,
+   "news_cat": null,
+   "news_headline": null
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-03",
@@ -199,19 +221,83 @@
  ],
  "day": {
   "date": "2026-12-07",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9186.27,
   "universe_size": 254,
-  "watchlist": [],
-  "entered": [],
-  "realized": 0.0,
-  "losses_in_row": 0,
+  "watchlist": [
+   {
+    "sym": "ACL",
+    "rvol": 22.12,
+    "or_high": 3.5199999809265137,
+    "or_low": 3.4800000190734863,
+    "or_open": 3.490000009536743,
+    "or_close": 3.5,
+    "atr": 0.0718,
+    "gap_pct": 0.87,
+    "news": null
+   },
+   {
+    "sym": "NAN",
+    "rvol": 5.45,
+    "or_high": 2.9700000286102295,
+    "or_low": 2.9149999618530273,
+    "or_open": 2.9200000762939453,
+    "or_close": 2.9600000381469727,
+    "atr": 0.0771,
+    "gap_pct": -0.34,
+    "news": null
+   },
+   {
+    "sym": "MAD",
+    "rvol": 4.5,
+    "or_high": 6.170000076293945,
+    "or_low": 6.079999923706055,
+    "or_open": 6.135000228881836,
+    "or_close": 6.170000076293945,
+    "atr": 0.1982,
+    "gap_pct": 0.74,
+    "news": null
+   },
+   {
+    "sym": "TPG",
+    "rvol": 3.9,
+    "or_high": 4.210000038146973,
+    "or_low": 4.139999866485596,
+    "or_open": 4.159999847412109,
+    "or_close": 4.190000057220459,
+    "atr": 0.0968,
+    "gap_pct": -0.48,
+    "news": null
+   },
+   {
+    "sym": "GLF",
+    "rvol": 3.02,
+    "or_high": 4.139999866485596,
+    "or_low": 4.099999904632568,
+    "or_open": 4.099999904632568,
+    "or_close": 4.130000114440918,
+    "atr": 0.1168,
+    "gap_pct": -0.73,
+    "news": null
+   }
+  ],
+  "entered": [
+   "MAD",
+   "TPG"
+  ],
+  "realized": -42.52,
+  "losses_in_row": 1,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.29,
+  "last_ts": "2026-12-07T14:00:00+11:00",
   "log": [
    "14:21 Read 97 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
-   "14:21 Scanned 1836 ASX listings; 253 pass the liquidity and volatility filters."
+   "14:21 Scanned 1836 ASX listings; 253 pass the liquidity and volatility filters.",
+   "Stocks in play: ACL (22.12x), NAN (5.45x), MAD (4.5x), TPG (3.9x), GLF (3.02x)",
+   "10:30 BUY 340 MAD @ $6.230, stop $6.130 (breakout above $6.170)",
+   "10:30 BUY 542 TPG @ $4.230, stop $4.180 (breakout above $4.210)",
+   "13:20 SELL 542 TPG @ $4.170 (Stop loss) net $-42.52",
+   "14:25 Hourly news check: 7 new price-sensitive announcements, 1 for shares the bot trades."
   ],
   "news": {
    "GMD": {
@@ -250,10 +336,53 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  }
+  },
+  "news_refreshed": true,
+  "tracks": {
+   "TPG": {
+    "pv": 17605667.3918902,
+    "v": 4188664.0,
+    "low": 4.139999866485596,
+    "vwap": 4.203170125818208
+   },
+   "GLF": {
+    "pv": 1091022.715494633,
+    "v": 265763.0,
+    "low": 4.079999923706055,
+    "vwap": 4.1052468383282585
+   },
+   "NAN": {
+    "pv": 602532.5856016477,
+    "v": 204891.0,
+    "low": 2.9100000858306885,
+    "vwap": 2.940746961075146
+   },
+   "ACL": {
+    "pv": 977631.2815413475,
+    "v": 278704.0,
+    "low": 3.4800000190734863,
+    "vwap": 3.5077762843064595
+   },
+   "MAD": {
+    "pv": 936206.8835021654,
+    "v": 150676.0,
+    "low": 6.079999923706055,
+    "vwap": 6.2133776016231215
+   }
+  },
+  "news_checked_at": "2026-12-07T14:25:05.787254+11:00",
+  "news_today": [
+   {
+    "key": "2924-03171623-6A1359207",
+    "sym": "BWP",
+    "time": "2026-12-07T11:49:35+11:00",
+    "category": "Dividend / buy-back",
+    "headline": "December 2026 Distribution Estimate"
+   }
+  ]
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-07T14:21:57.538824+11:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-07T14:25:05.787254+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],

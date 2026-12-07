@@ -1054,5 +1054,29 @@
   "news_headline": null,
   "setup": "orb",
   "reason": "End of day exit"
+ },
+ {
+  "id": 47,
+  "date": "2026-12-07",
+  "sym": "TPG",
+  "qty": 542,
+  "entry_time": "2026-12-07T10:30:00+11:00",
+  "entry_price": 4.23,
+  "exit_time": "2026-12-07T13:20:00+11:00",
+  "exit_price": 4.17,
+  "initial_stop": 4.18,
+  "fees": 10.0,
+  "gross": -32.52,
+  "net": -42.52,
+  "pct": -1.85,
+  "r": -1.2,
+  "rvol": 3.9,
+  "gap_pct": -0.48,
+  "stop_pct": 1.18,
+  "market_pct": 0.29,
+  "news_cat": null,
+  "news_headline": null,
+  "setup": "orb",
+  "reason": "Stop loss"
  }
 ]
