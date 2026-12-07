@@ -1078,5 +1078,29 @@
   "news_headline": null,
   "setup": "orb",
   "reason": "Stop loss"
+ },
+ {
+  "id": 48,
+  "date": "2026-12-07",
+  "sym": "MAD",
+  "qty": 340,
+  "entry_time": "2026-12-07T10:30:00+11:00",
+  "entry_price": 6.23,
+  "exit_time": "2026-12-07T14:20:00+11:00",
+  "exit_price": 6.12,
+  "initial_stop": 6.13,
+  "fees": 10.0,
+  "gross": -37.4,
+  "net": -47.4,
+  "pct": -2.24,
+  "r": -1.1,
+  "rvol": 4.5,
+  "gap_pct": 0.74,
+  "stop_pct": 1.61,
+  "market_pct": 0.29,
+  "news_cat": null,
+  "news_headline": null,
+  "setup": "orb",
+  "reason": "Stop loss"
  }
 ]
