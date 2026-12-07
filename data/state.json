@@ -198,94 +198,46 @@
   }
  ],
  "day": {
-  "date": "2026-12-04",
-  "phase": "closed",
+  "date": "2026-12-07",
+  "phase": "waiting_open",
   "start_equity": 9186.27,
-  "universe_size": 251,
-  "watchlist": [
-   {
-    "sym": "IMD",
-    "rvol": 9.51,
-    "or_high": 3.5399999618530273,
-    "or_low": 3.4600000381469727,
-    "or_open": 3.4600000381469727,
-    "or_close": 3.5199999809265137,
-    "atr": 0.1564,
-    "gap_pct": 0.58,
-    "news": null
-   },
-   {
-    "sym": "CTD",
-    "rvol": 9.38,
-    "or_high": 4.070000171661377,
-    "or_low": 3.9600000381469727,
-    "or_open": 3.9600000381469727,
-    "or_close": 4.019999980926514,
-    "atr": 0.2625,
-    "gap_pct": 0.25,
-    "news": null
-   }
-  ],
+  "universe_size": 254,
+  "watchlist": [],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.2,
-  "last_ts": "2026-12-04T15:50:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:15 Read 43 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
-   "09:15 Scanned 1836 ASX listings; 250 pass the liquidity and volatility filters.",
-   "Stocks in play: IMD (9.51x), CTD (9.38x)",
-   "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
-   "11:35 Hourly news check: 4 new price-sensitive announcements, 0 for shares the bot trades.",
-   "12:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "13:40 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
-   "14:40 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:40 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:50 Day closed. Equity $9,186.27 (+0.00).",
-   "16:15 Daily review done. See 'Learning from losses' on the dashboard.",
-   "16:15 News review done: today's announcements and price reactions recorded."
+   "14:21 Read 97 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
+   "14:21 Scanned 1836 ASX listings; 253 pass the liquidity and volatility filters."
   ],
   "news": {
-   "WAF": {
-    "category": "Exploration / drilling",
-    "headline": "WAF hits 33m at 5.9 g/t below M5 South underground reserve",
-    "time": "2026-12-03T10:47:38+11:00"
+   "GMD": {
+    "category": "Quarterly report",
+    "headline": "S&P DJI Announces December 2026 Quarterly Rebalance",
+    "time": "2026-12-04T17:37:19+11:00"
    },
-   "VNT": {
-    "category": "Guidance upgrade",
-    "headline": "Ventia awarded new fibre upgrade contract with NBN Co.",
-    "time": "2026-12-03T13:28:03+11:00"
-   },
-   "SSM": {
-    "category": "Contract / deal",
-    "headline": "Service Stream secures multi-year agreement with NBN",
-    "time": "2026-12-03T13:53:48+11:00"
-   },
-   "DPM": {
-    "category": "Dividend / buy-back",
-    "headline": "Dividend/Distribution - DPM",
-    "time": "2026-12-04T08:22:17+11:00"
-   },
-   "TPG": {
+   "FBU": {
     "category": "Other",
-    "headline": "Lower depreciation and amortisation outlook",
-    "time": "2026-12-04T08:49:37+11:00"
+    "headline": "FBU update on Residential & Development strategic review",
+    "time": "2026-12-07T07:30:29+11:00"
    },
-   "CIP": {
+   "MTS": {
+    "category": "Results",
+    "headline": "Appendix 4D and FY27 Half Year Financial Report",
+    "time": "2026-12-07T08:33:29+11:00"
+   },
+   "INA": {
+    "category": "Takeover / merger",
+    "headline": "Update on Warburg Pincus non-exclusive proposal",
+    "time": "2026-12-07T09:12:50+11:00"
+   },
+   "BWP": {
     "category": "Dividend / buy-back",
-    "headline": "December 2026 Distribution Declaration",
-    "time": "2026-12-04T08:51:22+11:00"
-   },
-   "PMV": {
-    "category": "Management change",
-    "headline": "PMV FY26 AGM Chair's Address to Shareholders",
-    "time": "2026-12-04T09:30:07+11:00"
-   },
-   "NEU": {
-    "category": "Regulatory / clinical",
-    "headline": "US patent allowance for NNZ-2591 in Prader-Willi syndrome",
-    "time": "2026-12-04T09:49:17+11:00"
+    "headline": "December 2026 Distribution Estimate",
+    "time": "2026-12-07T11:49:35+11:00"
    }
   },
   "news_rules": {
@@ -298,29 +250,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "IMD": {
-    "pv": 3415055.254819473,
-    "v": 975611.0,
-    "low": 3.4600000381469727,
-    "vwap": 3.500427173145314
-   },
-   "CTD": {
-    "pv": 8210444.572877248,
-    "v": 2057954.0,
-    "low": 3.9000000953674316,
-    "vwap": 3.989615206597061
-   }
-  },
-  "news_checked_at": "2026-12-04T15:40:06.338752+11:00",
-  "news_today": [],
-  "end_equity": 9186.27,
-  "reviewed": true
+  }
  },
- "status": "Market closed today",
- "last_run": "2026-12-05T00:41:25.196402+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-07T14:21:57.538824+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
