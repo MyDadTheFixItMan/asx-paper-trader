@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-04T16:15+11:00",
- "events": 11915,
- "measured": 9907,
+ "updated": "2026-12-07T16:15+11:00",
+ "events": 12000,
+ "measured": 9970,
  "first_day": "2026-07-29",
  "rules": {
   "block": [
    "Quarterly report",
-   "Contract / deal"
+   "Contract / deal",
+   "Trading halt"
   ],
   "boost": [
    "Results",
@@ -17,43 +18,43 @@
  "categories": [
   {
    "category": "Results",
-   "n": 832,
-   "avg_gap_pct": 0.67,
-   "avg_move_after_open_pct": -0.46,
-   "pct_up_after_open": 45.7,
+   "n": 835,
+   "avg_gap_pct": 0.65,
+   "avg_move_after_open_pct": -0.48,
+   "pct_up_after_open": 45.5,
    "n_gap_up": 461,
    "gap_up_then_move_pct": 0.35,
    "gap_up_pct_up": 53.8
   },
   {
    "category": "Other",
-   "n": 529,
-   "avg_gap_pct": 0.35,
-   "avg_move_after_open_pct": -0.44,
-   "pct_up_after_open": 43.9,
-   "n_gap_up": 256,
-   "gap_up_then_move_pct": -0.32,
-   "gap_up_pct_up": 45.7
+   "n": 534,
+   "avg_gap_pct": 0.37,
+   "avg_move_after_open_pct": -0.42,
+   "pct_up_after_open": 44.0,
+   "n_gap_up": 260,
+   "gap_up_then_move_pct": -0.26,
+   "gap_up_pct_up": 46.2
   },
   {
    "category": "Quarterly report",
-   "n": 211,
-   "avg_gap_pct": 0.18,
-   "avg_move_after_open_pct": -1.58,
-   "pct_up_after_open": 34.6,
-   "n_gap_up": 107,
-   "gap_up_then_move_pct": -1.08,
-   "gap_up_pct_up": 35.5
+   "n": 212,
+   "avg_gap_pct": 0.2,
+   "avg_move_after_open_pct": -1.57,
+   "pct_up_after_open": 34.4,
+   "n_gap_up": 108,
+   "gap_up_then_move_pct": -1.07,
+   "gap_up_pct_up": 35.2
   },
   {
    "category": "Exploration / drilling",
-   "n": 163,
-   "avg_gap_pct": 0.72,
-   "avg_move_after_open_pct": 0.06,
-   "pct_up_after_open": 49.1,
-   "n_gap_up": 89,
-   "gap_up_then_move_pct": 1.41,
-   "gap_up_pct_up": 56.2
+   "n": 164,
+   "avg_gap_pct": 0.75,
+   "avg_move_after_open_pct": 0.08,
+   "pct_up_after_open": 49.4,
+   "n_gap_up": 90,
+   "gap_up_then_move_pct": 1.42,
+   "gap_up_pct_up": 56.7
   },
   {
    "category": "Dividend / buy-back",
@@ -66,6 +67,16 @@
    "gap_up_pct_up": 52.1
   },
   {
+   "category": "Takeover / merger",
+   "n": 137,
+   "avg_gap_pct": 2.68,
+   "avg_move_after_open_pct": -0.44,
+   "pct_up_after_open": 46.7,
+   "n_gap_up": 65,
+   "gap_up_then_move_pct": -0.24,
+   "gap_up_pct_up": 47.7
+  },
+  {
    "category": "Management change",
    "n": 137,
    "avg_gap_pct": -0.21,
@@ -76,41 +87,31 @@
    "gap_up_pct_up": 41.7
   },
   {
-   "category": "Takeover / merger",
-   "n": 136,
-   "avg_gap_pct": 2.77,
-   "avg_move_after_open_pct": -0.39,
-   "pct_up_after_open": 47.1,
-   "n_gap_up": 65,
-   "gap_up_then_move_pct": -0.24,
-   "gap_up_pct_up": 47.7
-  },
-  {
    "category": "Contract / deal",
-   "n": 92,
-   "avg_gap_pct": 1.63,
-   "avg_move_after_open_pct": -0.59,
-   "pct_up_after_open": 47.8,
+   "n": 93,
+   "avg_gap_pct": 1.61,
+   "avg_move_after_open_pct": -0.58,
+   "pct_up_after_open": 47.3,
    "n_gap_up": 48,
    "gap_up_then_move_pct": -0.81,
    "gap_up_pct_up": 43.8
   },
   {
    "category": "Trading halt",
-   "n": 73,
-   "avg_gap_pct": -1.06,
-   "avg_move_after_open_pct": -0.85,
-   "pct_up_after_open": 43.8,
-   "n_gap_up": 29,
-   "gap_up_then_move_pct": -1.1,
-   "gap_up_pct_up": 41.4
+   "n": 76,
+   "avg_gap_pct": -0.11,
+   "avg_move_after_open_pct": -0.82,
+   "pct_up_after_open": 42.1,
+   "n_gap_up": 32,
+   "gap_up_then_move_pct": -1.0,
+   "gap_up_pct_up": 37.5
   },
   {
    "category": "Acquisition / sale",
-   "n": 64,
-   "avg_gap_pct": 1.5,
-   "avg_move_after_open_pct": 0.6,
-   "pct_up_after_open": 51.6,
+   "n": 65,
+   "avg_gap_pct": 1.47,
+   "avg_move_after_open_pct": 0.59,
+   "pct_up_after_open": 50.8,
    "n_gap_up": 39,
    "gap_up_then_move_pct": 0.84,
    "gap_up_pct_up": 53.8
