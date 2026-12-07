@@ -267,7 +267,7 @@
   "losses_in_row": 2,
   "no_new_entries": false,
   "market_change_pct": 0.29,
-  "last_ts": "2026-12-07T14:55:00+11:00",
+  "last_ts": "2026-12-07T15:00:00+11:00",
   "log": [
    "14:21 Read 97 price-sensitive ASX announcements; 5 are for shares the bot can trade.",
    "14:21 Scanned 1836 ASX listings; 253 pass the liquidity and volatility filters.",
@@ -276,7 +276,8 @@
    "10:30 BUY 542 TPG @ $4.230, stop $4.180 (breakout above $4.210)",
    "13:20 SELL 542 TPG @ $4.170 (Stop loss) net $-42.52",
    "14:25 Hourly news check: 7 new price-sensitive announcements, 1 for shares the bot trades.",
-   "14:20 SELL 340 MAD @ $6.120 (Stop loss) net $-47.40"
+   "14:20 SELL 340 MAD @ $6.120 (Stop loss) net $-47.40",
+   "15:25 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "GMD": {
@@ -319,37 +320,37 @@
   "news_refreshed": true,
   "tracks": {
    "TPG": {
-    "pv": 20087078.403059635,
-    "v": 4779318.0,
+    "pv": 20480025.785425816,
+    "v": 4872360.0,
     "low": 4.139999866485596,
-    "vwap": 4.202917320642744
+    "vwap": 4.20330718284893
    },
    "GLF": {
-    "pv": 1331860.504108747,
-    "v": 324468.0,
+    "pv": 1347593.1443279586,
+    "v": 328299.0,
     "low": 4.079999923706055,
-    "vwap": 4.104751482761773
+    "vwap": 4.104773832171157
    },
    "NAN": {
-    "pv": 676005.2024409771,
-    "v": 230078.0,
+    "pv": 678638.9525127411,
+    "v": 230981.0,
     "low": 2.9100000858306885,
-    "vwap": 2.938156635753862
+    "vwap": 2.9380726229115863
    },
    "ACL": {
-    "pv": 1002047.874830405,
-    "v": 285702.0,
+    "pv": 1002221.8748313587,
+    "v": 285752.0,
     "low": 3.4800000190734863,
-    "vwap": 3.507318376596611
+    "vwap": 3.5073135965150155
    },
    "MAD": {
-    "pv": 1028008.1405269303,
-    "v": 165621.0,
+    "pv": 1043599.920785109,
+    "v": 168159.0,
     "low": 6.079999923706055,
-    "vwap": 6.206991507882034
+    "vwap": 6.206030725593688
    }
   },
-  "news_checked_at": "2026-12-07T14:25:05.787254+11:00",
+  "news_checked_at": "2026-12-07T15:25:05.808517+11:00",
   "news_today": [
    {
     "key": "2924-03171623-6A1359207",
@@ -361,7 +362,7 @@
   ]
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-07T15:20:05.465482+11:00",
+ "last_run": "2026-12-07T15:25:05.808517+11:00",
  "learning": {
   "risk_multiplier": 0.562,
   "blocks": [],
