@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T21:51+11:00",
- "events": 12103,
- "measured": 10045,
+ "updated": "2026-12-09T22:08+11:00",
+ "events": 12202,
+ "measured": 10123,
  "first_day": "2026-07-29",
  "rules": {
   "block": [
@@ -28,13 +28,13 @@
   },
   {
    "category": "Other",
-   "n": 543,
-   "avg_gap_pct": 0.34,
-   "avg_move_after_open_pct": -0.41,
-   "pct_up_after_open": 44.2,
-   "n_gap_up": 265,
-   "gap_up_then_move_pct": -0.25,
-   "gap_up_pct_up": 46.8
+   "n": 551,
+   "avg_gap_pct": 0.36,
+   "avg_move_after_open_pct": -0.44,
+   "pct_up_after_open": 43.9,
+   "n_gap_up": 271,
+   "gap_up_then_move_pct": -0.29,
+   "gap_up_pct_up": 46.5
   },
   {
    "category": "Quarterly report",
@@ -48,20 +48,20 @@
   },
   {
    "category": "Exploration / drilling",
-   "n": 166,
-   "avg_gap_pct": 0.77,
-   "avg_move_after_open_pct": 0.05,
-   "pct_up_after_open": 48.8,
-   "n_gap_up": 92,
-   "gap_up_then_move_pct": 1.33,
-   "gap_up_pct_up": 55.4
+   "n": 171,
+   "avg_gap_pct": 0.78,
+   "avg_move_after_open_pct": -0.05,
+   "pct_up_after_open": 48.5,
+   "n_gap_up": 95,
+   "gap_up_then_move_pct": 1.1,
+   "gap_up_pct_up": 54.7
   },
   {
    "category": "Dividend / buy-back",
-   "n": 147,
+   "n": 148,
    "avg_gap_pct": 0.37,
-   "avg_move_after_open_pct": -0.22,
-   "pct_up_after_open": 41.5,
+   "avg_move_after_open_pct": -0.23,
+   "pct_up_after_open": 41.2,
    "n_gap_up": 72,
    "gap_up_then_move_pct": 0.14,
    "gap_up_pct_up": 51.4
@@ -88,23 +88,23 @@
   },
   {
    "category": "Contract / deal",
-   "n": 93,
-   "avg_gap_pct": 1.61,
+   "n": 94,
+   "avg_gap_pct": 1.63,
    "avg_move_after_open_pct": -0.58,
-   "pct_up_after_open": 47.3,
-   "n_gap_up": 48,
-   "gap_up_then_move_pct": -0.81,
-   "gap_up_pct_up": 43.8
+   "pct_up_after_open": 46.8,
+   "n_gap_up": 49,
+   "gap_up_then_move_pct": -0.79,
+   "gap_up_pct_up": 42.9
   },
   {
    "category": "Trading halt",
-   "n": 77,
-   "avg_gap_pct": -0.16,
-   "avg_move_after_open_pct": -0.78,
-   "pct_up_after_open": 42.9,
-   "n_gap_up": 32,
-   "gap_up_then_move_pct": -1.0,
-   "gap_up_pct_up": 37.5
+   "n": 82,
+   "avg_gap_pct": 0.26,
+   "avg_move_after_open_pct": -0.64,
+   "pct_up_after_open": 46.3,
+   "n_gap_up": 35,
+   "gap_up_then_move_pct": -0.83,
+   "gap_up_pct_up": 42.9
   },
   {
    "category": "Acquisition / sale",
