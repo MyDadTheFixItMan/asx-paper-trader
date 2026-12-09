@@ -214,108 +214,26 @@
   }
  ],
  "day": {
-  "date": "2026-12-08",
-  "phase": "closed",
-  "start_equity": 9096.35,
-  "universe_size": 252,
-  "watchlist": [
-   {
-    "sym": "NWL",
-    "rvol": 32.66,
-    "or_high": 17.479999542236328,
-    "or_low": 17.229999542236328,
-    "or_open": 17.229999542236328,
-    "or_close": 17.399999618530273,
-    "atr": 0.5575,
-    "gap_pct": 0.23,
-    "news": null
-   },
-   {
-    "sym": "SIG",
-    "rvol": 3.15,
-    "or_high": 2.759999990463257,
-    "or_low": 2.744999885559082,
-    "or_open": 2.75,
-    "or_close": 2.759999990463257,
-    "atr": 0.0511,
-    "gap_pct": 0.73,
-    "news": null
-   }
-  ],
-  "entered": [
-   "NWL"
-  ],
-  "realized": -42.7,
-  "losses_in_row": 1,
+  "date": "2026-12-09",
+  "phase": "waiting_open",
+  "start_equity": 9053.65,
+  "universe_size": 251,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.28,
-  "last_ts": "2026-12-08T15:50:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "18:37 Read 112 price-sensitive ASX announcements; 14 are for shares the bot can trade.",
-   "18:37 Scanned 1836 ASX listings; 251 pass the liquidity and volatility filters.",
-   "Stocks in play: NWL (32.66x), SIG (3.15x)",
-   "10:35 BUY 109 NWL @ $17.510, stop $17.230 (breakout above $17.480)",
-   "11:25 SELL 109 NWL @ $17.210 (Stop loss) net $-42.70",
-   "15:50 Day closed. Equity $9,053.65 (-42.70).",
-   "21:50 Hourly news check: 27 new price-sensitive announcements, 6 for shares the bot trades.",
-   "21:50 Daily review done. See 'Learning from losses' on the dashboard.",
-   "21:50 News review done: today's announcements and price reactions recorded."
+   "17:40 Read 125 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
+   "17:40 Scanned 1836 ASX listings; 250 pass the liquidity and volatility filters."
   ],
   "news": {
-   "BWP": {
-    "category": "Dividend / buy-back",
-    "headline": "December 2026 Distribution Estimate",
-    "time": "2026-12-07T11:49:35+11:00"
-   },
-   "WTC": {
-    "category": "Other",
-    "headline": "Richard White enters new Collar Arrangement via RealWise",
-    "time": "2026-12-07T18:08:32+11:00"
-   },
-   "RWC": {
-    "category": "Trading halt",
-    "headline": "Suspension from Quotation",
-    "time": "2026-12-07T19:01:42+11:00"
-   },
-   "CKF": {
-    "category": "Results",
-    "headline": "Appendix 4D & HY27 Financial Report",
-    "time": "2026-12-08T08:14:55+11:00"
-   },
-   "NST": {
-    "category": "Takeover / merger",
-    "headline": "Northern Star Rejects Gold Fields' Revised Proposal",
-    "time": "2026-12-08T08:16:20+11:00"
-   },
-   "DPM": {
-    "category": "Other",
-    "headline": "DPM Announces HG MRE at Block 250 and Updates Chelopech MRE",
-    "time": "2026-12-08T08:19:10+11:00"
-   },
-   "GMD": {
-    "category": "Other",
-    "headline": "Presentation - Leonora Site Visit",
-    "time": "2026-12-08T08:19:55+11:00"
-   },
-   "SX2": {
-    "category": "Other",
-    "headline": "SX2 Deepest Hole hits Gold 1.6km below surface - Rising Sun",
-    "time": "2026-12-08T08:52:00+11:00"
-   },
-   "BNZ": {
-    "category": "Other",
-    "headline": "Icon Repeats Down Plunge, Driving Major Expansion",
-    "time": "2026-12-08T09:20:20+11:00"
-   },
-   "CYL": {
-    "category": "Regulatory / clinical",
-    "headline": "Old Highway approvals received, open pit mining to commence",
-    "time": "2026-12-08T09:27:35+11:00"
-   },
    "INA": {
     "category": "Trading halt",
-    "headline": "Pause in Trading",
-    "time": "2026-12-08T09:58:25+11:00"
+    "headline": "Trading Halt",
+    "time": "2026-12-08T10:36:15+11:00"
    },
    "CHC": {
     "category": "Dividend / buy-back",
@@ -331,6 +249,16 @@
     "category": "Other",
     "headline": "Woolworths investigating further cyber security incident",
     "time": "2026-12-08T14:49:21+11:00"
+   },
+   "BRE": {
+    "category": "Other",
+    "headline": "BRE Targets First Rare Earth Concentrate Exports in 2030",
+    "time": "2026-12-09T08:44:45+11:00"
+   },
+   "PME": {
+    "category": "Other",
+    "headline": "PME signs 5-year A$83M Open Archive deal with Sutter Health",
+    "time": "2026-12-09T10:54:35+11:00"
    }
   },
   "news_rules": {
@@ -344,72 +272,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "SIG": {
-    "pv": 41790080.881192446,
-    "v": 15302209.0,
-    "low": 2.700000047683716,
-    "vwap": 2.7309835384677106
-   },
-   "NWL": {
-    "pv": 21794016.52593867,
-    "v": 1255709.0,
-    "low": 17.149999618530273,
-    "vwap": 17.355945148070667
-   }
-  },
-  "end_equity": 9053.65,
-  "news_checked_at": "2026-12-08T21:50:50.794276+11:00",
-  "news_today": [
-   {
-    "key": "2924-03172176-2A1715889",
-    "sym": "INA",
-    "time": "2026-12-08T10:36:15+11:00",
-    "category": "Trading halt",
-    "headline": "Trading Halt"
-   },
-   {
-    "key": "2924-03172212-2A1715918",
-    "sym": "CHC",
-    "time": "2026-12-08T12:12:00+11:00",
-    "category": "Dividend / buy-back",
-    "headline": "Dividend/Distribution - CHC"
-   },
-   {
-    "key": "2924-03172261-2A1715942",
-    "sym": "MP1",
-    "time": "2026-12-08T13:26:16+11:00",
-    "category": "Trading halt",
-    "headline": "Pause in Trading"
-   },
-   {
-    "key": "2924-03172278-2A1715947",
-    "sym": "MP1",
-    "time": "2026-12-08T14:07:51+11:00",
-    "category": "Trading halt",
-    "headline": "Trading Halt"
-   },
-   {
-    "key": "2924-03172291-2A1715949",
-    "sym": "INA",
-    "time": "2026-12-08T14:42:26+11:00",
-    "category": "Trading halt",
-    "headline": "Update on AVID non-exclusive proposal"
-   },
-   {
-    "key": "2924-03172292-2A1715955",
-    "sym": "WOW",
-    "time": "2026-12-08T14:49:21+11:00",
-    "category": "Other",
-    "headline": "Woolworths investigating further cyber security incident"
-   }
-  ],
-  "reviewed": true
+  }
  },
- "status": "Day finished. Equity $9,053.65",
- "last_run": "2026-12-08T21:50:50.794276+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-09T17:40:11.167791+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
