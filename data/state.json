@@ -287,8 +287,8 @@
    ]
   }
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-11T22:31:58.535947+11:00",
+ "status": "Market closed today",
+ "last_run": "2026-12-12T01:55:46.737951+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
