@@ -222,7 +222,7 @@
   }
  ],
  "day": {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "phase": "waiting_open",
   "start_equity": 9014.81,
   "universe_size": 246,
@@ -234,20 +234,10 @@
   "market_change_pct": null,
   "last_ts": null,
   "log": [
-   "22:31 Read 86 price-sensitive ASX announcements; 7 are for shares the bot can trade.",
-   "22:31 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters."
+   "20:58 Read 121 price-sensitive ASX announcements; 12 are for shares the bot can trade.",
+   "20:58 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters."
   ],
   "news": {
-   "INA": {
-    "category": "Trading halt",
-    "headline": "Trading Halt",
-    "time": "2026-12-10T10:10:55+11:00"
-   },
-   "WPR": {
-    "category": "Dividend / buy-back",
-    "headline": "Dividend/Distribution - WPR",
-    "time": "2026-12-10T16:51:31+11:00"
-   },
    "SX2": {
     "category": "Trading halt",
     "headline": "Pause in trading",
@@ -272,6 +262,41 @@
     "category": "Dividend / buy-back",
     "headline": "Dividend/Distribution - GMG",
     "time": "2026-12-11T16:24:51+11:00"
+   },
+   "PRU": {
+    "category": "Dividend / buy-back",
+    "headline": "PRU Capital Reduction and Special Dividend",
+    "time": "2026-12-14T08:16:41+11:00"
+   },
+   "APA": {
+    "category": "Trading halt",
+    "headline": "Trading Halt",
+    "time": "2026-12-14T08:47:01+11:00"
+   },
+   "VMM": {
+    "category": "Contract / deal",
+    "headline": "Colossus Installation Licence Update",
+    "time": "2026-12-14T09:14:46+11:00"
+   },
+   "WOW": {
+    "category": "Other",
+    "headline": "Further update on criminal cyber incidents",
+    "time": "2026-12-14T09:17:11+11:00"
+   },
+   "TEA": {
+    "category": "Acquisition / sale",
+    "headline": "Acquisition of Total Hoists & Cranes",
+    "time": "2026-12-14T09:44:56+11:00"
+   },
+   "MGH": {
+    "category": "Takeover / merger",
+    "headline": "Receipt of Non-Binding Indicative Offer",
+    "time": "2026-12-14T09:45:31+11:00"
+   },
+   "APZ": {
+    "category": "Dividend / buy-back",
+    "headline": "Dividend/Distribution - APZ",
+    "time": "2026-12-14T10:38:51+11:00"
    }
   },
   "news_rules": {
@@ -287,8 +312,8 @@
    ]
   }
  },
- "status": "Market closed today",
- "last_run": "2026-12-12T01:55:46.737951+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-14T20:58:20.083922+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
