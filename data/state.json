@@ -222,10 +222,10 @@
   }
  ],
  "day": {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "phase": "waiting_open",
   "start_equity": 9014.81,
-  "universe_size": 246,
+  "universe_size": 245,
   "watchlist": [],
   "entered": [],
   "realized": 0.0,
@@ -234,69 +234,74 @@
   "market_change_pct": null,
   "last_ts": null,
   "log": [
-   "20:58 Read 121 price-sensitive ASX announcements; 12 are for shares the bot can trade.",
-   "20:58 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters."
+   "09:15 Read 71 price-sensitive ASX announcements; 13 are for shares the bot can trade.",
+   "09:15 Scanned 1836 ASX listings; 244 pass the liquidity and volatility filters."
   ],
   "news": {
-   "SX2": {
-    "category": "Trading halt",
-    "headline": "Pause in trading",
-    "time": "2026-12-11T10:03:40+11:00"
-   },
-   "CQR": {
+   "CQE": {
     "category": "Dividend / buy-back",
-    "headline": "Dividend/Distribution - CQR",
-    "time": "2026-12-11T11:46:05+11:00"
+    "headline": "Dividend/Distribution - CQE",
+    "time": "2026-12-15T11:40:42+11:00"
    },
-   "MIN": {
+   "MAQ": {
     "category": "Contract / deal",
-    "headline": "MinRes and POSCO Holdings complete lithium partnership",
-    "time": "2026-12-11T13:02:00+11:00"
+    "headline": "MAQ signs IC3SW customer contract and secures funding",
+    "time": "2026-12-15T12:07:42+11:00"
    },
-   "EOS": {
+   "NXT": {
     "category": "Other",
-    "headline": "Business Update",
-    "time": "2026-12-11T15:29:01+11:00"
+    "headline": "NEXTDC Draws A$1,200 Million of Committed Funding",
+    "time": "2026-12-15T12:49:07+11:00"
    },
-   "GMG": {
-    "category": "Dividend / buy-back",
-    "headline": "Dividend/Distribution - GMG",
-    "time": "2026-12-11T16:24:51+11:00"
-   },
-   "PRU": {
-    "category": "Dividend / buy-back",
-    "headline": "PRU Capital Reduction and Special Dividend",
-    "time": "2026-12-14T08:16:41+11:00"
-   },
-   "APA": {
-    "category": "Trading halt",
-    "headline": "Trading Halt",
-    "time": "2026-12-14T08:47:01+11:00"
-   },
-   "VMM": {
-    "category": "Contract / deal",
-    "headline": "Colossus Installation Licence Update",
-    "time": "2026-12-14T09:14:46+11:00"
-   },
-   "WOW": {
-    "category": "Other",
-    "headline": "Further update on criminal cyber incidents",
-    "time": "2026-12-14T09:17:11+11:00"
-   },
-   "TEA": {
-    "category": "Acquisition / sale",
-    "headline": "Acquisition of Total Hoists & Cranes",
-    "time": "2026-12-14T09:44:56+11:00"
-   },
-   "MGH": {
+   "INA": {
     "category": "Takeover / merger",
-    "headline": "Receipt of Non-Binding Indicative Offer",
-    "time": "2026-12-14T09:45:31+11:00"
+    "headline": "Acquisition of Peet Unconditional",
+    "time": "2026-12-15T15:23:27+11:00"
    },
-   "APZ": {
+   "RGN": {
+    "category": "Results",
+    "headline": "RGN Half Year FY27 Distribution",
+    "time": "2026-12-15T16:20:43+11:00"
+   },
+   "BNZ": {
+    "category": "Other",
+    "headline": "October 2026 Financial and Management Reports",
+    "time": "2026-12-15T17:29:23+11:00"
+   },
+   "NHC": {
     "category": "Dividend / buy-back",
-    "headline": "Dividend/Distribution - APZ",
-    "time": "2026-12-14T10:38:51+11:00"
+    "headline": "New Hope issues A$500m of Hybrid Securities",
+    "time": "2026-12-15T18:22:08+11:00"
+   },
+   "GTK": {
+    "category": "Contract / deal",
+    "headline": "Gentrack contracts with new customer for g2",
+    "time": "2026-12-16T07:30:06+11:00"
+   },
+   "MND": {
+    "category": "Contract / deal",
+    "headline": "Kerman secures construction contract with Rio Tinto",
+    "time": "2026-12-16T08:18:36+11:00"
+   },
+   "TLX": {
+    "category": "Regulatory / clinical",
+    "headline": "Telix Files TLX250-Px - Zircaix - BLA with U.S. FDA",
+    "time": "2026-12-16T08:22:36+11:00"
+   },
+   "AOV": {
+    "category": "Management change",
+    "headline": "Appointment of Aaron Canning as Amotiv Interim CEO",
+    "time": "2026-12-16T08:23:41+11:00"
+   },
+   "SX2": {
+    "category": "Capital raising",
+    "headline": "SX2 Announces Upsize of Private Placement to US$175M",
+    "time": "2026-12-16T08:47:51+11:00"
+   },
+   "CBO": {
+    "category": "Results",
+    "headline": "Completion of USA harvest and Business Update",
+    "time": "2026-12-16T09:05:02+11:00"
    }
   },
   "news_rules": {
@@ -313,7 +318,7 @@
   }
  },
  "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-14T20:58:20.083922+11:00",
+ "last_run": "2026-12-16T09:15:05.937956+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
