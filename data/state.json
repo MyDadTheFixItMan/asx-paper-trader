@@ -223,19 +223,77 @@
  ],
  "day": {
   "date": "2026-12-16",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9014.81,
   "universe_size": 245,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "TWE",
+    "rvol": 10.74,
+    "or_high": 6.659999847412109,
+    "or_low": 6.5,
+    "or_open": 6.510000228881836,
+    "or_close": 6.545000076293945,
+    "atr": 0.1396,
+    "gap_pct": 1.09,
+    "news": null
+   },
+   {
+    "sym": "PXA",
+    "rvol": 4.74,
+    "or_high": 7.224999904632568,
+    "or_low": 7.070000171661377,
+    "or_open": 7.099999904632568,
+    "or_close": 7.224999904632568,
+    "atr": 0.2225,
+    "gap_pct": 0.42,
+    "news": null
+   },
+   {
+    "sym": "WGN",
+    "rvol": 3.35,
+    "or_high": 4.175000190734863,
+    "or_low": 4.130000114440918,
+    "or_open": 4.150000095367432,
+    "or_close": 4.175000190734863,
+    "atr": 0.1471,
+    "gap_pct": 0.0,
+    "news": null
+   },
+   {
+    "sym": "DOW",
+    "rvol": 3.25,
+    "or_high": 7.820000171661377,
+    "or_low": 7.739999771118164,
+    "or_open": 7.769999980926514,
+    "or_close": 7.820000171661377,
+    "atr": 0.1604,
+    "gap_pct": -0.64,
+    "news": null
+   },
+   {
+    "sym": "A2M",
+    "rvol": 3.2,
+    "or_high": 5.989999771118164,
+    "or_low": 5.875,
+    "or_open": 5.885000228881836,
+    "or_close": 5.940000057220459,
+    "atr": 0.1375,
+    "gap_pct": 0.26,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": -1.0,
+  "last_ts": "2026-12-16T10:05:00+11:00",
   "log": [
    "09:15 Read 71 price-sensitive ASX announcements; 13 are for shares the bot can trade.",
-   "09:15 Scanned 1836 ASX listings; 244 pass the liquidity and volatility filters."
+   "09:15 Scanned 1836 ASX listings; 244 pass the liquidity and volatility filters.",
+   "Stocks in play: TWE (10.74x), PXA (4.74x), WGN (3.35x), DOW (3.25x), A2M (3.2x)",
+   "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "CQE": {
@@ -321,10 +379,44 @@
     "Acquisition / sale"
    ]
   },
-  "news_refreshed": true
+  "news_refreshed": true,
+  "tracks": {
+   "TWE": {
+    "pv": 1664750.4104126294,
+    "v": 252791.0,
+    "low": 6.5,
+    "vwap": 6.585481328103569
+   },
+   "A2M": {
+    "pv": 465193.996304671,
+    "v": 78256.0,
+    "low": 5.875,
+    "vwap": 5.944515389295018
+   },
+   "DOW": {
+    "pv": 296955.75625022256,
+    "v": 38231.0,
+    "low": 7.739999771118164,
+    "vwap": 7.7674075030792435
+   },
+   "PXA": {
+    "pv": 248820.83381732306,
+    "v": 34790.0,
+    "low": 7.070000171661377,
+    "vwap": 7.15207915542751
+   },
+   "WGN": {
+    "pv": 95348.12843608856,
+    "v": 22948.0,
+    "low": 4.130000114440918,
+    "vwap": 4.154964634656117
+   }
+  },
+  "news_checked_at": "2026-12-16T10:30:06.304595+11:00",
+  "news_today": []
  },
- "status": "Building the opening range (prices are ~20 min delayed)",
- "last_run": "2026-12-16T10:25:06.140621+11:00",
+ "status": "Watching 5 stocks in play for breakouts",
+ "last_run": "2026-12-16T10:30:06.304595+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
