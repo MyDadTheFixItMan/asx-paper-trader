@@ -302,6 +302,11 @@
     "category": "Results",
     "headline": "Completion of USA harvest and Business Update",
     "time": "2026-12-16T09:05:02+11:00"
+   },
+   "VEA": {
+    "category": "Contract / deal",
+    "headline": "Geelong Refining Margin and Update on Fuel Supply Agreement",
+    "time": "2026-12-16T09:53:36+11:00"
    }
   },
   "news_rules": {
@@ -315,10 +320,11 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  }
+  },
+  "news_refreshed": true
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-16T09:15:05.937956+11:00",
+ "status": "Building the opening range (prices are ~20 min delayed)",
+ "last_run": "2026-12-16T10:00:06.402865+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
