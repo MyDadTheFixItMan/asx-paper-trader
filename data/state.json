@@ -13,7 +13,7 @@
    "risk_ps": 0.07,
    "high": 6.204999923706055,
    "setup": "orb",
-   "last": 6.190000057220459,
+   "last": 6.204999923706055,
    "fees": 5.0,
    "rvol": 3.2,
    "atr": 0.1375,
@@ -356,7 +356,7 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": -1.0,
-  "last_ts": "2026-12-16T13:10:00+11:00",
+  "last_ts": "2026-12-16T13:15:00+11:00",
   "log": [
    "09:15 Read 71 price-sensitive ASX announcements; 13 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 244 pass the liquidity and volatility filters.",
@@ -366,7 +366,8 @@
    "10:35 BUY 287 DOW @ $7.840, stop $7.750 (breakout above $7.820)",
    "11:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
    "11:20 BUY 447 WGN @ $4.190, stop $4.130 (breakout above $4.175)",
-   "12:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades."
+   "12:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
+   "13:40 Hourly news check: 5 new price-sensitive announcements, 1 for shares the bot trades."
   ],
   "news": {
    "CQE": {
@@ -455,41 +456,49 @@
   "news_refreshed": true,
   "tracks": {
    "TWE": {
-    "pv": 14093076.850689571,
-    "v": 2141835.0,
+    "pv": 14122840.085460028,
+    "v": 2146348.0,
     "low": 6.5,
-    "vwap": 6.579907813015275
+    "vwap": 6.579939546364349
    },
    "A2M": {
-    "pv": 8378020.770089308,
-    "v": 1370981.0,
+    "pv": 8527099.769324938,
+    "v": 1395026.0,
     "low": 5.875,
-    "vwap": 6.1109678179998905
+    "vwap": 6.112502397320865
    },
    "DOW": {
-    "pv": 1522280.8881268501,
-    "v": 194671.0,
+    "pv": 1529247.248081684,
+    "v": 195559.0,
     "low": 7.739999771118164,
-    "vwap": 7.819761999100278
+    "vwap": 7.8198766003184925
    },
    "PXA": {
-    "pv": 2012413.150341193,
-    "v": 282302.0,
-    "low": 6.980000019073486,
-    "vwap": 7.128582689251911
+    "pv": 2102370.845095317,
+    "v": 295193.0,
+    "low": 6.949999809265137,
+    "vwap": 7.122021338904774
    },
    "WGN": {
-    "pv": 530476.8980987866,
-    "v": 127838.0,
+    "pv": 536716.8981083233,
+    "v": 129338.0,
     "low": 4.079999923706055,
-    "vwap": 4.1496026071965035
+    "vwap": 4.149723191237868
    }
   },
-  "news_checked_at": "2026-12-16T12:35:05.987414+11:00",
-  "news_today": []
+  "news_checked_at": "2026-12-16T13:40:06.379369+11:00",
+  "news_today": [
+   {
+    "key": "2924-03175392-3A709154",
+    "sym": "ARF",
+    "time": "2026-12-16T13:01:32+11:00",
+    "category": "Quarterly report",
+    "headline": "Quarterly distribution"
+   }
+  ]
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-16T13:35:05.772300+11:00",
+ "last_run": "2026-12-16T13:40:06.379369+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
