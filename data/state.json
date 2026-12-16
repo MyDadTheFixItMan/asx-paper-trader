@@ -1,6 +1,6 @@
 {
  "start_capital": 10000,
- "cash": 4503.25,
+ "cash": 2625.32,
  "created": "2026-11-03T12:05:51.257495+11:00",
  "positions": [
   {
@@ -13,7 +13,7 @@
    "risk_ps": 0.07,
    "high": 6.179999828338623,
    "setup": "orb",
-   "last": 6.15500020980835,
+   "last": 6.130000114440918,
    "fees": 5.0,
    "rvol": 3.2,
    "atr": 0.1375,
@@ -34,13 +34,34 @@
    "risk_ps": 0.09,
    "high": 7.849999904632568,
    "setup": "orb",
-   "last": 7.849999904632568,
+   "last": 7.840000152587891,
    "fees": 5.0,
    "rvol": 3.25,
    "atr": 0.1604,
    "stop_note": "initial",
    "gap_pct": -0.64,
    "stop_pct": 1.15,
+   "market_pct": -1.0,
+   "news_cat": null,
+   "news_headline": null
+  },
+  {
+   "sym": "WGN",
+   "qty": 447,
+   "entry": 4.19,
+   "entry_time": "2026-12-16T11:20:00+11:00",
+   "stop": 4.13,
+   "initial_stop": 4.13,
+   "risk_ps": 0.06,
+   "high": 4.179999828338623,
+   "setup": "orb",
+   "last": 4.170000076293945,
+   "fees": 5.0,
+   "rvol": 3.35,
+   "atr": 0.1471,
+   "stop_note": "initial",
+   "gap_pct": 0.0,
+   "stop_pct": 1.43,
    "market_pct": -1.0,
    "news_cat": null,
    "news_headline": null
@@ -328,13 +349,14 @@
   ],
   "entered": [
    "A2M",
-   "DOW"
+   "DOW",
+   "WGN"
   ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": -1.0,
-  "last_ts": "2026-12-16T11:15:00+11:00",
+  "last_ts": "2026-12-16T11:20:00+11:00",
   "log": [
    "09:15 Read 71 price-sensitive ASX announcements; 13 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 244 pass the liquidity and volatility filters.",
@@ -342,7 +364,8 @@
    "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
    "10:30 BUY 374 A2M @ $6.020, stop $5.950 (breakout above $5.990)",
    "10:35 BUY 287 DOW @ $7.840, stop $7.750 (breakout above $7.820)",
-   "11:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades."
+   "11:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
+   "11:20 BUY 447 WGN @ $4.190, stop $4.130 (breakout above $4.175)"
   ],
   "news": {
    "CQE": {
@@ -431,41 +454,41 @@
   "news_refreshed": true,
   "tracks": {
    "TWE": {
-    "pv": 3218275.943288803,
-    "v": 488222.0,
+    "pv": 3792940.832213243,
+    "v": 575095.0,
     "low": 6.5,
-    "vwap": 6.5918290107549495
+    "vwap": 6.595329175550549
    },
    "A2M": {
-    "pv": 3772012.9978448553,
-    "v": 621094.0,
+    "pv": 4602532.3943971,
+    "v": 756689.0,
     "low": 5.875,
-    "vwap": 6.073175715503378
+    "vwap": 6.0824624044978854
    },
    "DOW": {
-    "pv": 684059.1231614748,
-    "v": 87759.0,
+    "pv": 688066.2148443857,
+    "v": 88270.0,
     "low": 7.739999771118164,
-    "vwap": 7.794746101955068
+    "vwap": 7.795017727930053
    },
    "PXA": {
-    "pv": 1079712.5563232105,
-    "v": 150564.0,
+    "pv": 1111613.4560958545,
+    "v": 155034.0,
     "low": 7.070000171661377,
-    "vwap": 7.171120296506539
+    "vwap": 7.170126914714543
    },
    "WGN": {
-    "pv": 256542.66448863345,
-    "v": 61958.0,
+    "pv": 268556.4342505137,
+    "v": 64839.0,
     "low": 4.079999923706055,
-    "vwap": 4.140589826796111
+    "vwap": 4.141896609301711
    }
   },
   "news_checked_at": "2026-12-16T11:35:05.665873+11:00",
   "news_today": []
  },
  "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-16T11:40:05.729494+11:00",
+ "last_run": "2026-12-16T11:45:05.591359+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
