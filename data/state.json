@@ -11,9 +11,9 @@
    "stop": 5.95,
    "initial_stop": 5.95,
    "risk_ps": 0.07,
-   "high": 6.170000076293945,
+   "high": 6.179999828338623,
    "setup": "orb",
-   "last": 6.139999866485596,
+   "last": 6.164999961853027,
    "fees": 5.0,
    "rvol": 3.2,
    "atr": 0.1375,
@@ -32,9 +32,9 @@
    "stop": 7.75,
    "initial_stop": 7.75,
    "risk_ps": 0.09,
-   "high": 7.829999923706055,
+   "high": 7.849999904632568,
    "setup": "orb",
-   "last": 7.829999923706055,
+   "last": 7.849999904632568,
    "fees": 5.0,
    "rvol": 3.25,
    "atr": 0.1604,
@@ -334,14 +334,15 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": -1.0,
-  "last_ts": "2026-12-16T11:05:00+11:00",
+  "last_ts": "2026-12-16T11:10:00+11:00",
   "log": [
    "09:15 Read 71 price-sensitive ASX announcements; 13 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 244 pass the liquidity and volatility filters.",
    "Stocks in play: TWE (10.74x), PXA (4.74x), WGN (3.35x), DOW (3.25x), A2M (3.2x)",
    "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
    "10:30 BUY 374 A2M @ $6.020, stop $5.950 (breakout above $5.990)",
-   "10:35 BUY 287 DOW @ $7.840, stop $7.750 (breakout above $7.820)"
+   "10:35 BUY 287 DOW @ $7.840, stop $7.750 (breakout above $7.820)",
+   "11:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "CQE": {
@@ -430,41 +431,41 @@
   "news_refreshed": true,
   "tracks": {
    "TWE": {
-    "pv": 3055316.7771366434,
-    "v": 463607.0,
+    "pv": 3084723.050724665,
+    "v": 468058.0,
     "low": 6.5,
-    "vwap": 6.590316317779161
+    "vwap": 6.590471802051594
    },
    "A2M": {
-    "pv": 3479171.112270832,
-    "v": 573565.0,
+    "pv": 3713000.196261247,
+    "v": 611514.0,
     "low": 5.875,
-    "vwap": 6.065870672497157
+    "vwap": 6.07181552059519
    },
    "DOW": {
-    "pv": 652676.7736703554,
-    "v": 83757.0,
+    "pv": 684059.1231614748,
+    "v": 87759.0,
     "low": 7.739999771118164,
-    "vwap": 7.792504192728434
+    "vwap": 7.794746101955068
    },
    "PXA": {
-    "pv": 1033024.7727791469,
-    "v": 144019.0,
+    "pv": 1056504.4064680736,
+    "v": 147309.0,
     "low": 7.070000171661377,
-    "vwap": 7.1728367283424195
+    "vwap": 7.172028908403924
    },
    "WGN": {
-    "pv": 243444.71432145435,
-    "v": 58811.0,
+    "pv": 245976.12427886325,
+    "v": 59420.0,
     "low": 4.079999923706055,
-    "vwap": 4.139441844577619
+    "vwap": 4.13961838234371
    }
   },
-  "news_checked_at": "2026-12-16T10:30:06.304595+11:00",
+  "news_checked_at": "2026-12-16T11:35:05.665873+11:00",
   "news_today": []
  },
  "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-16T11:30:05.713560+11:00",
+ "last_run": "2026-12-16T11:35:05.665873+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [],
