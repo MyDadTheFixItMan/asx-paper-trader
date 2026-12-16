@@ -1,72 +1,8 @@
 {
  "start_capital": 10000,
- "cash": 2625.32,
+ "cash": 9013.67,
  "created": "2026-11-03T12:05:51.257495+11:00",
- "positions": [
-  {
-   "sym": "A2M",
-   "qty": 374,
-   "entry": 6.02,
-   "entry_time": "2026-12-16T10:30:00+11:00",
-   "stop": 5.95,
-   "initial_stop": 5.95,
-   "risk_ps": 0.07,
-   "high": 6.25,
-   "setup": "orb",
-   "last": 6.244999885559082,
-   "fees": 5.0,
-   "rvol": 3.2,
-   "atr": 0.1375,
-   "stop_note": "initial",
-   "gap_pct": 0.26,
-   "stop_pct": 1.16,
-   "market_pct": -1.0,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "DOW",
-   "qty": 287,
-   "entry": 7.84,
-   "entry_time": "2026-12-16T10:35:00+11:00",
-   "stop": 7.75,
-   "initial_stop": 7.75,
-   "risk_ps": 0.09,
-   "high": 7.880000114440918,
-   "setup": "orb",
-   "last": 7.875,
-   "fees": 5.0,
-   "rvol": 3.25,
-   "atr": 0.1604,
-   "stop_note": "initial",
-   "gap_pct": -0.64,
-   "stop_pct": 1.15,
-   "market_pct": -1.0,
-   "news_cat": null,
-   "news_headline": null
-  },
-  {
-   "sym": "WGN",
-   "qty": 447,
-   "entry": 4.19,
-   "entry_time": "2026-12-16T11:20:00+11:00",
-   "stop": 4.13,
-   "initial_stop": 4.13,
-   "risk_ps": 0.06,
-   "high": 4.210000038146973,
-   "setup": "orb",
-   "last": 4.190000057220459,
-   "fees": 5.0,
-   "rvol": 3.35,
-   "atr": 0.1471,
-   "stop_note": "initial",
-   "gap_pct": 0.0,
-   "stop_pct": 1.43,
-   "market_pct": -1.0,
-   "news_cat": null,
-   "news_headline": null
-  }
- ],
+ "positions": [],
  "daily": [
   {
    "date": "2026-11-03",
@@ -283,11 +219,19 @@
    "pnl": -38.84,
    "trades": 2,
    "market_change_pct": -0.21
+  },
+  {
+   "date": "2026-12-16",
+   "start_equity": 9014.81,
+   "end_equity": 9013.67,
+   "pnl": -1.14,
+   "trades": 3,
+   "market_change_pct": -1.0
   }
  ],
  "day": {
   "date": "2026-12-16",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9014.81,
   "universe_size": 245,
   "watchlist": [
@@ -352,11 +296,11 @@
    "DOW",
    "WGN"
   ],
-  "realized": 0.0,
-  "losses_in_row": 0,
+  "realized": -1.14,
+  "losses_in_row": 2,
   "no_new_entries": false,
   "market_change_pct": -1.0,
-  "last_ts": "2026-12-16T14:00:00+11:00",
+  "last_ts": "2026-12-16T15:50:00+11:00",
   "log": [
    "09:15 Read 71 price-sensitive ASX announcements; 13 are for shares the bot can trade.",
    "09:15 Scanned 1836 ASX listings; 244 pass the liquidity and volatility filters.",
@@ -367,7 +311,14 @@
    "11:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
    "11:20 BUY 447 WGN @ $4.190, stop $4.130 (breakout above $4.175)",
    "12:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "13:40 Hourly news check: 5 new price-sensitive announcements, 1 for shares the bot trades."
+   "13:40 Hourly news check: 5 new price-sensitive announcements, 1 for shares the bot trades.",
+   "15:50 SELL 374 A2M @ $6.110 (End of day exit) net $+23.66",
+   "15:50 SELL 287 DOW @ $7.870 (End of day exit) net $-1.39",
+   "15:50 SELL 447 WGN @ $4.160 (End of day exit) net $-23.41",
+   "15:50 Day closed. Equity $9,013.67 (-1.14).",
+   "20:47 Hourly news check: 8 new price-sensitive announcements, 3 for shares the bot trades.",
+   "20:47 Daily review done. See 'Learning from losses' on the dashboard.",
+   "20:47 News review done: today's announcements and price reactions recorded."
   ],
   "news": {
    "CQE": {
@@ -456,37 +407,37 @@
   "news_refreshed": true,
   "tracks": {
    "TWE": {
-    "pv": 15750113.50083876,
-    "v": 2394568.0,
+    "pv": 19713793.90969213,
+    "v": 2998367.0,
     "low": 6.5,
-    "vwap": 6.57743421812985
+    "vwap": 6.5748435430659855
    },
    "A2M": {
-    "pv": 10066880.952338375,
-    "v": 1642550.0,
+    "pv": 17280324.221428078,
+    "v": 2807772.0,
     "low": 5.875,
-    "vwap": 6.128812488105917
+    "vwap": 6.154461338537487
    },
    "DOW": {
-    "pv": 2075567.5376887321,
-    "v": 264994.0,
+    "pv": 3512756.801647505,
+    "v": 447464.0,
     "low": 7.739999771118164,
-    "vwap": 7.8325076706971934
+    "vwap": 7.850367407540059
    },
    "PXA": {
-    "pv": 2288102.8655239744,
-    "v": 321713.0,
+    "pv": 3121917.904085001,
+    "v": 440244.0,
     "low": 6.949999809265137,
-    "vwap": 7.112248698448537
+    "vwap": 7.091335495963604
    },
    "WGN": {
-    "pv": 592702.0646112759,
-    "v": 142700.0,
+    "pv": 881435.4086740809,
+    "v": 211842.0,
     "low": 4.079999923706055,
-    "vwap": 4.1534832838912115
+    "vwap": 4.160815176754755
    }
   },
-  "news_checked_at": "2026-12-16T13:40:06.379369+11:00",
+  "news_checked_at": "2026-12-16T20:47:55.921254+11:00",
   "news_today": [
    {
     "key": "2924-03175392-3A709154",
@@ -494,14 +445,46 @@
     "time": "2026-12-16T13:01:32+11:00",
     "category": "Quarterly report",
     "headline": "Quarterly distribution"
+   },
+   {
+    "key": "2924-03175413-2A1717303",
+    "sym": "MGH",
+    "time": "2026-12-16T14:00:27+11:00",
+    "category": "Takeover / merger",
+    "headline": "Update on Non-Binding Indicative Proposal"
+   },
+   {
+    "key": "2924-03175492-2A1717344",
+    "sym": "WOW",
+    "time": "2026-12-16T17:10:08+11:00",
+    "category": "Other",
+    "headline": "Further update on criminal cyber incidents"
+   },
+   {
+    "key": "2924-03175514-6A1360878",
+    "sym": "BMN",
+    "time": "2026-12-16T18:14:53+11:00",
+    "category": "Exploration / drilling",
+    "headline": "Strategic Earn-In Investment in Atha Basin Discovery Corp."
    }
-  ]
+  ],
+  "end_equity": 9013.67,
+  "reviewed": true
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-16T14:25:06.203139+11:00",
+ "status": "Day finished. Equity $9,013.67",
+ "last_run": "2026-12-16T20:47:55.921254+11:00",
  "learning": {
   "risk_multiplier": 0.5,
-  "blocks": [],
+  "blocks": [
+   {
+    "feature": "market",
+    "label": "market down",
+    "since": "2026-12-16",
+    "n": 22,
+    "avg_r": -0.51,
+    "win_rate": 14
+   }
+  ],
   "lessons": [
    {
     "trade_id": 1,
@@ -843,6 +826,25 @@
      "Late entry: breakouts after 11am tend to have less follow-through.",
      "The ASX 200 was down at the open: breakouts struggle when the market is weak."
     ]
+   },
+   {
+    "trade_id": 53,
+    "date": "2026-12-16",
+    "sym": "DOW",
+    "net": -1.39,
+    "notes": [
+     "The ASX 200 was down at the open: breakouts struggle when the market is weak."
+    ]
+   },
+   {
+    "trade_id": 54,
+    "date": "2026-12-16",
+    "sym": "WGN",
+    "net": -23.41,
+    "notes": [
+     "Late entry: breakouts after 11am tend to have less follow-through.",
+     "The ASX 200 was down at the open: breakouts struggle when the market is weak."
+    ]
    }
   ],
   "changes": [
@@ -893,24 +895,28 @@
    {
     "date": "2026-12-07",
     "text": "Cut risk per trade to 0.50% of equity after a losing day (-89.92)."
+   },
+   {
+    "date": "2026-12-16",
+    "text": "Stopped taking trades with market down: 22 trades averaged -0.51R (14% winners). Re-tested after 30 days."
    }
   ],
   "buckets": [
    {
     "feature": "Entry time",
     "label": "10:30\u201311:00",
-    "n": 20,
-    "win_rate": 20,
-    "avg_r": -0.33,
-    "net": -370.73
+    "n": 22,
+    "win_rate": 23,
+    "avg_r": -0.23,
+    "net": -348.46
    },
    {
     "feature": "Entry time",
     "label": "after 11:00",
-    "n": 15,
-    "win_rate": 27,
-    "avg_r": 0.04,
-    "net": -81.28
+    "n": 16,
+    "win_rate": 25,
+    "avg_r": 0.01,
+    "net": -104.69
    },
    {
     "feature": "Entry time",
@@ -923,10 +929,10 @@
    {
     "feature": "Market at open",
     "label": "market down",
-    "n": 19,
-    "win_rate": 11,
-    "avg_r": -0.65,
-    "net": -633.13
+    "n": 22,
+    "win_rate": 14,
+    "avg_r": -0.51,
+    "net": -634.27
    },
    {
     "feature": "Market at open",
@@ -939,10 +945,10 @@
    {
     "feature": "Opening gap",
     "label": "gap 0\u20132%",
-    "n": 28,
-    "win_rate": 25,
-    "avg_r": -0.41,
-    "net": -657.57
+    "n": 30,
+    "win_rate": 27,
+    "avg_r": -0.35,
+    "net": -657.32
    },
    {
     "feature": "Opening gap",
@@ -955,10 +961,10 @@
    {
     "feature": "Opening gap",
     "label": "gapped down",
-    "n": 9,
-    "win_rate": 22,
-    "avg_r": -0.15,
-    "net": -100.73
+    "n": 10,
+    "win_rate": 20,
+    "avg_r": -0.1,
+    "net": -102.12
    },
    {
     "feature": "Overnight news",
@@ -995,10 +1001,10 @@
    {
     "feature": "Overnight news",
     "label": "no news",
-    "n": 45,
-    "win_rate": 24,
-    "avg_r": -0.22,
-    "net": -764.14
+    "n": 48,
+    "win_rate": 25,
+    "avg_r": -0.19,
+    "net": -765.28
    },
    {
     "feature": "Relative volume",
@@ -1011,10 +1017,10 @@
    {
     "feature": "Relative volume",
     "label": "3\u20135\u00d7 volume",
-    "n": 18,
+    "n": 21,
     "win_rate": 33,
-    "avg_r": -0.26,
-    "net": -398.55
+    "avg_r": -0.17,
+    "net": -399.69
    },
    {
     "feature": "Relative volume",
@@ -1035,18 +1041,18 @@
    {
     "feature": "Share price",
     "label": "$1\u2013$5",
-    "n": 19,
-    "win_rate": 21,
-    "avg_r": -0.35,
-    "net": -379.51
+    "n": 20,
+    "win_rate": 20,
+    "avg_r": -0.36,
+    "net": -402.92
    },
    {
     "feature": "Share price",
     "label": "$5\u2013$20",
-    "n": 28,
-    "win_rate": 25,
-    "avg_r": -0.15,
-    "net": -415.97
+    "n": 30,
+    "win_rate": 27,
+    "avg_r": -0.08,
+    "net": -393.7
    },
    {
     "feature": "Share price",
@@ -1067,10 +1073,10 @@
    {
     "feature": "Stop distance",
     "label": "stop 1\u20132%",
-    "n": 35,
-    "win_rate": 17,
-    "avg_r": -0.25,
-    "net": -623.57
+    "n": 38,
+    "win_rate": 18,
+    "avg_r": -0.2,
+    "net": -624.71
    },
    {
     "feature": "Stop distance",
