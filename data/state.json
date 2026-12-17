@@ -230,166 +230,76 @@
   }
  ],
  "day": {
-  "date": "2026-12-16",
-  "phase": "closed",
-  "start_equity": 9014.81,
-  "universe_size": 245,
-  "watchlist": [
-   {
-    "sym": "TWE",
-    "rvol": 10.74,
-    "or_high": 6.659999847412109,
-    "or_low": 6.5,
-    "or_open": 6.510000228881836,
-    "or_close": 6.545000076293945,
-    "atr": 0.1396,
-    "gap_pct": 1.09,
-    "news": null
-   },
-   {
-    "sym": "PXA",
-    "rvol": 4.74,
-    "or_high": 7.224999904632568,
-    "or_low": 7.070000171661377,
-    "or_open": 7.099999904632568,
-    "or_close": 7.224999904632568,
-    "atr": 0.2225,
-    "gap_pct": 0.42,
-    "news": null
-   },
-   {
-    "sym": "WGN",
-    "rvol": 3.35,
-    "or_high": 4.175000190734863,
-    "or_low": 4.130000114440918,
-    "or_open": 4.150000095367432,
-    "or_close": 4.175000190734863,
-    "atr": 0.1471,
-    "gap_pct": 0.0,
-    "news": null
-   },
-   {
-    "sym": "DOW",
-    "rvol": 3.25,
-    "or_high": 7.820000171661377,
-    "or_low": 7.739999771118164,
-    "or_open": 7.769999980926514,
-    "or_close": 7.820000171661377,
-    "atr": 0.1604,
-    "gap_pct": -0.64,
-    "news": null
-   },
-   {
-    "sym": "A2M",
-    "rvol": 3.2,
-    "or_high": 5.989999771118164,
-    "or_low": 5.875,
-    "or_open": 5.885000228881836,
-    "or_close": 5.940000057220459,
-    "atr": 0.1375,
-    "gap_pct": 0.26,
-    "news": null
-   }
-  ],
-  "entered": [
-   "A2M",
-   "DOW",
-   "WGN"
-  ],
-  "realized": -1.14,
-  "losses_in_row": 2,
+  "date": "2026-12-17",
+  "phase": "waiting_open",
+  "start_equity": 9013.67,
+  "universe_size": 244,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": -1.0,
-  "last_ts": "2026-12-16T15:50:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "09:15 Read 71 price-sensitive ASX announcements; 13 are for shares the bot can trade.",
-   "09:15 Scanned 1836 ASX listings; 244 pass the liquidity and volatility filters.",
-   "Stocks in play: TWE (10.74x), PXA (4.74x), WGN (3.35x), DOW (3.25x), A2M (3.2x)",
-   "10:30 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
-   "10:30 BUY 374 A2M @ $6.020, stop $5.950 (breakout above $5.990)",
-   "10:35 BUY 287 DOW @ $7.840, stop $7.750 (breakout above $7.820)",
-   "11:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "11:20 BUY 447 WGN @ $4.190, stop $4.130 (breakout above $4.175)",
-   "12:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "13:40 Hourly news check: 5 new price-sensitive announcements, 1 for shares the bot trades.",
-   "15:50 SELL 374 A2M @ $6.110 (End of day exit) net $+23.66",
-   "15:50 SELL 287 DOW @ $7.870 (End of day exit) net $-1.39",
-   "15:50 SELL 447 WGN @ $4.160 (End of day exit) net $-23.41",
-   "15:50 Day closed. Equity $9,013.67 (-1.14).",
-   "20:47 Hourly news check: 8 new price-sensitive announcements, 3 for shares the bot trades.",
-   "20:47 Daily review done. See 'Learning from losses' on the dashboard.",
-   "20:47 News review done: today's announcements and price reactions recorded."
+   "13:17 Read 103 price-sensitive ASX announcements; 11 are for shares the bot can trade.",
+   "13:17 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters."
   ],
   "news": {
-   "CQE": {
-    "category": "Dividend / buy-back",
-    "headline": "Dividend/Distribution - CQE",
-    "time": "2026-12-15T11:40:42+11:00"
+   "ARF": {
+    "category": "Quarterly report",
+    "headline": "Quarterly distribution",
+    "time": "2026-12-16T13:01:32+11:00"
    },
-   "MAQ": {
-    "category": "Contract / deal",
-    "headline": "MAQ signs IC3SW customer contract and secures funding",
-    "time": "2026-12-15T12:07:42+11:00"
-   },
-   "NXT": {
-    "category": "Other",
-    "headline": "NEXTDC Draws A$1,200 Million of Committed Funding",
-    "time": "2026-12-15T12:49:07+11:00"
-   },
-   "INA": {
+   "MGH": {
     "category": "Takeover / merger",
-    "headline": "Acquisition of Peet Unconditional",
-    "time": "2026-12-15T15:23:27+11:00"
+    "headline": "Update on Non-Binding Indicative Proposal",
+    "time": "2026-12-16T14:00:27+11:00"
    },
-   "RGN": {
-    "category": "Results",
-    "headline": "RGN Half Year FY27 Distribution",
-    "time": "2026-12-15T16:20:43+11:00"
-   },
-   "BNZ": {
+   "WOW": {
     "category": "Other",
-    "headline": "October 2026 Financial and Management Reports",
-    "time": "2026-12-15T17:29:23+11:00"
+    "headline": "Further update on criminal cyber incidents",
+    "time": "2026-12-16T17:10:08+11:00"
    },
-   "NHC": {
-    "category": "Dividend / buy-back",
-    "headline": "New Hope issues A$500m of Hybrid Securities",
-    "time": "2026-12-15T18:22:08+11:00"
+   "BMN": {
+    "category": "Exploration / drilling",
+    "headline": "Strategic Earn-In Investment in Atha Basin Discovery Corp.",
+    "time": "2026-12-16T18:14:53+11:00"
    },
-   "GTK": {
+   "VNT": {
     "category": "Contract / deal",
-    "headline": "Gentrack contracts with new customer for g2",
-    "time": "2026-12-16T07:30:06+11:00"
+    "headline": "Ventia awarded extension of Defence Maintenance Contract",
+    "time": "2026-12-17T08:04:21+11:00"
    },
-   "MND": {
+   "ASB": {
     "category": "Contract / deal",
-    "headline": "Kerman secures construction contract with Rio Tinto",
-    "time": "2026-12-16T08:18:36+11:00"
+    "headline": "Strategic planning contract for General Purpose Frigate",
+    "time": "2026-12-17T08:16:31+11:00"
    },
-   "TLX": {
-    "category": "Regulatory / clinical",
-    "headline": "Telix Files TLX250-Px - Zircaix - BLA with U.S. FDA",
-    "time": "2026-12-16T08:22:36+11:00"
+   "SHV": {
+    "category": "Acquisition / sale",
+    "headline": "SHV - Select Harvests to acquire Aware Super almond orchards",
+    "time": "2026-12-17T08:19:32+11:00"
    },
-   "AOV": {
-    "category": "Management change",
-    "headline": "Appointment of Aaron Canning as Amotiv Interim CEO",
-    "time": "2026-12-16T08:23:41+11:00"
+   "TCL": {
+    "category": "Other",
+    "headline": "November 2026 traffic",
+    "time": "2026-12-17T08:28:01+11:00"
    },
-   "SX2": {
-    "category": "Capital raising",
-    "headline": "SX2 Announces Upsize of Private Placement to US$175M",
-    "time": "2026-12-16T08:47:51+11:00"
-   },
-   "CBO": {
-    "category": "Results",
-    "headline": "Completion of USA harvest and Business Update",
-    "time": "2026-12-16T09:05:02+11:00"
-   },
-   "VEA": {
+   "PME": {
     "category": "Contract / deal",
-    "headline": "Geelong Refining Margin and Update on Fuel Supply Agreement",
-    "time": "2026-12-16T09:53:36+11:00"
+    "headline": "PME signs A$185M 10-year contract with Northwell Health",
+    "time": "2026-12-17T08:46:42+11:00"
+   },
+   "GNP": {
+    "category": "Contract / deal",
+    "headline": "Genus Awarded Long Term Arrow Energy EPC Framework Agreement",
+    "time": "2026-12-17T11:41:17+11:00"
+   },
+   "SKS": {
+    "category": "Contract / deal",
+    "headline": "SKS Announces $100M Data Centre Early Works Contract",
+    "time": "2026-12-17T13:10:22+11:00"
    }
   },
   "news_rules": {
@@ -403,76 +313,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "TWE": {
-    "pv": 19713793.90969213,
-    "v": 2998367.0,
-    "low": 6.5,
-    "vwap": 6.5748435430659855
-   },
-   "A2M": {
-    "pv": 17280324.221428078,
-    "v": 2807772.0,
-    "low": 5.875,
-    "vwap": 6.154461338537487
-   },
-   "DOW": {
-    "pv": 3512756.801647505,
-    "v": 447464.0,
-    "low": 7.739999771118164,
-    "vwap": 7.850367407540059
-   },
-   "PXA": {
-    "pv": 3121917.904085001,
-    "v": 440244.0,
-    "low": 6.949999809265137,
-    "vwap": 7.091335495963604
-   },
-   "WGN": {
-    "pv": 881435.4086740809,
-    "v": 211842.0,
-    "low": 4.079999923706055,
-    "vwap": 4.160815176754755
-   }
-  },
-  "news_checked_at": "2026-12-16T20:47:55.921254+11:00",
-  "news_today": [
-   {
-    "key": "2924-03175392-3A709154",
-    "sym": "ARF",
-    "time": "2026-12-16T13:01:32+11:00",
-    "category": "Quarterly report",
-    "headline": "Quarterly distribution"
-   },
-   {
-    "key": "2924-03175413-2A1717303",
-    "sym": "MGH",
-    "time": "2026-12-16T14:00:27+11:00",
-    "category": "Takeover / merger",
-    "headline": "Update on Non-Binding Indicative Proposal"
-   },
-   {
-    "key": "2924-03175492-2A1717344",
-    "sym": "WOW",
-    "time": "2026-12-16T17:10:08+11:00",
-    "category": "Other",
-    "headline": "Further update on criminal cyber incidents"
-   },
-   {
-    "key": "2924-03175514-6A1360878",
-    "sym": "BMN",
-    "time": "2026-12-16T18:14:53+11:00",
-    "category": "Exploration / drilling",
-    "headline": "Strategic Earn-In Investment in Atha Basin Discovery Corp."
-   }
-  ],
-  "end_equity": 9013.67,
-  "reviewed": true
+  }
  },
- "status": "Day finished. Equity $9,013.67",
- "last_run": "2026-12-16T20:47:55.921254+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-17T13:17:32.804985+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
