@@ -231,19 +231,77 @@
  ],
  "day": {
   "date": "2026-12-17",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9013.67,
   "universe_size": 244,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "KLS",
+    "rvol": 103.65,
+    "or_high": 4.130000114440918,
+    "or_low": 4.090000152587891,
+    "or_open": 4.09499979019165,
+    "or_close": 4.119999885559082,
+    "atr": 0.1104,
+    "gap_pct": 0.12,
+    "news": null
+   },
+   {
+    "sym": "SGP",
+    "rvol": 62.53,
+    "or_high": 4.420000076293945,
+    "or_low": 4.389999866485596,
+    "or_open": 4.389999866485596,
+    "or_close": 4.400000095367432,
+    "atr": 0.105,
+    "gap_pct": 0.23,
+    "news": null
+   },
+   {
+    "sym": "DBI",
+    "rvol": 29.46,
+    "or_high": 5.534999847412109,
+    "or_low": 5.494999885559082,
+    "or_open": 5.494999885559082,
+    "or_close": 5.53000020980835,
+    "atr": 0.1129,
+    "gap_pct": 0.83,
+    "news": null
+   },
+   {
+    "sym": "HLI",
+    "rvol": 27.61,
+    "or_high": 4.53000020980835,
+    "or_low": 4.510000228881836,
+    "or_open": 4.519999980926514,
+    "or_close": 4.525000095367432,
+    "atr": 0.0971,
+    "gap_pct": 0.67,
+    "news": null
+   },
+   {
+    "sym": "SUL",
+    "rvol": 27.07,
+    "or_high": 12.3100004196167,
+    "or_low": 12.239999771118164,
+    "or_open": 12.260000228881836,
+    "or_close": 12.279999732971191,
+    "atr": 0.3096,
+    "gap_pct": 0.91,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": -0.79,
+  "last_ts": "2026-12-17T12:55:00+11:00",
   "log": [
    "13:17 Read 103 price-sensitive ASX announcements; 11 are for shares the bot can trade.",
-   "13:17 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters."
+   "13:17 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
+   "Stocks in play: KLS (103.65x), SGP (62.53x), DBI (29.46x), HLI (27.61x), SUL (27.07x)",
+   "13:20 Hourly news check: 13 new price-sensitive announcements, 2 for shares the bot trades."
   ],
   "news": {
    "ARF": {
@@ -313,10 +371,60 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  }
+  },
+  "news_refreshed": true,
+  "tracks": {
+   "SGP": {
+    "pv": 22001038.73757633,
+    "v": 5002296.0,
+    "low": 4.369999885559082,
+    "vwap": 4.398188099539957
+   },
+   "SUL": {
+    "pv": 3767297.4275490446,
+    "v": 308394.0,
+    "low": 12.109999656677246,
+    "vwap": 12.215858374511322
+   },
+   "DBI": {
+    "pv": 8636832.720673718,
+    "v": 1573849.0,
+    "low": 5.440000057220459,
+    "vwap": 5.4877137010435675
+   },
+   "HLI": {
+    "pv": 1825583.621928056,
+    "v": 404687.0,
+    "low": 4.46999979019165,
+    "vwap": 4.511100237783907
+   },
+   "KLS": {
+    "pv": 1775874.2336193717,
+    "v": 435530.0,
+    "low": 4.019999980926514,
+    "vwap": 4.07750151222504
+   }
+  },
+  "news_checked_at": "2026-12-17T13:20:05.954069+11:00",
+  "news_today": [
+   {
+    "key": "2924-03175874-6A1361031",
+    "sym": "GNP",
+    "time": "2026-12-17T11:41:17+11:00",
+    "category": "Contract / deal",
+    "headline": "Genus Awarded Long Term Arrow Energy EPC Framework Agreement"
+   },
+   {
+    "key": "2924-03175909-3A709252",
+    "sym": "SKS",
+    "time": "2026-12-17T13:10:22+11:00",
+    "category": "Contract / deal",
+    "headline": "SKS Announces $100M Data Centre Early Works Contract"
+   }
+  ]
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-17T13:17:32.804985+11:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-17T13:20:05.954069+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
