@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T20:47+11:00",
- "events": 12507,
- "measured": 10381,
+ "updated": "2026-12-17T16:15+11:00",
+ "events": 12607,
+ "measured": 10456,
  "first_day": "2026-07-29",
  "rules": {
   "block": [
@@ -18,40 +18,40 @@
  "categories": [
   {
    "category": "Results",
-   "n": 843,
+   "n": 844,
    "avg_gap_pct": 0.55,
    "avg_move_after_open_pct": -0.5,
    "pct_up_after_open": 45.3,
-   "n_gap_up": 462,
+   "n_gap_up": 463,
    "gap_up_then_move_pct": 0.36,
-   "gap_up_pct_up": 53.9
+   "gap_up_pct_up": 53.8
   },
   {
    "category": "Other",
-   "n": 565,
-   "avg_gap_pct": 0.38,
-   "avg_move_after_open_pct": -0.42,
-   "pct_up_after_open": 43.9,
-   "n_gap_up": 277,
-   "gap_up_then_move_pct": -0.32,
-   "gap_up_pct_up": 46.2
+   "n": 571,
+   "avg_gap_pct": 0.39,
+   "avg_move_after_open_pct": -0.4,
+   "pct_up_after_open": 44.1,
+   "n_gap_up": 281,
+   "gap_up_then_move_pct": -0.28,
+   "gap_up_pct_up": 46.6
   },
   {
    "category": "Quarterly report",
-   "n": 212,
-   "avg_gap_pct": 0.2,
+   "n": 213,
+   "avg_gap_pct": 0.21,
    "avg_move_after_open_pct": -1.57,
-   "pct_up_after_open": 34.4,
-   "n_gap_up": 108,
-   "gap_up_then_move_pct": -1.07,
-   "gap_up_pct_up": 35.2
+   "pct_up_after_open": 34.3,
+   "n_gap_up": 109,
+   "gap_up_then_move_pct": -1.08,
+   "gap_up_pct_up": 34.9
   },
   {
    "category": "Exploration / drilling",
-   "n": 175,
-   "avg_gap_pct": 0.79,
-   "avg_move_after_open_pct": -0.02,
-   "pct_up_after_open": 49.1,
+   "n": 177,
+   "avg_gap_pct": 0.76,
+   "avg_move_after_open_pct": -0.05,
+   "pct_up_after_open": 48.6,
    "n_gap_up": 97,
    "gap_up_then_move_pct": 1.07,
    "gap_up_pct_up": 54.6
@@ -68,10 +68,10 @@
   },
   {
    "category": "Takeover / merger",
-   "n": 143,
-   "avg_gap_pct": 2.67,
-   "avg_move_after_open_pct": -0.48,
-   "pct_up_after_open": 45.5,
+   "n": 146,
+   "avg_gap_pct": 2.62,
+   "avg_move_after_open_pct": -0.47,
+   "pct_up_after_open": 45.9,
    "n_gap_up": 66,
    "gap_up_then_move_pct": -0.28,
    "gap_up_pct_up": 47.0
@@ -88,13 +88,13 @@
   },
   {
    "category": "Contract / deal",
-   "n": 103,
-   "avg_gap_pct": 1.3,
+   "n": 106,
+   "avg_gap_pct": 1.32,
    "avg_move_after_open_pct": -0.65,
-   "pct_up_after_open": 45.6,
-   "n_gap_up": 52,
-   "gap_up_then_move_pct": -0.83,
-   "gap_up_pct_up": 42.3
+   "pct_up_after_open": 45.3,
+   "n_gap_up": 55,
+   "gap_up_then_move_pct": -0.82,
+   "gap_up_pct_up": 41.8
   },
   {
    "category": "Trading halt",
@@ -108,13 +108,13 @@
   },
   {
    "category": "Acquisition / sale",
-   "n": 67,
-   "avg_gap_pct": 1.43,
-   "avg_move_after_open_pct": 0.57,
-   "pct_up_after_open": 50.7,
-   "n_gap_up": 41,
-   "gap_up_then_move_pct": 0.8,
-   "gap_up_pct_up": 53.7
+   "n": 69,
+   "avg_gap_pct": 1.39,
+   "avg_move_after_open_pct": 0.65,
+   "pct_up_after_open": 52.2,
+   "n_gap_up": 42,
+   "gap_up_then_move_pct": 0.85,
+   "gap_up_pct_up": 54.8
   },
   {
    "category": "Capital raising",

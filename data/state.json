@@ -227,11 +227,19 @@
    "pnl": -1.14,
    "trades": 3,
    "market_change_pct": -1.0
+  },
+  {
+   "date": "2026-12-17",
+   "start_equity": 9013.67,
+   "end_equity": 9013.67,
+   "pnl": 0.0,
+   "trades": 0,
+   "market_change_pct": -0.79
   }
  ],
  "day": {
   "date": "2026-12-17",
-  "phase": "trading",
+  "phase": "closed",
   "start_equity": 9013.67,
   "universe_size": 244,
   "watchlist": [
@@ -296,14 +304,17 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": -0.79,
-  "last_ts": "2026-12-17T15:45:00+11:00",
+  "last_ts": "2026-12-17T15:50:00+11:00",
   "log": [
    "13:17 Read 103 price-sensitive ASX announcements; 11 are for shares the bot can trade.",
    "13:17 Scanned 1836 ASX listings; 243 pass the liquidity and volatility filters.",
    "Stocks in play: KLS (103.65x), SGP (62.53x), DBI (29.46x), HLI (27.61x), SUL (27.07x)",
    "13:20 Hourly news check: 13 new price-sensitive announcements, 2 for shares the bot trades.",
    "14:20 Hourly news check: 5 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:25 Hourly news check: 5 new price-sensitive announcements, 0 for shares the bot trades."
+   "15:25 Hourly news check: 5 new price-sensitive announcements, 0 for shares the bot trades.",
+   "15:50 Day closed. Equity $9,013.67 (+0.00).",
+   "16:15 Daily review done. See 'Learning from losses' on the dashboard.",
+   "16:15 News review done: today's announcements and price reactions recorded."
   ],
   "news": {
    "ARF": {
@@ -377,34 +388,34 @@
   "news_refreshed": true,
   "tracks": {
    "SGP": {
-    "pv": 29160898.276686344,
-    "v": 6632095.0,
+    "pv": 29308511.31728855,
+    "v": 6665580.0,
     "low": 4.369999885559082,
-    "vwap": 4.396936153159197
+    "vwap": 4.396993407518709
    },
    "SUL": {
-    "pv": 5256026.642283758,
-    "v": 431048.0,
+    "pv": 5355881.242804846,
+    "v": 439244.0,
     "low": 12.039999961853027,
-    "vwap": 12.193599418820545
+    "vwap": 12.193407861700663
    },
    "DBI": {
-    "pv": 11014382.6215736,
-    "v": 2009379.0,
+    "pv": 11082342.637922758,
+    "v": 2021864.0,
     "low": 5.440000057220459,
-    "vwap": 5.481485882739693
+    "vwap": 5.481250290782544
    },
    "HLI": {
-    "pv": 2283824.472164949,
-    "v": 506516.0,
+    "pv": 2306656.925691764,
+    "v": 511588.0,
     "low": 4.46999979019165,
-    "vwap": 4.508889101558389
+    "vwap": 4.508817497071401
    },
    "KLS": {
-    "pv": 2616727.2545544305,
-    "v": 644197.0,
+    "pv": 2754115.5386624336,
+    "v": 678204.0,
     "low": 4.010000228881836,
-    "vwap": 4.061998510633285
+    "vwap": 4.060895451313224
    }
   },
   "news_checked_at": "2026-12-17T15:25:06.266015+11:00",
@@ -423,10 +434,12 @@
     "category": "Contract / deal",
     "headline": "SKS Announces $100M Data Centre Early Works Contract"
    }
-  ]
+  ],
+  "end_equity": 9013.67,
+  "reviewed": true
  },
- "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-17T16:10:06.238079+11:00",
+ "status": "Day finished. Equity $9,013.67",
+ "last_run": "2026-12-17T16:15:05.495313+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
