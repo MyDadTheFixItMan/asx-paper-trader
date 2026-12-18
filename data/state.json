@@ -1,8 +1,51 @@
 {
  "start_capital": 10000,
- "cash": 9013.67,
+ "cash": 6498.32,
  "created": "2026-11-03T12:05:51.257495+11:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "HMC",
+   "qty": 362,
+   "entry": 3.43,
+   "entry_time": "2026-12-18T10:30:00+11:00",
+   "stop": 3.35,
+   "initial_stop": 3.35,
+   "risk_ps": 0.08,
+   "high": 3.4800000190734863,
+   "setup": "orb",
+   "last": 3.4600000381469727,
+   "fees": 5.0,
+   "rvol": 8.61,
+   "atr": 0.15,
+   "stop_note": "initial",
+   "gap_pct": 0.6,
+   "stop_pct": 2.33,
+   "market_pct": 0.79,
+   "news_cat": null,
+   "news_headline": null
+  },
+  {
+   "sym": "SKS",
+   "qty": 171,
+   "entry": 7.39,
+   "entry_time": "2026-12-18T10:30:00+11:00",
+   "stop": 7.21,
+   "initial_stop": 7.21,
+   "risk_ps": 0.18,
+   "high": 7.429999828338623,
+   "setup": "orb",
+   "last": 7.329999923706055,
+   "fees": 5.0,
+   "rvol": 4.21,
+   "atr": 0.415,
+   "stop_note": "initial",
+   "gap_pct": 3.68,
+   "stop_pct": 2.44,
+   "market_pct": 0.79,
+   "news_cat": "Contract / deal",
+   "news_headline": "SKS Announces $100M Data Centre Early Works Contract"
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-03",
@@ -239,19 +282,86 @@
  ],
  "day": {
   "date": "2026-12-18",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 9013.67,
   "universe_size": 246,
-  "watchlist": [],
-  "entered": [],
+  "watchlist": [
+   {
+    "sym": "HMC",
+    "rvol": 8.61,
+    "or_high": 3.4000000953674316,
+    "or_low": 3.359999895095825,
+    "or_open": 3.359999895095825,
+    "or_close": 3.4000000953674316,
+    "atr": 0.15,
+    "gap_pct": 0.6,
+    "news": null
+   },
+   {
+    "sym": "RDX",
+    "rvol": 8.21,
+    "or_high": 3.869999885559082,
+    "or_low": 3.819999933242798,
+    "or_open": 3.819999933242798,
+    "or_close": 3.8399999141693115,
+    "atr": 0.1289,
+    "gap_pct": 1.06,
+    "news": null
+   },
+   {
+    "sym": "FDC",
+    "rvol": 5.64,
+    "or_high": 3.9800000190734863,
+    "or_low": 3.930000066757202,
+    "or_open": 3.940000057220459,
+    "or_close": 3.9700000286102295,
+    "atr": 0.1125,
+    "gap_pct": 0.0,
+    "news": null
+   },
+   {
+    "sym": "SKS",
+    "rvol": 4.21,
+    "or_high": 7.369999885559082,
+    "or_low": 7.210000038146973,
+    "or_open": 7.320000171661377,
+    "or_close": 7.360000133514404,
+    "atr": 0.415,
+    "gap_pct": 3.68,
+    "news": {
+     "category": "Contract / deal",
+     "headline": "SKS Announces $100M Data Centre Early Works Contract",
+     "time": "2026-12-17T13:10:22+11:00"
+    }
+   },
+   {
+    "sym": "SXE",
+    "rvol": 3.7,
+    "or_high": 4.5,
+    "or_low": 4.400000095367432,
+    "or_open": 4.46999979019165,
+    "or_close": 4.485000133514404,
+    "atr": 0.215,
+    "gap_pct": 2.76,
+    "news": null
+   }
+  ],
+  "entered": [
+   "HMC",
+   "SKS"
+  ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.79,
+  "last_ts": "2026-12-18T12:05:00+11:00",
   "log": [
    "12:26 Read 109 price-sensitive ASX announcements; 9 are for shares the bot can trade.",
-   "12:26 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters."
+   "12:26 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
+   "Stocks in play: HMC (8.61x), RDX (8.21x), FDC (5.64x), SKS (4.21x, news: Contract / deal), SXE (3.7x)",
+   "10:30 BUY 362 HMC @ $3.430, stop $3.350 (breakout above $3.400)",
+   "10:30 BUY 171 SKS @ $7.390, stop $7.210 (breakout above $7.370)",
+   "12:30 Hourly news check: 14 new price-sensitive announcements, 1 for shares the bot trades."
   ],
   "news": {
    "GNP": {
@@ -311,10 +421,53 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  }
+  },
+  "news_refreshed": true,
+  "tracks": {
+   "SXE": {
+    "pv": 4113224.513699691,
+    "v": 929218.0,
+    "low": 4.360000133514404,
+    "vwap": 4.426544162618127
+   },
+   "SKS": {
+    "pv": 5579529.808065889,
+    "v": 763670.0,
+    "low": 7.210000038146973,
+    "vwap": 7.306205308661974
+   },
+   "HMC": {
+    "pv": 1549218.4298193455,
+    "v": 450510.0,
+    "low": 3.359999895095825,
+    "vwap": 3.4388103034768274
+   },
+   "RDX": {
+    "pv": 425532.73919129366,
+    "v": 111036.0,
+    "low": 3.7899999618530273,
+    "vwap": 3.832385345215008
+   },
+   "FDC": {
+    "pv": 312223.59782640135,
+    "v": 79247.0,
+    "low": 3.9049999713897705,
+    "vwap": 3.939879084714896
+   }
+  },
+  "news_checked_at": "2026-12-18T12:30:06.098559+11:00",
+  "news_today": [
+   {
+    "key": "2924-03176424-2A1717765",
+    "sym": "DXS",
+    "time": "2026-12-18T12:15:32+11:00",
+    "category": "Other",
+    "headline": "Portfolio valuation update"
+   }
+  ]
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-18T12:26:41.311018+11:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-18T12:30:06.098559+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
