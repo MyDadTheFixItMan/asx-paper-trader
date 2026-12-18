@@ -1270,5 +1270,29 @@
   "news_headline": "SKS Announces $100M Data Centre Early Works Contract",
   "setup": "orb",
   "reason": "Stop loss"
+ },
+ {
+  "id": 56,
+  "date": "2026-12-18",
+  "sym": "HMC",
+  "qty": 362,
+  "entry_time": "2026-12-18T10:30:00+11:00",
+  "entry_price": 3.43,
+  "exit_time": "2026-12-18T15:50:00+11:00",
+  "exit_price": 3.43,
+  "initial_stop": 3.35,
+  "fees": 10.0,
+  "gross": 0.0,
+  "net": -10.0,
+  "pct": -0.81,
+  "r": 0.0,
+  "rvol": 8.61,
+  "gap_pct": 0.6,
+  "stop_pct": 2.33,
+  "market_pct": 0.79,
+  "news_cat": null,
+  "news_headline": null,
+  "setup": "orb",
+  "reason": "End of day exit"
  }
 ]
