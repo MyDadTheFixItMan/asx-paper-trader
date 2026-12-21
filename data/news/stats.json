@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T16:15+11:00",
- "events": 12693,
- "measured": 10536,
+ "updated": "2026-12-21T16:15+11:00",
+ "events": 12803,
+ "measured": 10631,
  "first_day": "2026-07-29",
  "rules": {
   "block": [
@@ -18,22 +18,22 @@
  "categories": [
   {
    "category": "Results",
-   "n": 845,
+   "n": 847,
    "avg_gap_pct": 0.55,
-   "avg_move_after_open_pct": -0.5,
-   "pct_up_after_open": 45.2,
-   "n_gap_up": 463,
-   "gap_up_then_move_pct": 0.36,
-   "gap_up_pct_up": 53.8
+   "avg_move_after_open_pct": -0.51,
+   "pct_up_after_open": 45.1,
+   "n_gap_up": 465,
+   "gap_up_then_move_pct": 0.35,
+   "gap_up_pct_up": 53.5
   },
   {
    "category": "Other",
-   "n": 574,
-   "avg_gap_pct": 0.4,
-   "avg_move_after_open_pct": -0.41,
-   "pct_up_after_open": 44.1,
-   "n_gap_up": 283,
-   "gap_up_then_move_pct": -0.27,
+   "n": 582,
+   "avg_gap_pct": 0.42,
+   "avg_move_after_open_pct": -0.37,
+   "pct_up_after_open": 44.2,
+   "n_gap_up": 290,
+   "gap_up_then_move_pct": -0.21,
    "gap_up_pct_up": 46.6
   },
   {
@@ -58,43 +58,43 @@
   },
   {
    "category": "Dividend / buy-back",
-   "n": 164,
-   "avg_gap_pct": 0.29,
+   "n": 168,
+   "avg_gap_pct": 0.26,
    "avg_move_after_open_pct": -0.21,
-   "pct_up_after_open": 42.1,
-   "n_gap_up": 80,
+   "pct_up_after_open": 41.7,
+   "n_gap_up": 81,
    "gap_up_then_move_pct": 0.1,
-   "gap_up_pct_up": 50.0
+   "gap_up_pct_up": 49.4
   },
   {
    "category": "Takeover / merger",
-   "n": 150,
-   "avg_gap_pct": 2.56,
+   "n": 152,
+   "avg_gap_pct": 2.53,
    "avg_move_after_open_pct": -0.45,
-   "pct_up_after_open": 46.0,
+   "pct_up_after_open": 45.4,
    "n_gap_up": 69,
    "gap_up_then_move_pct": -0.26,
    "gap_up_pct_up": 47.8
   },
   {
    "category": "Management change",
-   "n": 138,
-   "avg_gap_pct": -0.22,
-   "avg_move_after_open_pct": 0.03,
-   "pct_up_after_open": 46.4,
-   "n_gap_up": 60,
-   "gap_up_then_move_pct": -0.1,
-   "gap_up_pct_up": 41.7
+   "n": 139,
+   "avg_gap_pct": -0.21,
+   "avg_move_after_open_pct": 0.04,
+   "pct_up_after_open": 46.8,
+   "n_gap_up": 61,
+   "gap_up_then_move_pct": -0.08,
+   "gap_up_pct_up": 42.6
   },
   {
    "category": "Contract / deal",
-   "n": 109,
-   "avg_gap_pct": 1.33,
-   "avg_move_after_open_pct": -0.68,
-   "pct_up_after_open": 45.0,
-   "n_gap_up": 57,
-   "gap_up_then_move_pct": -0.79,
-   "gap_up_pct_up": 42.1
+   "n": 112,
+   "avg_gap_pct": 1.31,
+   "avg_move_after_open_pct": -0.58,
+   "pct_up_after_open": 45.5,
+   "n_gap_up": 59,
+   "gap_up_then_move_pct": -0.61,
+   "gap_up_pct_up": 44.1
   },
   {
    "category": "Trading halt",
@@ -108,13 +108,13 @@
   },
   {
    "category": "Acquisition / sale",
-   "n": 74,
-   "avg_gap_pct": 1.5,
-   "avg_move_after_open_pct": 0.7,
-   "pct_up_after_open": 52.7,
-   "n_gap_up": 47,
-   "gap_up_then_move_pct": 0.9,
-   "gap_up_pct_up": 55.3
+   "n": 75,
+   "avg_gap_pct": 1.51,
+   "avg_move_after_open_pct": 0.92,
+   "pct_up_after_open": 53.3,
+   "n_gap_up": 48,
+   "gap_up_then_move_pct": 1.24,
+   "gap_up_pct_up": 56.2
   },
   {
    "category": "Capital raising",
@@ -128,10 +128,10 @@
   },
   {
    "category": "Regulatory / clinical",
-   "n": 34,
-   "avg_gap_pct": 2.22,
-   "avg_move_after_open_pct": -1.62,
-   "pct_up_after_open": 23.5,
+   "n": 35,
+   "avg_gap_pct": 2.16,
+   "avg_move_after_open_pct": -1.5,
+   "pct_up_after_open": 25.7,
    "n_gap_up": 25,
    "gap_up_then_move_pct": -1.85,
    "gap_up_pct_up": 16.0
