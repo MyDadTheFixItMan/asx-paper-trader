@@ -34,7 +34,7 @@
    "risk_ps": 0.11,
    "high": 4.320000171661377,
    "setup": "orb",
-   "last": 4.275000095367432,
+   "last": 4.289999961853027,
    "fees": 5.0,
    "rvol": 4.74,
    "atr": 0.2146,
@@ -364,7 +364,7 @@
   "losses_in_row": 1,
   "no_new_entries": false,
   "market_change_pct": 0.74,
-  "last_ts": "2026-12-21T13:50:00+11:00",
+  "last_ts": "2026-12-21T13:55:00+11:00",
   "log": [
    "12:11 Read 120 price-sensitive ASX announcements; 8 are for shares the bot can trade.",
    "12:11 Scanned 1836 ASX listings; 247 pass the liquidity and volatility filters.",
@@ -375,7 +375,8 @@
    "10:40 BUY 271 KCN @ $4.170, stop $4.060 (breakout above $4.155)",
    "11:05 SELL 525 NUF @ $3.070 (Stop loss) net $-41.50",
    "12:15 Hourly news check: 7 new price-sensitive announcements, 0 for shares the bot trades.",
-   "13:20 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades."
+   "13:20 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
+   "14:20 Hourly news check: 3 new price-sensitive announcements, 1 for shares the bot trades."
   ],
   "news": {
    "DXS": {
@@ -434,41 +435,49 @@
   "news_refreshed": true,
   "tracks": {
    "SGP": {
-    "pv": 16366881.460772833,
-    "v": 3578438.0,
+    "pv": 16594904.03418843,
+    "v": 3628279.0,
     "low": 4.539999961853027,
-    "vwap": 4.573750183955355
+    "vwap": 4.5737673520113615
    },
    "EOS": {
-    "pv": 114140226.39253742,
-    "v": 14873698.0,
+    "pv": 114188789.41344243,
+    "v": 14879887.0,
     "low": 6.940000057220459,
-    "vwap": 7.673964228165545
+    "vwap": 7.674036060451429
    },
    "REH": {
-    "pv": 5363717.649937948,
-    "v": 308244.0,
-    "low": 17.260000228881836,
-    "vwap": 17.400882579832693
+    "pv": 5508163.933766684,
+    "v": 316608.0,
+    "low": 17.25,
+    "vwap": 17.397424997999682
    },
    "KCN": {
-    "pv": 2779846.404295285,
-    "v": 658583.0,
+    "pv": 2801322.824327151,
+    "v": 663595.0,
     "low": 4.03000020980835,
-    "vwap": 4.2209507446977605
+    "vwap": 4.221434495930727
    },
    "NUF": {
-    "pv": 2090698.2297316394,
-    "v": 676621.0,
+    "pv": 2110284.894469261,
+    "v": 682970.0,
     "low": 3.0199999809265137,
-    "vwap": 3.0899103482328205
+    "vwap": 3.089864700454282
    }
   },
-  "news_checked_at": "2026-12-21T13:20:06.177760+11:00",
-  "news_today": []
+  "news_checked_at": "2026-12-21T14:20:06.347277+11:00",
+  "news_today": [
+   {
+    "key": "2924-03177126-3A709479",
+    "sym": "SRL",
+    "time": "2026-12-21T13:25:12+11:00",
+    "category": "Takeover / merger",
+    "headline": "Scheme Meeting and Scheme Booklet"
+   }
+  ]
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-21T14:15:06.217620+11:00",
+ "last_run": "2026-12-21T14:20:06.347277+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
