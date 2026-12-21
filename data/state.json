@@ -364,7 +364,7 @@
   "losses_in_row": 1,
   "no_new_entries": false,
   "market_change_pct": 0.74,
-  "last_ts": "2026-12-21T12:00:00+11:00",
+  "last_ts": "2026-12-21T12:05:00+11:00",
   "log": [
    "12:11 Read 120 price-sensitive ASX announcements; 8 are for shares the bot can trade.",
    "12:11 Scanned 1836 ASX listings; 247 pass the liquidity and volatility filters.",
@@ -433,41 +433,41 @@
   "news_refreshed": true,
   "tracks": {
    "SGP": {
-    "pv": 5671110.899377505,
-    "v": 1243836.0,
+    "pv": 6203018.695681572,
+    "v": 1360100.0,
     "low": 4.539999961853027,
-    "vwap": 4.559371894186618
+    "vwap": 4.560707812426712
    },
    "EOS": {
-    "pv": 26469485.831586998,
-    "v": 3570171.0,
+    "pv": 26684262.588469665,
+    "v": 3599013.0,
     "low": 6.940000057220459,
-    "vwap": 7.414066674001609
+    "vwap": 7.414327925036577
    },
    "REH": {
-    "pv": 2935728.3830121355,
-    "v": 168163.0,
+    "pv": 2995927.0137189226,
+    "v": 171637.0,
     "low": 17.260000228881836,
-    "vwap": 17.45763564524976
+    "vwap": 17.455018520009805
    },
    "KCN": {
-    "pv": 1563691.985417207,
-    "v": 374701.0,
+    "pv": 1583524.4895537694,
+    "v": 379384.0,
     "low": 4.03000020980835,
-    "vwap": 4.1731727041486595
+    "vwap": 4.17393587909287
    },
    "NUF": {
-    "pv": 1527689.7743566036,
-    "v": 493231.0,
+    "pv": 1556231.6739103794,
+    "v": 502589.0,
     "low": 3.0199999809265137,
-    "vwap": 3.0973109442768267
+    "vwap": 3.0964300331093186
    }
   },
   "news_checked_at": "2026-12-21T12:15:06.564358+11:00",
   "news_today": []
  },
- "status": "Watching 5 stocks in play for breakouts",
- "last_run": "2026-12-21T12:25:05.978782+11:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-21T12:30:05.976303+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
