@@ -34,7 +34,7 @@
    "risk_ps": 0.11,
    "high": 4.320000171661377,
    "setup": "orb",
-   "last": 4.304999828338623,
+   "last": 4.309999942779541,
    "fees": 5.0,
    "rvol": 4.74,
    "atr": 0.2146,
@@ -364,7 +364,7 @@
   "losses_in_row": 1,
   "no_new_entries": false,
   "market_change_pct": 0.74,
-  "last_ts": "2026-12-21T12:50:00+11:00",
+  "last_ts": "2026-12-21T12:55:00+11:00",
   "log": [
    "12:11 Read 120 price-sensitive ASX announcements; 8 are for shares the bot can trade.",
    "12:11 Scanned 1836 ASX listings; 247 pass the liquidity and volatility filters.",
@@ -374,7 +374,8 @@
    "10:30 BUY 489 SGP @ $4.580, stop $4.530 (breakout above $4.565)",
    "10:40 BUY 271 KCN @ $4.170, stop $4.060 (breakout above $4.155)",
    "11:05 SELL 525 NUF @ $3.070 (Stop loss) net $-41.50",
-   "12:15 Hourly news check: 7 new price-sensitive announcements, 0 for shares the bot trades."
+   "12:15 Hourly news check: 7 new price-sensitive announcements, 0 for shares the bot trades.",
+   "13:20 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "DXS": {
@@ -433,41 +434,41 @@
   "news_refreshed": true,
   "tracks": {
    "SGP": {
-    "pv": 9640272.925823051,
-    "v": 2110033.0,
+    "pv": 9730712.0515755,
+    "v": 2129758.0,
     "low": 4.539999961853027,
-    "vwap": 4.5687782730521524
+    "vwap": 4.568928512805446
    },
    "EOS": {
-    "pv": 48310060.42520554,
-    "v": 6442996.0,
+    "pv": 48501168.59019883,
+    "v": 6467539.0,
     "low": 6.940000057220459,
-    "vwap": 7.49807394342718
+    "vwap": 7.499169095106938
    },
    "REH": {
-    "pv": 4401583.501120886,
-    "v": 252827.0,
+    "pv": 4415001.334099452,
+    "v": 253602.0,
     "low": 17.260000228881836,
-    "vwap": 17.409467743242953
+    "vwap": 17.40917395801079
    },
    "KCN": {
-    "pv": 2339277.869911194,
-    "v": 555982.0,
+    "pv": 2343769.723271052,
+    "v": 557025.0,
     "low": 4.03000020980835,
-    "vwap": 4.20747051147554
+    "vwap": 4.207656251103724
    },
    "NUF": {
-    "pv": 1786549.8248080413,
-    "v": 577738.0,
+    "pv": 1790896.4048442047,
+    "v": 579160.0,
     "low": 3.0199999809265137,
-    "vwap": 3.092318360239488
+    "vwap": 3.0922308254095667
    }
   },
-  "news_checked_at": "2026-12-21T12:15:06.564358+11:00",
+  "news_checked_at": "2026-12-21T13:20:06.177760+11:00",
   "news_today": []
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-21T13:15:06.010103+11:00",
+ "last_run": "2026-12-21T13:20:06.177760+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
