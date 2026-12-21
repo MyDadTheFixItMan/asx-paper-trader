@@ -246,141 +246,61 @@
   }
  ],
  "day": {
-  "date": "2026-12-18",
-  "phase": "closed",
-  "start_equity": 9013.67,
-  "universe_size": 246,
-  "watchlist": [
-   {
-    "sym": "HMC",
-    "rvol": 8.61,
-    "or_high": 3.4000000953674316,
-    "or_low": 3.359999895095825,
-    "or_open": 3.359999895095825,
-    "or_close": 3.4000000953674316,
-    "atr": 0.15,
-    "gap_pct": 0.6,
-    "news": null
-   },
-   {
-    "sym": "RDX",
-    "rvol": 8.21,
-    "or_high": 3.869999885559082,
-    "or_low": 3.819999933242798,
-    "or_open": 3.819999933242798,
-    "or_close": 3.8399999141693115,
-    "atr": 0.1289,
-    "gap_pct": 1.06,
-    "news": null
-   },
-   {
-    "sym": "FDC",
-    "rvol": 5.64,
-    "or_high": 3.9800000190734863,
-    "or_low": 3.930000066757202,
-    "or_open": 3.940000057220459,
-    "or_close": 3.9700000286102295,
-    "atr": 0.1125,
-    "gap_pct": 0.0,
-    "news": null
-   },
-   {
-    "sym": "SKS",
-    "rvol": 4.21,
-    "or_high": 7.369999885559082,
-    "or_low": 7.210000038146973,
-    "or_open": 7.320000171661377,
-    "or_close": 7.360000133514404,
-    "atr": 0.415,
-    "gap_pct": 3.68,
-    "news": {
-     "category": "Contract / deal",
-     "headline": "SKS Announces $100M Data Centre Early Works Contract",
-     "time": "2026-12-17T13:10:22+11:00"
-    }
-   },
-   {
-    "sym": "SXE",
-    "rvol": 3.7,
-    "or_high": 4.5,
-    "or_low": 4.400000095367432,
-    "or_open": 4.46999979019165,
-    "or_close": 4.485000133514404,
-    "atr": 0.215,
-    "gap_pct": 2.76,
-    "news": null
-   }
-  ],
-  "entered": [
-   "HMC",
-   "SKS"
-  ],
-  "realized": -52.49,
-  "losses_in_row": 2,
+  "date": "2026-12-21",
+  "phase": "waiting_open",
+  "start_equity": 8961.18,
+  "universe_size": 248,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.79,
-  "last_ts": "2026-12-18T15:50:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "12:26 Read 109 price-sensitive ASX announcements; 9 are for shares the bot can trade.",
-   "12:26 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
-   "Stocks in play: HMC (8.61x), RDX (8.21x), FDC (5.64x), SKS (4.21x, news: Contract / deal), SXE (3.7x)",
-   "10:30 BUY 362 HMC @ $3.430, stop $3.350 (breakout above $3.400)",
-   "10:30 BUY 171 SKS @ $7.390, stop $7.210 (breakout above $7.370)",
-   "12:30 Hourly news check: 14 new price-sensitive announcements, 1 for shares the bot trades.",
-   "13:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "14:40 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
-   "14:20 SELL 171 SKS @ $7.200 (Stop loss) net $-42.49",
-   "15:40 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:50 SELL 362 HMC @ $3.430 (End of day exit) net $-10.00",
-   "15:50 Day closed. Equity $8,961.18 (-52.49).",
-   "16:15 Daily review done. See 'Learning from losses' on the dashboard.",
-   "16:15 News review done: today's announcements and price reactions recorded."
+   "12:11 Read 120 price-sensitive ASX announcements; 8 are for shares the bot can trade.",
+   "12:11 Scanned 1836 ASX listings; 247 pass the liquidity and volatility filters."
   ],
   "news": {
-   "GNP": {
-    "category": "Contract / deal",
-    "headline": "Genus Awarded Long Term Arrow Energy EPC Framework Agreement",
-    "time": "2026-12-17T11:41:17+11:00"
-   },
-   "SKS": {
-    "category": "Contract / deal",
-    "headline": "SKS Announces $100M Data Centre Early Works Contract",
-    "time": "2026-12-17T13:10:22+11:00"
-   },
-   "DXI": {
-    "category": "Dividend / buy-back",
-    "headline": "Dividend/Distribution - DXI",
-    "time": "2026-12-17T15:55:38+11:00"
-   },
-   "EOS": {
-    "category": "Acquisition / sale",
-    "headline": "ACQUISITION OF ATS AND 2027 REVENUE OUTLOOK",
-    "time": "2026-12-17T19:27:19+11:00"
-   },
-   "BNZ": {
-    "category": "Acquisition / sale",
-    "headline": "Balter Gold Project Acquisition",
-    "time": "2026-12-18T08:20:41+11:00"
-   },
-   "AUB": {
-    "category": "Acquisition / sale",
-    "headline": "AUB agrees to sell Tysers Live",
-    "time": "2026-12-18T08:24:21+11:00"
-   },
-   "COH": {
-    "category": "Results",
-    "headline": "Anthony Bishop to succeed Dig Howitt as CEO & President",
-    "time": "2026-12-18T08:27:01+11:00"
-   },
-   "KCN": {
-    "category": "Other",
-    "headline": "Kingsgate Advances Proposed ASX Listing of Nueva Esperanza",
-    "time": "2026-12-18T09:40:51+11:00"
-   },
    "DXS": {
     "category": "Other",
     "headline": "Portfolio valuation update",
     "time": "2026-12-18T12:15:32+11:00"
+   },
+   "APA": {
+    "category": "Other",
+    "headline": "Security Purchase Plan",
+    "time": "2026-12-21T08:16:46+11:00"
+   },
+   "PME": {
+    "category": "Contract / deal",
+    "headline": "PME signs A$288M, 7-year contract with Advocate Health",
+    "time": "2026-12-21T08:31:56+11:00"
+   },
+   "EOS": {
+    "category": "Acquisition / sale",
+    "headline": "Acquisition of ATS - Presentation",
+    "time": "2026-12-21T08:32:26+11:00"
+   },
+   "ALX": {
+    "category": "Dividend / buy-back",
+    "headline": "French taxes and 2026 and 2027 distribution guidance update",
+    "time": "2026-12-21T08:35:21+11:00"
+   },
+   "RMS": {
+    "category": "Other",
+    "headline": "Rebecca Roe Project fully permitted",
+    "time": "2026-12-21T09:13:36+11:00"
+   },
+   "GPT": {
+    "category": "Dividend / buy-back",
+    "headline": "Dividend/Distribution - GPT",
+    "time": "2026-12-21T09:31:56+11:00"
+   },
+   "VMM": {
+    "category": "Contract / deal",
+    "headline": "Colossus Installation Licence Update",
+    "time": "2026-12-21T09:40:01+11:00"
    }
   },
   "news_rules": {
@@ -394,55 +314,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "SXE": {
-    "pv": 6536479.244048756,
-    "v": 1481471.0,
-    "low": 4.349999904632568,
-    "vwap": 4.4121547057274535
-   },
-   "SKS": {
-    "pv": 15491632.782220043,
-    "v": 2142258.0,
-    "low": 7.099999904632568,
-    "vwap": 7.231450545275146
-   },
-   "HMC": {
-    "pv": 2634586.5541123548,
-    "v": 765217.0,
-    "low": 3.359999895095825,
-    "vwap": 3.4429273710755965
-   },
-   "RDX": {
-    "pv": 902953.2827739716,
-    "v": 237398.0,
-    "low": 3.740000009536743,
-    "vwap": 3.8035420802785684
-   },
-   "FDC": {
-    "pv": 752191.8011291027,
-    "v": 191156.0,
-    "low": 3.9049999713897705,
-    "vwap": 3.934963072721247
-   }
-  },
-  "news_checked_at": "2026-12-18T15:40:06.271770+11:00",
-  "news_today": [
-   {
-    "key": "2924-03176424-2A1717765",
-    "sym": "DXS",
-    "time": "2026-12-18T12:15:32+11:00",
-    "category": "Other",
-    "headline": "Portfolio valuation update"
-   }
-  ],
-  "end_equity": 8961.18,
-  "reviewed": true
+  }
  },
- "status": "Day finished. Equity $8,961.18",
- "last_run": "2026-12-18T16:15:06.049862+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-21T12:11:42.805540+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
