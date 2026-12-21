@@ -1294,5 +1294,29 @@
   "news_headline": null,
   "setup": "orb",
   "reason": "End of day exit"
+ },
+ {
+  "id": 57,
+  "date": "2026-12-21",
+  "sym": "NUF",
+  "qty": 525,
+  "entry_time": "2026-12-21T10:30:00+11:00",
+  "entry_price": 3.13,
+  "exit_time": "2026-12-21T11:05:00+11:00",
+  "exit_price": 3.07,
+  "initial_stop": 3.08,
+  "fees": 10.0,
+  "gross": -31.5,
+  "net": -41.5,
+  "pct": -2.53,
+  "r": -1.2,
+  "rvol": 10.74,
+  "gap_pct": 0.66,
+  "stop_pct": 1.6,
+  "market_pct": 0.74,
+  "news_cat": null,
+  "news_headline": null,
+  "setup": "orb",
+  "reason": "Stop loss"
  }
 ]

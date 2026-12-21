@@ -1,8 +1,51 @@
 {
  "start_capital": 10000,
- "cash": 8961.18,
+ "cash": 5539.99,
  "created": "2026-11-03T12:05:51.257495+11:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "SGP",
+   "qty": 489,
+   "entry": 4.58,
+   "entry_time": "2026-12-21T10:30:00+11:00",
+   "stop": 4.53,
+   "initial_stop": 4.53,
+   "risk_ps": 0.05,
+   "high": 4.570000171661377,
+   "setup": "orb",
+   "last": 4.554999828338623,
+   "fees": 5.0,
+   "rvol": 4.33,
+   "atr": 0.1104,
+   "stop_note": "initial",
+   "gap_pct": -0.22,
+   "stop_pct": 1.09,
+   "market_pct": 0.74,
+   "news_cat": null,
+   "news_headline": null
+  },
+  {
+   "sym": "KCN",
+   "qty": 271,
+   "entry": 4.17,
+   "entry_time": "2026-12-21T10:40:00+11:00",
+   "stop": 4.06,
+   "initial_stop": 4.06,
+   "risk_ps": 0.11,
+   "high": 4.25,
+   "setup": "orb",
+   "last": 4.224999904632568,
+   "fees": 5.0,
+   "rvol": 4.74,
+   "atr": 0.2146,
+   "stop_note": "initial",
+   "gap_pct": 1.0,
+   "stop_pct": 2.64,
+   "market_pct": 0.74,
+   "news_cat": null,
+   "news_headline": null
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-03",
@@ -247,19 +290,91 @@
  ],
  "day": {
   "date": "2026-12-21",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 8961.18,
   "universe_size": 248,
-  "watchlist": [],
-  "entered": [],
-  "realized": 0.0,
-  "losses_in_row": 0,
+  "watchlist": [
+   {
+    "sym": "NUF",
+    "rvol": 10.74,
+    "or_high": 3.109999895095825,
+    "or_low": 3.0199999809265137,
+    "or_open": 3.049999952316284,
+    "or_close": 3.0899999141693115,
+    "atr": 0.0871,
+    "gap_pct": 0.66,
+    "news": null
+   },
+   {
+    "sym": "REH",
+    "rvol": 7.19,
+    "or_high": 17.7450008392334,
+    "or_low": 17.5049991607666,
+    "or_open": 17.510000228881836,
+    "or_close": 17.56999969482422,
+    "atr": 0.5039,
+    "gap_pct": 0.06,
+    "news": null
+   },
+   {
+    "sym": "EOS",
+    "rvol": 4.86,
+    "or_high": 7.329999923706055,
+    "or_low": 6.940000057220459,
+    "or_open": 6.949999809265137,
+    "or_close": 7.28000020980835,
+    "atr": 0.5475,
+    "gap_pct": 4.98,
+    "news": {
+     "category": "Acquisition / sale",
+     "headline": "Acquisition of ATS - Presentation",
+     "time": "2026-12-21T08:32:26+11:00"
+    },
+    "skipped": true
+   },
+   {
+    "sym": "KCN",
+    "rvol": 4.74,
+    "or_high": 4.15500020980835,
+    "or_low": 4.03000020980835,
+    "or_open": 4.059999942779541,
+    "or_close": 4.144999980926514,
+    "atr": 0.2146,
+    "gap_pct": 1.0,
+    "news": null
+   },
+   {
+    "sym": "SGP",
+    "rvol": 4.33,
+    "or_high": 4.565000057220459,
+    "or_low": 4.539999961853027,
+    "or_open": 4.539999961853027,
+    "or_close": 4.550000190734863,
+    "atr": 0.1104,
+    "gap_pct": -0.22,
+    "news": null
+   }
+  ],
+  "entered": [
+   "NUF",
+   "SGP",
+   "KCN"
+  ],
+  "realized": -41.5,
+  "losses_in_row": 1,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.74,
+  "last_ts": "2026-12-21T11:50:00+11:00",
   "log": [
    "12:11 Read 120 price-sensitive ASX announcements; 8 are for shares the bot can trade.",
-   "12:11 Scanned 1836 ASX listings; 247 pass the liquidity and volatility filters."
+   "12:11 Scanned 1836 ASX listings; 247 pass the liquidity and volatility filters.",
+   "Stocks in play: NUF (10.74x), REH (7.19x), EOS (4.86x, news: Acquisition / sale), KCN (4.74x), SGP (4.33x)",
+   "10:30 BUY 525 NUF @ $3.130, stop $3.080 (breakout above $3.110)",
+   "10:30 Skipped EOS: not enough cash or risk room for a sensible size.",
+   "10:30 BUY 489 SGP @ $4.580, stop $4.530 (breakout above $4.565)",
+   "10:40 BUY 271 KCN @ $4.170, stop $4.060 (breakout above $4.155)",
+   "11:05 SELL 525 NUF @ $3.070 (Stop loss) net $-41.50",
+   "12:15 Hourly news check: 7 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "DXS": {
@@ -314,10 +429,45 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  }
+  },
+  "news_refreshed": true,
+  "tracks": {
+   "SGP": {
+    "pv": 5039297.437648138,
+    "v": 1105634.0,
+    "low": 4.539999961853027,
+    "vwap": 4.557835086157026
+   },
+   "EOS": {
+    "pv": 26336565.12446801,
+    "v": 3552385.0,
+    "low": 6.940000057220459,
+    "vwap": 7.413769938919349
+   },
+   "REH": {
+    "pv": 2679202.2573076882,
+    "v": 153373.0,
+    "low": 17.309999465942383,
+    "vwap": 17.46853916470101
+   },
+   "KCN": {
+    "pv": 1483606.0207446415,
+    "v": 355786.0,
+    "low": 4.03000020980835,
+    "vwap": 4.169939291441039
+   },
+   "NUF": {
+    "pv": 1439776.8595108986,
+    "v": 464626.0,
+    "low": 3.0199999809265137,
+    "vwap": 3.0987866789867518
+   }
+  },
+  "news_checked_at": "2026-12-21T12:15:06.564358+11:00",
+  "news_today": []
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-21T12:11:42.805540+11:00",
+ "status": "Watching 5 stocks in play for breakouts",
+ "last_run": "2026-12-21T12:15:06.564358+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
