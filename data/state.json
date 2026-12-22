@@ -254,141 +254,71 @@
   }
  ],
  "day": {
-  "date": "2026-12-21",
-  "phase": "closed",
-  "start_equity": 8961.18,
+  "date": "2026-12-22",
+  "phase": "waiting_open",
+  "start_equity": 8914.82,
   "universe_size": 248,
-  "watchlist": [
-   {
-    "sym": "NUF",
-    "rvol": 10.74,
-    "or_high": 3.109999895095825,
-    "or_low": 3.0199999809265137,
-    "or_open": 3.049999952316284,
-    "or_close": 3.0899999141693115,
-    "atr": 0.0871,
-    "gap_pct": 0.66,
-    "news": null
-   },
-   {
-    "sym": "REH",
-    "rvol": 7.19,
-    "or_high": 17.7450008392334,
-    "or_low": 17.5049991607666,
-    "or_open": 17.510000228881836,
-    "or_close": 17.56999969482422,
-    "atr": 0.5039,
-    "gap_pct": 0.06,
-    "news": null
-   },
-   {
-    "sym": "EOS",
-    "rvol": 4.86,
-    "or_high": 7.329999923706055,
-    "or_low": 6.940000057220459,
-    "or_open": 6.949999809265137,
-    "or_close": 7.28000020980835,
-    "atr": 0.5475,
-    "gap_pct": 4.98,
-    "news": {
-     "category": "Acquisition / sale",
-     "headline": "Acquisition of ATS - Presentation",
-     "time": "2026-12-21T08:32:26+11:00"
-    },
-    "skipped": true
-   },
-   {
-    "sym": "KCN",
-    "rvol": 4.74,
-    "or_high": 4.15500020980835,
-    "or_low": 4.03000020980835,
-    "or_open": 4.059999942779541,
-    "or_close": 4.144999980926514,
-    "atr": 0.2146,
-    "gap_pct": 1.0,
-    "news": null
-   },
-   {
-    "sym": "SGP",
-    "rvol": 4.33,
-    "or_high": 4.565000057220459,
-    "or_low": 4.539999961853027,
-    "or_open": 4.539999961853027,
-    "or_close": 4.550000190734863,
-    "atr": 0.1104,
-    "gap_pct": -0.22,
-    "news": null
-   }
-  ],
-  "entered": [
-   "NUF",
-   "SGP",
-   "KCN"
-  ],
-  "realized": -46.36,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.74,
-  "last_ts": "2026-12-21T15:50:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "12:11 Read 120 price-sensitive ASX announcements; 8 are for shares the bot can trade.",
-   "12:11 Scanned 1836 ASX listings; 247 pass the liquidity and volatility filters.",
-   "Stocks in play: NUF (10.74x), REH (7.19x), EOS (4.86x, news: Acquisition / sale), KCN (4.74x), SGP (4.33x)",
-   "10:30 BUY 525 NUF @ $3.130, stop $3.080 (breakout above $3.110)",
-   "10:30 Skipped EOS: not enough cash or risk room for a sensible size.",
-   "10:30 BUY 489 SGP @ $4.580, stop $4.530 (breakout above $4.565)",
-   "10:40 BUY 271 KCN @ $4.170, stop $4.060 (breakout above $4.155)",
-   "11:05 SELL 525 NUF @ $3.070 (Stop loss) net $-41.50",
-   "12:15 Hourly news check: 7 new price-sensitive announcements, 0 for shares the bot trades.",
-   "13:20 Hourly news check: 3 new price-sensitive announcements, 0 for shares the bot trades.",
-   "14:20 Hourly news check: 3 new price-sensitive announcements, 1 for shares the bot trades.",
-   "15:25 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:50 SELL 489 SGP @ $4.550 (End of day exit) net $-24.67",
-   "15:50 SELL 271 KCN @ $4.280 (End of day exit) net $+19.81",
-   "15:50 Day closed. Equity $8,914.82 (-46.36).",
-   "16:15 Daily review done. See 'Learning from losses' on the dashboard.",
-   "16:15 News review done: today's announcements and price reactions recorded."
+   "14:16 Read 122 price-sensitive ASX announcements; 10 are for shares the bot can trade.",
+   "14:16 Scanned 1836 ASX listings; 247 pass the liquidity and volatility filters."
   ],
   "news": {
-   "DXS": {
+   "SRL": {
+    "category": "Takeover / merger",
+    "headline": "Scheme Meeting and Scheme Booklet",
+    "time": "2026-12-21T13:25:12+11:00"
+   },
+   "NXL": {
+    "category": "Takeover / merger",
+    "headline": "Update in relation to Haveli indicative proposal",
+    "time": "2026-12-21T15:52:02+11:00"
+   },
+   "NXT": {
     "category": "Other",
-    "headline": "Portfolio valuation update",
-    "time": "2026-12-18T12:15:32+11:00"
+    "headline": "Class Action",
+    "time": "2026-12-21T17:34:38+11:00"
    },
    "APA": {
     "category": "Other",
-    "headline": "Security Purchase Plan",
-    "time": "2026-12-21T08:16:46+11:00"
+    "headline": "APA signs GTA with AGL Energy",
+    "time": "2026-12-22T08:21:06+11:00"
    },
-   "PME": {
-    "category": "Contract / deal",
-    "headline": "PME signs A$288M, 7-year contract with Advocate Health",
-    "time": "2026-12-21T08:31:56+11:00"
-   },
-   "EOS": {
-    "category": "Acquisition / sale",
-    "headline": "Acquisition of ATS - Presentation",
-    "time": "2026-12-21T08:32:26+11:00"
-   },
-   "ALX": {
-    "category": "Dividend / buy-back",
-    "headline": "French taxes and 2026 and 2027 distribution guidance update",
-    "time": "2026-12-21T08:35:21+11:00"
-   },
-   "RMS": {
+   "PDN": {
     "category": "Other",
-    "headline": "Rebecca Roe Project fully permitted",
-    "time": "2026-12-21T09:13:36+11:00"
+    "headline": "CNSC Sets Hearing Schedule for PLS Project",
+    "time": "2026-12-22T08:21:31+11:00"
    },
-   "GPT": {
+   "SGP": {
+    "category": "Results",
+    "headline": "Stockland - 1H27 Estimated Distribution and DRP Update",
+    "time": "2026-12-22T08:32:11+11:00"
+   },
+   "GOZ": {
     "category": "Dividend / buy-back",
-    "headline": "Dividend/Distribution - GPT",
-    "time": "2026-12-21T09:31:56+11:00"
+    "headline": "Dividend/Distribution - GOZ",
+    "time": "2026-12-22T08:50:51+11:00"
+   },
+   "IPH": {
+    "category": "Other",
+    "headline": "Refinancing of Debt Facilities",
+    "time": "2026-12-22T09:13:16+11:00"
    },
    "VMM": {
     "category": "Contract / deal",
-    "headline": "Colossus Installation Licence Update",
-    "time": "2026-12-21T09:40:01+11:00"
+    "headline": "Installation Licence Assessment to Resume Immediately",
+    "time": "2026-12-22T09:35:31+11:00"
+   },
+   "GLF": {
+    "category": "Contract / deal",
+    "headline": "Capital Partnership and Trading Update",
+    "time": "2026-12-22T13:59:57+11:00"
    }
   },
   "news_rules": {
@@ -402,55 +332,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "SGP": {
-    "pv": 24586936.438651882,
-    "v": 5379770.0,
-    "low": 4.539999961853027,
-    "vwap": 4.570257917838845
-   },
-   "EOS": {
-    "pv": 152414844.88780132,
-    "v": 19658093.0,
-    "low": 6.940000057220459,
-    "vwap": 7.753287406250511
-   },
-   "REH": {
-    "pv": 11922014.41305415,
-    "v": 690114.0,
-    "low": 17.079999923706055,
-    "vwap": 17.27542755697486
-   },
-   "KCN": {
-    "pv": 3533132.46030267,
-    "v": 834855.0,
-    "low": 4.03000020980835,
-    "vwap": 4.232031263276461
-   },
-   "NUF": {
-    "pv": 2803132.204278469,
-    "v": 909415.0,
-    "low": 3.0199999809265137,
-    "vwap": 3.082346568154769
-   }
-  },
-  "news_checked_at": "2026-12-21T15:25:06.233187+11:00",
-  "news_today": [
-   {
-    "key": "2924-03177126-3A709479",
-    "sym": "SRL",
-    "time": "2026-12-21T13:25:12+11:00",
-    "category": "Takeover / merger",
-    "headline": "Scheme Meeting and Scheme Booklet"
-   }
-  ],
-  "end_equity": 8914.82,
-  "reviewed": true
+  }
  },
- "status": "Day finished. Equity $8,914.82",
- "last_run": "2026-12-21T16:15:06.207204+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-22T14:16:39.337497+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
