@@ -13,7 +13,7 @@
    "risk_ps": 0.15,
    "high": 8.59000015258789,
    "setup": "orb",
-   "last": 8.489999771118164,
+   "last": 8.484999656677246,
    "fees": 5.0,
    "rvol": 16.16,
    "atr": 0.2818,
@@ -358,7 +358,7 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.96,
-  "last_ts": "2026-12-23T13:50:00+11:00",
+  "last_ts": "2026-12-23T13:55:00+11:00",
   "log": [
    "13:11 Read 91 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
    "13:11 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
@@ -366,7 +366,8 @@
    "10:30 BUY 193 GNG @ $8.600, stop $8.450 (breakout above $8.560)",
    "10:30 Skipped BRE: not enough cash or risk room for a sensible size.",
    "10:30 Skipped CUV: not enough cash or risk room for a sensible size.",
-   "13:15 Hourly news check: 14 new price-sensitive announcements, 2 for shares the bot trades."
+   "13:15 Hourly news check: 14 new price-sensitive announcements, 2 for shares the bot trades.",
+   "14:20 Hourly news check: 4 new price-sensitive announcements, 1 for shares the bot trades."
   ],
   "news": {
    "GLF": {
@@ -415,37 +416,37 @@
   "news_refreshed": true,
   "tracks": {
    "GNP": {
-    "pv": 3042463.7773125963,
-    "v": 283531.0,
+    "pv": 3058831.722195943,
+    "v": 285060.0,
     "low": 10.579999923706055,
-    "vwap": 10.730621262975111
+    "vwap": 10.730483835669483
    },
    "GNG": {
-    "pv": 2305213.533712387,
-    "v": 270093.0,
+    "pv": 2347944.3328151703,
+    "v": 275133.0,
     "low": 8.420000076293945,
-    "vwap": 8.534888107845768
+    "vwap": 8.533852110852461
    },
    "PPT": {
-    "pv": 1488573.929231008,
-    "v": 82997.0,
+    "pv": 1493982.3974418642,
+    "v": 83298.0,
     "low": 17.850000381469727,
-    "vwap": 17.935273916298275
+    "vwap": 17.935393376093835
    },
    "BRE": {
-    "pv": 2757802.4046445685,
-    "v": 1212598.0,
+    "pv": 2768864.4445362883,
+    "v": 1217464.0,
     "low": 2.200000047683716,
-    "vwap": 2.2742923909198005
+    "vwap": 2.274288557638081
    },
    "CUV": {
-    "pv": 8932609.270453457,
-    "v": 1465770.0,
+    "pv": 8936395.550477032,
+    "v": 1466388.0,
     "low": 5.800000190734863,
-    "vwap": 6.094141147965545
+    "vwap": 6.094154855656915
    }
   },
-  "news_checked_at": "2026-12-23T13:15:06.058573+11:00",
+  "news_checked_at": "2026-12-23T14:20:06.717679+11:00",
   "news_today": [
    {
     "key": "2924-03178157-2A1718616",
@@ -460,11 +461,18 @@
     "time": "2026-12-23T10:02:30+11:00",
     "category": "Other",
     "headline": "Scarborough achieves first cargo"
+   },
+   {
+    "key": "2924-03178271-3A709719",
+    "sym": "PME",
+    "time": "2026-12-23T13:38:21+11:00",
+    "category": "Acquisition / sale",
+    "headline": "Sale of 755,000 shares each by founders"
    }
   ]
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-23T14:15:05.741994+11:00",
+ "last_run": "2026-12-23T14:20:06.717679+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
