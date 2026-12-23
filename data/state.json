@@ -262,144 +262,51 @@
   }
  ],
  "day": {
-  "date": "2026-12-22",
-  "phase": "closed",
-  "start_equity": 8914.82,
-  "universe_size": 248,
-  "watchlist": [
-   {
-    "sym": "FDC",
-    "rvol": 22.62,
-    "or_high": 4.03000020980835,
-    "or_low": 3.9800000190734863,
-    "or_open": 3.990000009536743,
-    "or_close": 4.019999980926514,
-    "atr": 0.1111,
-    "gap_pct": 0.0,
-    "news": null
-   },
-   {
-    "sym": "CGS",
-    "rvol": 12.94,
-    "or_high": 3.950000047683716,
-    "or_low": 3.9000000953674316,
-    "or_open": 3.9200000762939453,
-    "or_close": 3.940000057220459,
-    "atr": 0.1457,
-    "gap_pct": 0.51,
-    "news": null
-   },
-   {
-    "sym": "GNP",
-    "rvol": 7.69,
-    "or_high": 11.0,
-    "or_low": 10.739999771118164,
-    "or_open": 10.8100004196167,
-    "or_close": 10.90999984741211,
-    "atr": 0.4532,
-    "gap_pct": 0.19,
-    "news": null
-   },
-   {
-    "sym": "APA",
-    "rvol": 6.86,
-    "or_high": 10.350000381469727,
-    "or_low": 10.199999809265137,
-    "or_open": 10.220000267028809,
-    "or_close": 10.329999923706055,
-    "atr": 0.2568,
-    "gap_pct": 0.69,
-    "news": {
-     "category": "Other",
-     "headline": "APA signs GTA with AGL Energy",
-     "time": "2026-12-22T08:21:06+11:00"
-    }
-   },
-   {
-    "sym": "SCG",
-    "rvol": 5.51,
-    "or_high": 3.569999933242798,
-    "or_low": 3.5399999618530273,
-    "or_open": 3.549999952316284,
-    "or_close": 3.555000066757202,
-    "atr": 0.0675,
-    "gap_pct": 0.57,
-    "news": null
-   }
-  ],
-  "entered": [
-   "CGS",
-   "APA"
-  ],
-  "realized": -59.96,
-  "losses_in_row": 2,
+  "date": "2026-12-23",
+  "phase": "waiting_open",
+  "start_equity": 8854.86,
+  "universe_size": 246,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 0.49,
-  "last_ts": "2026-12-22T15:50:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "14:16 Read 122 price-sensitive ASX announcements; 10 are for shares the bot can trade.",
-   "14:16 Scanned 1836 ASX listings; 247 pass the liquidity and volatility filters.",
-   "Stocks in play: FDC (22.62x), CGS (12.94x), GNP (7.69x), APA (6.86x, news: Other), SCG (5.51x)",
-   "10:30 BUY 393 CGS @ $3.970, stop $3.900 (breakout above $3.950)",
-   "10:30 BUY 214 APA @ $10.380, stop $10.250 (breakout above $10.350)",
-   "11:10 SELL 214 APA @ $10.230 (Stop loss) net $-42.10",
-   "14:20 Hourly news check: 16 new price-sensitive announcements, 1 for shares the bot trades.",
-   "15:20 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:50 SELL 393 CGS @ $3.950 (End of day exit) net $-17.86",
-   "15:50 Day closed. Equity $8,854.86 (-59.96).",
-   "16:15 Daily review done. See 'Learning from losses' on the dashboard.",
-   "16:15 News review done: today's announcements and price reactions recorded."
+   "13:11 Read 91 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
+   "13:11 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters."
   ],
   "news": {
-   "SRL": {
-    "category": "Takeover / merger",
-    "headline": "Scheme Meeting and Scheme Booklet",
-    "time": "2026-12-21T13:25:12+11:00"
-   },
-   "NXL": {
-    "category": "Takeover / merger",
-    "headline": "Update in relation to Haveli indicative proposal",
-    "time": "2026-12-21T15:52:02+11:00"
-   },
-   "NXT": {
-    "category": "Other",
-    "headline": "Class Action",
-    "time": "2026-12-21T17:34:38+11:00"
-   },
-   "APA": {
-    "category": "Other",
-    "headline": "APA signs GTA with AGL Energy",
-    "time": "2026-12-22T08:21:06+11:00"
-   },
-   "PDN": {
-    "category": "Other",
-    "headline": "CNSC Sets Hearing Schedule for PLS Project",
-    "time": "2026-12-22T08:21:31+11:00"
-   },
-   "SGP": {
-    "category": "Results",
-    "headline": "Stockland - 1H27 Estimated Distribution and DRP Update",
-    "time": "2026-12-22T08:32:11+11:00"
-   },
-   "GOZ": {
-    "category": "Dividend / buy-back",
-    "headline": "Dividend/Distribution - GOZ",
-    "time": "2026-12-22T08:50:51+11:00"
-   },
-   "IPH": {
-    "category": "Other",
-    "headline": "Refinancing of Debt Facilities",
-    "time": "2026-12-22T09:13:16+11:00"
-   },
-   "VMM": {
-    "category": "Contract / deal",
-    "headline": "Installation Licence Assessment to Resume Immediately",
-    "time": "2026-12-22T09:35:31+11:00"
-   },
    "GLF": {
     "category": "Contract / deal",
     "headline": "Capital Partnership and Trading Update",
     "time": "2026-12-22T13:59:57+11:00"
+   },
+   "VNT": {
+    "category": "Contract / deal",
+    "headline": "Ventia secures BlueScope maintenance contract extension",
+    "time": "2026-12-23T08:17:20+11:00"
+   },
+   "COL": {
+    "category": "Other",
+    "headline": "1H27 Supermarkets Trading and Guidance Update",
+    "time": "2026-12-23T08:32:10+11:00"
+   },
+   "PPT": {
+    "category": "Takeover / merger",
+    "headline": "Court proceedings re Scheme Implementation Deed with KKR",
+    "time": "2026-12-23T08:35:40+11:00"
+   },
+   "CDA": {
+    "category": "Acquisition / sale",
+    "headline": "Acquisition Announcement",
+    "time": "2026-12-23T10:02:11+11:00"
+   },
+   "WDS": {
+    "category": "Other",
+    "headline": "Scarborough achieves first cargo",
+    "time": "2026-12-23T10:02:30+11:00"
    }
   },
   "news_rules": {
@@ -413,55 +320,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "SCG": {
-    "pv": 28836876.580115315,
-    "v": 8131023.0,
-    "low": 3.5299999713897705,
-    "vwap": 3.5465250289066104
-   },
-   "APA": {
-    "pv": 92964242.92439333,
-    "v": 9121038.0,
-    "low": 10.095000267028809,
-    "vwap": 10.192287645813265
-   },
-   "GNP": {
-    "pv": 21548310.276951786,
-    "v": 1978164.0,
-    "low": 10.739999771118164,
-    "vwap": 10.893085849783834
-   },
-   "CGS": {
-    "pv": 2237592.56757458,
-    "v": 562254.0,
-    "low": 3.9000000953674316,
-    "vwap": 3.979682790295098
-   },
-   "FDC": {
-    "pv": 1403231.7386442819,
-    "v": 351802.0,
-    "low": 3.940000057220459,
-    "vwap": 3.9886974452796795
-   }
-  },
-  "news_checked_at": "2026-12-22T15:20:06.120444+11:00",
-  "news_today": [
-   {
-    "key": "2924-03177754-2A1718441",
-    "sym": "GLF",
-    "time": "2026-12-22T13:59:57+11:00",
-    "category": "Contract / deal",
-    "headline": "Capital Partnership and Trading Update"
-   }
-  ],
-  "end_equity": 8854.86,
-  "reviewed": true
+  }
  },
- "status": "Day finished. Equity $8,854.86",
- "last_run": "2026-12-22T16:15:06.363791+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-23T13:11:29.059772+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
