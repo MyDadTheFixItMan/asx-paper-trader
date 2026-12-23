@@ -1414,5 +1414,29 @@
   "news_headline": null,
   "setup": "orb",
   "reason": "End of day exit"
+ },
+ {
+  "id": 62,
+  "date": "2026-12-23",
+  "sym": "GNG",
+  "qty": 193,
+  "entry_time": "2026-12-23T10:30:00+11:00",
+  "entry_price": 8.6,
+  "exit_time": "2026-12-23T15:40:00+11:00",
+  "exit_price": 8.44,
+  "initial_stop": 8.45,
+  "fees": 10.0,
+  "gross": -30.88,
+  "net": -40.88,
+  "pct": -2.46,
+  "r": -1.07,
+  "rvol": 16.16,
+  "gap_pct": 0.84,
+  "stop_pct": 1.74,
+  "market_pct": 0.96,
+  "news_cat": null,
+  "news_headline": null,
+  "setup": "orb",
+  "reason": "Stop loss"
  }
 ]
