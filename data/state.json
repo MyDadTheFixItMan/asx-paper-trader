@@ -358,7 +358,7 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": 0.96,
-  "last_ts": "2026-12-23T13:10:00+11:00",
+  "last_ts": "2026-12-23T13:15:00+11:00",
   "log": [
    "13:11 Read 91 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
    "13:11 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
@@ -415,10 +415,10 @@
   "news_refreshed": true,
   "tracks": {
    "GNP": {
-    "pv": 2836161.612066269,
-    "v": 264236.0,
+    "pv": 2866172.3986260095,
+    "v": 267039.0,
     "low": 10.579999923706055,
-    "vwap": 10.733441363274759
+    "vwap": 10.733160319751082
    },
    "GNG": {
     "pv": 2191768.0500818887,
@@ -427,16 +427,16 @@
     "vwap": 8.536650918729215
    },
    "PPT": {
-    "pv": 1208844.3500124614,
-    "v": 67401.0,
+    "pv": 1220633.5166791282,
+    "v": 68059.0,
     "low": 17.850000381469727,
-    "vwap": 17.935110013389437
+    "vwap": 17.934931701599027
    },
    "BRE": {
-    "pv": 2541322.4874974885,
-    "v": 1117199.0,
+    "pv": 2575652.3437806764,
+    "v": 1132278.0,
     "low": 2.200000047683716,
-    "vwap": 2.2747267832297458
+    "vwap": 2.2747526170963988
    },
    "CUV": {
     "pv": 8901315.472058618,
@@ -464,7 +464,7 @@
   ]
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-23T13:35:05.615990+11:00",
+ "last_run": "2026-12-23T13:40:06.243526+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
