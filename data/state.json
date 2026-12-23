@@ -1,8 +1,30 @@
 {
  "start_capital": 10000,
- "cash": 8854.86,
+ "cash": 7190.06,
  "created": "2026-11-03T12:05:51.257495+11:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "GNG",
+   "qty": 193,
+   "entry": 8.6,
+   "entry_time": "2026-12-23T10:30:00+11:00",
+   "stop": 8.45,
+   "initial_stop": 8.45,
+   "risk_ps": 0.15,
+   "high": 8.59000015258789,
+   "setup": "orb",
+   "last": 8.5,
+   "fees": 5.0,
+   "rvol": 16.16,
+   "atr": 0.2818,
+   "stop_note": "initial",
+   "gap_pct": 0.84,
+   "stop_pct": 1.74,
+   "market_pct": 0.96,
+   "news_cat": null,
+   "news_headline": null
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-03",
@@ -263,19 +285,88 @@
  ],
  "day": {
   "date": "2026-12-23",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 8854.86,
   "universe_size": 246,
-  "watchlist": [],
-  "entered": [],
+  "watchlist": [
+   {
+    "sym": "GNG",
+    "rvol": 16.16,
+    "or_high": 8.5600004196167,
+    "or_low": 8.420000076293945,
+    "or_open": 8.449999809265137,
+    "or_close": 8.539999961853027,
+    "atr": 0.2818,
+    "gap_pct": 0.84,
+    "news": null
+   },
+   {
+    "sym": "PPT",
+    "rvol": 7.17,
+    "or_high": 18.030000686645508,
+    "or_low": 17.899999618530273,
+    "or_open": 17.899999618530273,
+    "or_close": 17.989999771118164,
+    "atr": 0.3629,
+    "gap_pct": 0.28,
+    "news": {
+     "category": "Takeover / merger",
+     "headline": "Court proceedings re Scheme Implementation Deed with KKR",
+     "time": "2026-12-23T08:35:40+11:00"
+    }
+   },
+   {
+    "sym": "BRE",
+    "rvol": 6.83,
+    "or_high": 2.259999990463257,
+    "or_low": 2.200000047683716,
+    "or_open": 2.2200000286102295,
+    "or_close": 2.259999990463257,
+    "atr": 0.1907,
+    "gap_pct": 5.71,
+    "news": null,
+    "skipped": true
+   },
+   {
+    "sym": "GNP",
+    "rvol": 4.66,
+    "or_high": 10.8100004196167,
+    "or_low": 10.579999923706055,
+    "or_open": 10.680000305175781,
+    "or_close": 10.779999732971191,
+    "atr": 0.4554,
+    "gap_pct": -0.65,
+    "news": null
+   },
+   {
+    "sym": "CUV",
+    "rvol": 4.19,
+    "or_high": 5.980000019073486,
+    "or_low": 5.800000190734863,
+    "or_open": 5.829999923706055,
+    "or_close": 5.949999809265137,
+    "atr": 0.5496,
+    "gap_pct": 1.22,
+    "news": null,
+    "skipped": true
+   }
+  ],
+  "entered": [
+   "GNG"
+  ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.96,
+  "last_ts": "2026-12-23T12:50:00+11:00",
   "log": [
    "13:11 Read 91 price-sensitive ASX announcements; 6 are for shares the bot can trade.",
-   "13:11 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters."
+   "13:11 Scanned 1836 ASX listings; 245 pass the liquidity and volatility filters.",
+   "Stocks in play: GNG (16.16x), PPT (7.17x, news: Takeover / merger), BRE (6.83x), GNP (4.66x), CUV (4.19x)",
+   "10:30 BUY 193 GNG @ $8.600, stop $8.450 (breakout above $8.560)",
+   "10:30 Skipped BRE: not enough cash or risk room for a sensible size.",
+   "10:30 Skipped CUV: not enough cash or risk room for a sensible size.",
+   "13:15 Hourly news check: 14 new price-sensitive announcements, 2 for shares the bot trades."
   ],
   "news": {
    "GLF": {
@@ -320,10 +411,60 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  }
+  },
+  "news_refreshed": true,
+  "tracks": {
+   "GNP": {
+    "pv": 2614401.2648156486,
+    "v": 243533.0,
+    "low": 10.579999923706055,
+    "vwap": 10.735305953672187
+   },
+   "GNG": {
+    "pv": 2160353.7234945297,
+    "v": 253050.0,
+    "low": 8.420000076293945,
+    "vwap": 8.537260318097331
+   },
+   "PPT": {
+    "pv": 1085465.1789156597,
+    "v": 60508.0,
+    "low": 17.850000381469727,
+    "vwap": 17.939201079454943
+   },
+   "BRE": {
+    "pv": 2443168.145091454,
+    "v": 1074007.0,
+    "low": 2.200000047683716,
+    "vwap": 2.2748158485852086
+   },
+   "CUV": {
+    "pv": 8892798.757052744,
+    "v": 1459237.0,
+    "low": 5.800000190734863,
+    "vwap": 6.09414286853523
+   }
+  },
+  "news_checked_at": "2026-12-23T13:15:06.058573+11:00",
+  "news_today": [
+   {
+    "key": "2924-03178157-2A1718616",
+    "sym": "CDA",
+    "time": "2026-12-23T10:02:11+11:00",
+    "category": "Acquisition / sale",
+    "headline": "Acquisition Announcement"
+   },
+   {
+    "key": "2924-03178158-6A1361955",
+    "sym": "WDS",
+    "time": "2026-12-23T10:02:30+11:00",
+    "category": "Other",
+    "headline": "Scarborough achieves first cargo"
+   }
+  ]
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-23T13:11:29.059772+11:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-23T13:15:06.058573+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
