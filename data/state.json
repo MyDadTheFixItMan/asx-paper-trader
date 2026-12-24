@@ -386,7 +386,8 @@
    "11:00 BUY 323 RRL @ $6.810, stop $6.730 (breakout above $6.790)",
    "12:00 SELL 292 JIN @ $7.440 (Stop loss) net $-36.28",
    "13:35 Hourly news check: 12 new price-sensitive announcements, 0 for shares the bot trades.",
-   "14:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades."
+   "14:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
+   "15:35 Hourly news check: 5 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "CDA": {
@@ -464,11 +465,11 @@
     "vwap": 7.492363825385739
    }
   },
-  "news_checked_at": "2026-12-24T14:35:05.856117+11:00",
+  "news_checked_at": "2026-12-24T15:35:06.199918+11:00",
   "news_today": []
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-24T15:30:05.666278+11:00",
+ "last_run": "2026-12-24T15:35:06.199918+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
