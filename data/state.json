@@ -13,7 +13,7 @@
    "risk_ps": 0.18,
    "high": 14.430000305175781,
    "setup": "orb",
-   "last": 14.359999656677246,
+   "last": 14.399999618530273,
    "fees": 5.0,
    "rvol": 4.99,
    "atr": 0.3532,
@@ -34,7 +34,7 @@
    "risk_ps": 0.08,
    "high": 6.809999942779541,
    "setup": "orb",
-   "last": 6.789999961853027,
+   "last": 6.739999771118164,
    "fees": 5.0,
    "rvol": 3.3,
    "atr": 0.2732,
@@ -376,7 +376,7 @@
   "losses_in_row": 1,
   "no_new_entries": false,
   "market_change_pct": 1.43,
-  "last_ts": "2026-12-24T13:55:00+11:00",
+  "last_ts": "2026-12-24T14:10:00+11:00",
   "log": [
    "13:28 Read 97 price-sensitive ASX announcements; 7 are for shares the bot can trade.",
    "13:28 Scanned 1836 ASX listings; 242 pass the liquidity and volatility filters.",
@@ -385,7 +385,8 @@
    "10:30 BUY 292 JIN @ $7.530, stop $7.450 (breakout above $7.510)",
    "11:00 BUY 323 RRL @ $6.810, stop $6.730 (breakout above $6.790)",
    "12:00 SELL 292 JIN @ $7.440 (Stop loss) net $-36.28",
-   "13:35 Hourly news check: 12 new price-sensitive announcements, 0 for shares the bot trades."
+   "13:35 Hourly news check: 12 new price-sensitive announcements, 0 for shares the bot trades.",
+   "14:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "CDA": {
@@ -439,10 +440,10 @@
   "news_refreshed": true,
   "tracks": {
    "FMG": {
-    "pv": 126875652.75288709,
-    "v": 8902199.0,
+    "pv": 162357683.81293422,
+    "v": 11366229.0,
     "low": 13.899999618530273,
-    "vwap": 14.252169913623261
+    "vwap": 14.284217202814954
    },
    "RRL": {
     "pv": 4403395.116508802,
@@ -463,11 +464,11 @@
     "vwap": 7.492363825385739
    }
   },
-  "news_checked_at": "2026-12-24T13:35:05.830778+11:00",
+  "news_checked_at": "2026-12-24T14:35:05.856117+11:00",
   "news_today": []
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-24T14:30:05.791059+11:00",
+ "last_run": "2026-12-24T14:35:05.856117+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
