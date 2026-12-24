@@ -376,7 +376,7 @@
   "losses_in_row": 1,
   "no_new_entries": false,
   "market_change_pct": 1.43,
-  "last_ts": "2026-12-24T13:15:00+11:00",
+  "last_ts": "2026-12-24T13:20:00+11:00",
   "log": [
    "13:28 Read 97 price-sensitive ASX announcements; 7 are for shares the bot can trade.",
    "13:28 Scanned 1836 ASX listings; 242 pass the liquidity and volatility filters.",
@@ -439,35 +439,35 @@
   "news_refreshed": true,
   "tracks": {
    "FMG": {
-    "pv": 113051304.04012677,
-    "v": 7938095.0,
+    "pv": 114574291.36885323,
+    "v": 8044128.0,
     "low": 13.899999618530273,
-    "vwap": 14.24161641302186
+    "vwap": 14.243220815090613
    },
    "RRL": {
-    "pv": 3598490.34443315,
-    "v": 531505.0,
+    "pv": 3620217.361507099,
+    "v": 534708.0,
     "low": 6.71999979019165,
-    "vwap": 6.770379101670069
+    "vwap": 6.770456700679809
    },
    "SSM": {
-    "pv": 744368.0694666704,
-    "v": 347693.0,
+    "pv": 745227.8028448423,
+    "v": 348096.0,
     "low": 2.119999885559082,
-    "vwap": 2.140877352913836
+    "vwap": 2.1408686191304764
    },
    "JIN": {
-    "pv": 358141.56369717914,
-    "v": 47811.0,
+    "pv": 360315.5970083872,
+    "v": 48101.0,
     "low": 7.449999809265137,
-    "vwap": 7.490777513483908
+    "vwap": 7.490813018614731
    }
   },
   "news_checked_at": "2026-12-24T13:35:05.830778+11:00",
   "news_today": []
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-24T13:40:06.472792+11:00",
+ "last_run": "2026-12-24T13:45:06.583229+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
