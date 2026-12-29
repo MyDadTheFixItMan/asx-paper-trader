@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T16:45+11:00",
- "events": 13075,
- "measured": 10843,
+ "updated": "2026-12-29T16:15+11:00",
+ "events": 13113,
+ "measured": 10867,
  "first_day": "2026-07-29",
  "rules": {
   "block": [
@@ -28,13 +28,13 @@
   },
   {
    "category": "Other",
-   "n": 596,
+   "n": 598,
    "avg_gap_pct": 0.41,
    "avg_move_after_open_pct": -0.35,
    "pct_up_after_open": 44.3,
-   "n_gap_up": 294,
-   "gap_up_then_move_pct": -0.18,
-   "gap_up_pct_up": 46.9
+   "n_gap_up": 295,
+   "gap_up_then_move_pct": -0.17,
+   "gap_up_pct_up": 47.1
   },
   {
    "category": "Quarterly report",
