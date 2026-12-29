@@ -278,123 +278,26 @@
   }
  ],
  "day": {
-  "date": "2026-12-24",
-  "phase": "closed",
-  "start_equity": 8813.98,
-  "universe_size": 243,
-  "watchlist": [
-   {
-    "sym": "SSM",
-    "rvol": 6.53,
-    "or_high": 2.1500000953674316,
-    "or_low": 2.130000114440918,
-    "or_open": 2.130000114440918,
-    "or_close": 2.140000104904175,
-    "atr": 0.0482,
-    "gap_pct": 1.43,
-    "news": null
-   },
-   {
-    "sym": "FMG",
-    "rvol": 4.99,
-    "or_high": 14.15999984741211,
-    "or_low": 13.899999618530273,
-    "or_open": 13.899999618530273,
-    "or_close": 14.09000015258789,
-    "atr": 0.3532,
-    "gap_pct": 2.81,
-    "news": {
-     "category": "Results",
-     "headline": "Fortescue Provides Operational Update",
-     "time": "2026-12-24T09:16:30+11:00"
-    }
-   },
-   {
-    "sym": "RRL",
-    "rvol": 3.3,
-    "or_high": 6.789999961853027,
-    "or_low": 6.730000019073486,
-    "or_open": 6.730000019073486,
-    "or_close": 6.760000228881836,
-    "atr": 0.2732,
-    "gap_pct": 1.51,
-    "news": null
-   },
-   {
-    "sym": "JIN",
-    "rvol": 3.08,
-    "or_high": 7.510000228881836,
-    "or_low": 7.465000152587891,
-    "or_open": 7.465000152587891,
-    "or_close": 7.5,
-    "atr": 0.2271,
-    "gap_pct": 0.61,
-    "news": null
-   }
-  ],
-  "entered": [
-   "FMG",
-   "JIN",
-   "RRL"
-  ],
-  "realized": -68.26,
-  "losses_in_row": 1,
+  "date": "2026-12-29",
+  "phase": "waiting_open",
+  "start_equity": 8745.72,
+  "universe_size": 240,
+  "watchlist": [],
+  "entered": [],
+  "realized": 0.0,
+  "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": 1.43,
-  "last_ts": "2026-12-24T14:20:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "13:28 Read 97 price-sensitive ASX announcements; 7 are for shares the bot can trade.",
-   "13:28 Scanned 1836 ASX listings; 242 pass the liquidity and volatility filters.",
-   "Stocks in play: SSM (6.53x), FMG (4.99x, news: Results), RRL (3.3x), JIN (3.08x)",
-   "10:30 BUY 154 FMG @ $14.290, stop $14.110 (breakout above $14.160)",
-   "10:30 BUY 292 JIN @ $7.530, stop $7.450 (breakout above $7.510)",
-   "11:00 BUY 323 RRL @ $6.810, stop $6.730 (breakout above $6.790)",
-   "12:00 SELL 292 JIN @ $7.440 (Stop loss) net $-36.28",
-   "13:35 Hourly news check: 12 new price-sensitive announcements, 0 for shares the bot trades.",
-   "14:35 Hourly news check: 0 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:35 Hourly news check: 5 new price-sensitive announcements, 0 for shares the bot trades.",
-   "16:40 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades.",
-   "16:45 SELL 154 FMG @ $14.380 (End of day exit) net $+3.86",
-   "16:45 SELL 323 RRL @ $6.730 (End of day exit) net $-35.84",
-   "16:45 Day closed. Equity $8,745.72 (-68.26).",
-   "16:45 Daily review done. See 'Learning from losses' on the dashboard.",
-   "16:45 News review done: today's announcements and price reactions recorded."
+   "15:11 Read 37 price-sensitive ASX announcements; 1 are for shares the bot can trade.",
+   "15:11 Scanned 1836 ASX listings; 239 pass the liquidity and volatility filters."
   ],
   "news": {
-   "CDA": {
-    "category": "Acquisition / sale",
-    "headline": "Acquisition Announcement",
-    "time": "2026-12-23T10:02:11+11:00"
-   },
-   "WDS": {
-    "category": "Other",
-    "headline": "Scarborough achieves first cargo",
-    "time": "2026-12-23T10:02:30+11:00"
-   },
-   "PME": {
-    "category": "Acquisition / sale",
-    "headline": "Sale of 755,000 shares each by founders",
-    "time": "2026-12-23T13:38:21+11:00"
-   },
-   "CTD": {
-    "category": "Contract / deal",
-    "headline": "Contract Extension with Queensland Government",
-    "time": "2026-12-23T16:19:57+11:00"
-   },
    "NXT": {
     "category": "Other",
-    "headline": "Class Action",
-    "time": "2026-12-23T18:42:42+11:00"
-   },
-   "CMM": {
-    "category": "Acquisition / sale",
-    "headline": "Acquisition of Shine Project",
-    "time": "2026-12-24T08:21:29+11:00"
-   },
-   "FMG": {
-    "category": "Results",
-    "headline": "Fortescue Provides Operational Update",
-    "time": "2026-12-24T09:16:30+11:00"
+    "headline": "Ackland Proposal - Board Rejects Control Without a Premium",
+    "time": "2026-12-29T08:35:30+11:00"
    }
   },
   "news_rules": {
@@ -408,41 +311,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "FMG": {
-    "pv": 162357683.81293422,
-    "v": 11366229.0,
-    "low": 13.899999618530273,
-    "vwap": 14.284217202814954
-   },
-   "RRL": {
-    "pv": 4403395.116508802,
-    "v": 650023.0,
-    "low": 6.71999979019165,
-    "vwap": 6.774214322429826
-   },
-   "SSM": {
-    "pv": 847370.5082756679,
-    "v": 395995.0,
-    "low": 2.119999885559082,
-    "vwap": 2.139851534175098
-   },
-   "JIN": {
-    "pv": 396211.18381404865,
-    "v": 52882.0,
-    "low": 7.449999809265137,
-    "vwap": 7.492363825385739
-   }
-  },
-  "news_checked_at": "2026-12-24T16:40:06.585477+11:00",
-  "news_today": [],
-  "end_equity": 8745.72,
-  "reviewed": true
+  }
  },
- "status": "Market closed today",
- "last_run": "2026-12-25T13:27:56.656100+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-29T15:11:47.291425+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
