@@ -1,8 +1,51 @@
 {
  "start_capital": 10000,
- "cash": 8745.72,
+ "cash": 4874.35,
  "created": "2026-11-03T12:05:51.257495+11:00",
- "positions": [],
+ "positions": [
+  {
+   "sym": "NHF",
+   "qty": 297,
+   "entry": 7.34,
+   "entry_time": "2026-12-29T10:30:00+11:00",
+   "stop": 7.26,
+   "initial_stop": 7.26,
+   "risk_ps": 0.08,
+   "high": 7.380000114440918,
+   "setup": "orb",
+   "last": 7.369999885559082,
+   "fees": 5.0,
+   "rvol": 7.98,
+   "atr": 0.1307,
+   "stop_note": "initial",
+   "gap_pct": -0.14,
+   "stop_pct": 1.09,
+   "market_pct": 0.67,
+   "news_cat": null,
+   "news_headline": null
+  },
+  {
+   "sym": "SIG",
+   "qty": 607,
+   "entry": 2.77,
+   "entry_time": "2026-12-29T10:45:00+11:00",
+   "stop": 2.73,
+   "initial_stop": 2.73,
+   "risk_ps": 0.04,
+   "high": 2.759999990463257,
+   "setup": "orb",
+   "last": 2.755000114440918,
+   "fees": 5.0,
+   "rvol": 4.03,
+   "atr": 0.0629,
+   "stop_note": "initial",
+   "gap_pct": 0.0,
+   "stop_pct": 1.44,
+   "market_pct": 0.67,
+   "news_cat": null,
+   "news_headline": null
+  }
+ ],
  "daily": [
   {
    "date": "2026-11-03",
@@ -279,19 +322,82 @@
  ],
  "day": {
   "date": "2026-12-29",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 8745.72,
   "universe_size": 240,
-  "watchlist": [],
-  "entered": [],
+  "watchlist": [
+   {
+    "sym": "NHF",
+    "rvol": 7.98,
+    "or_high": 7.320000171661377,
+    "or_low": 7.199999809265137,
+    "or_open": 7.199999809265137,
+    "or_close": 7.309999942779541,
+    "atr": 0.1307,
+    "gap_pct": -0.14,
+    "news": null
+   },
+   {
+    "sym": "FMG",
+    "rvol": 6.43,
+    "or_high": 14.59000015258789,
+    "or_low": 14.380000114440918,
+    "or_open": 14.40999984741211,
+    "or_close": 14.479999542236328,
+    "atr": 0.3832,
+    "gap_pct": 0.07,
+    "news": null
+   },
+   {
+    "sym": "GNG",
+    "rvol": 6.04,
+    "or_high": 8.800000190734863,
+    "or_low": 8.640000343322754,
+    "or_open": 8.640000343322754,
+    "or_close": 8.725000381469727,
+    "atr": 0.2675,
+    "gap_pct": 0.47,
+    "news": null
+   },
+   {
+    "sym": "BRE",
+    "rvol": 4.79,
+    "or_high": 2.5399999618530273,
+    "or_low": 2.390000104904175,
+    "or_open": 2.390000104904175,
+    "or_close": 2.5299999713897705,
+    "atr": 0.1843,
+    "gap_pct": 1.27,
+    "news": null
+   },
+   {
+    "sym": "SIG",
+    "rvol": 4.03,
+    "or_high": 2.75,
+    "or_low": 2.734999895095825,
+    "or_open": 2.740000009536743,
+    "or_close": 2.75,
+    "atr": 0.0629,
+    "gap_pct": 0.0,
+    "news": null
+   }
+  ],
+  "entered": [
+   "NHF",
+   "SIG"
+  ],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": 0.67,
+  "last_ts": "2026-12-29T14:50:00+11:00",
   "log": [
    "15:11 Read 37 price-sensitive ASX announcements; 1 are for shares the bot can trade.",
-   "15:11 Scanned 1836 ASX listings; 239 pass the liquidity and volatility filters."
+   "15:11 Scanned 1836 ASX listings; 239 pass the liquidity and volatility filters.",
+   "Stocks in play: NHF (7.98x), FMG (6.43x), GNG (6.04x), BRE (4.79x), SIG (4.03x)",
+   "10:30 BUY 297 NHF @ $7.340, stop $7.260 (breakout above $7.320)",
+   "10:45 BUY 607 SIG @ $2.770, stop $2.730 (breakout above $2.750)",
+   "15:15 Hourly news check: 9 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "NXT": {
@@ -311,10 +417,45 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  }
+  },
+  "news_refreshed": true,
+  "tracks": {
+   "FMG": {
+    "pv": 64151016.5591593,
+    "v": 4487616.0,
+    "low": 13.949999809265137,
+    "vwap": 14.29512163232311
+   },
+   "SIG": {
+    "pv": 8054028.848970571,
+    "v": 2929252.0,
+    "low": 2.7300000190734863,
+    "vwap": 2.7495172313514065
+   },
+   "NHF": {
+    "pv": 1682460.1398196216,
+    "v": 229659.0,
+    "low": 7.199999809265137,
+    "vwap": 7.325905537425581
+   },
+   "GNG": {
+    "pv": 3059904.63075002,
+    "v": 349039.0,
+    "low": 8.640000343322754,
+    "vwap": 8.766655390228657
+   },
+   "BRE": {
+    "pv": 7776807.637599151,
+    "v": 3183858.0,
+    "low": 2.390000104904175,
+    "vwap": 2.4425736441760755
+   }
+  },
+  "news_checked_at": "2026-12-29T15:15:05.762785+11:00",
+  "news_today": []
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-29T15:11:47.291425+11:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-29T15:15:05.762785+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
