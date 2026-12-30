@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T16:15+11:00",
- "events": 13113,
- "measured": 10867,
+ "updated": "2026-12-30T16:15+11:00",
+ "events": 13162,
+ "measured": 10880,
  "first_day": "2026-07-29",
  "rules": {
   "block": [
@@ -48,10 +48,10 @@
   },
   {
    "category": "Dividend / buy-back",
-   "n": 181,
-   "avg_gap_pct": 0.27,
-   "avg_move_after_open_pct": -0.18,
-   "pct_up_after_open": 41.4,
+   "n": 184,
+   "avg_gap_pct": 0.26,
+   "avg_move_after_open_pct": -0.19,
+   "pct_up_after_open": 40.8,
    "n_gap_up": 88,
    "gap_up_then_move_pct": 0.08,
    "gap_up_pct_up": 46.6
@@ -88,13 +88,13 @@
   },
   {
    "category": "Contract / deal",
-   "n": 117,
-   "avg_gap_pct": 1.36,
-   "avg_move_after_open_pct": -0.62,
-   "pct_up_after_open": 45.3,
-   "n_gap_up": 62,
-   "gap_up_then_move_pct": -0.66,
-   "gap_up_pct_up": 45.2
+   "n": 118,
+   "avg_gap_pct": 1.42,
+   "avg_move_after_open_pct": -0.51,
+   "pct_up_after_open": 45.8,
+   "n_gap_up": 63,
+   "gap_up_then_move_pct": -0.46,
+   "gap_up_pct_up": 46.0
   },
   {
    "category": "Trading halt",
