@@ -287,19 +287,33 @@
  ],
  "day": {
   "date": "2026-12-30",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 8719.39,
   "universe_size": 238,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "GNG",
+    "rvol": 3.1,
+    "or_high": 8.850000381469727,
+    "or_low": 8.760000228881836,
+    "or_open": 8.800000190734863,
+    "or_close": 8.8100004196167,
+    "atr": 0.2654,
+    "gap_pct": 0.11,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": -0.0,
+  "last_ts": "2026-12-30T13:20:00+11:00",
   "log": [
    "13:38 Read 56 price-sensitive ASX announcements; 0 are for shares the bot can trade.",
-   "13:38 Scanned 1836 ASX listings; 237 pass the liquidity and volatility filters."
+   "13:38 Scanned 1836 ASX listings; 237 pass the liquidity and volatility filters.",
+   "Stocks in play: GNG (3.1x)",
+   "13:45 Hourly news check: 7 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {},
   "news_rules": {
@@ -313,10 +327,21 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  }
+  },
+  "news_refreshed": true,
+  "tracks": {
+   "GNG": {
+    "pv": 1698597.34227403,
+    "v": 193854.0,
+    "low": 8.65999984741211,
+    "vwap": 8.762250674600628
+   }
+  },
+  "news_checked_at": "2026-12-30T13:45:06.135650+11:00",
+  "news_today": []
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-30T13:38:39.721258+11:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-30T13:45:06.135650+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
