@@ -316,7 +316,7 @@
   "losses_in_row": 0,
   "no_new_entries": false,
   "market_change_pct": -0.63,
-  "last_ts": "2026-12-31T13:55:00+11:00",
+  "last_ts": "2026-12-31T14:10:00+11:00",
   "log": [
    "13:32 Read 40 price-sensitive ASX announcements; 1 are for shares the bot can trade.",
    "13:32 Scanned 1836 ASX listings; 233 pass the liquidity and volatility filters.",
@@ -355,7 +355,7 @@
   "news_today": []
  },
  "status": "Past the entry cut-off. Managing open trades until the close.",
- "last_run": "2026-12-31T14:30:06.292391+11:00",
+ "last_run": "2026-12-31T14:35:06.142562+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
