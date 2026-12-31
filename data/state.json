@@ -294,41 +294,28 @@
   }
  ],
  "day": {
-  "date": "2026-12-30",
-  "phase": "closed",
+  "date": "2026-12-31",
+  "phase": "waiting_open",
   "start_equity": 8719.39,
-  "universe_size": 238,
-  "watchlist": [
-   {
-    "sym": "GNG",
-    "rvol": 3.1,
-    "or_high": 8.850000381469727,
-    "or_low": 8.760000228881836,
-    "or_open": 8.800000190734863,
-    "or_close": 8.8100004196167,
-    "atr": 0.2654,
-    "gap_pct": 0.11,
-    "news": null
-   }
-  ],
+  "universe_size": 234,
+  "watchlist": [],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": -0.0,
-  "last_ts": "2026-12-30T15:50:00+11:00",
+  "market_change_pct": null,
+  "last_ts": null,
   "log": [
-   "13:38 Read 56 price-sensitive ASX announcements; 0 are for shares the bot can trade.",
-   "13:38 Scanned 1836 ASX listings; 237 pass the liquidity and volatility filters.",
-   "Stocks in play: GNG (3.1x)",
-   "13:45 Hourly news check: 7 new price-sensitive announcements, 0 for shares the bot trades.",
-   "14:45 Hourly news check: 2 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:50 Hourly news check: 1 new price-sensitive announcements, 0 for shares the bot trades.",
-   "15:50 Day closed. Equity $8,719.39 (+0.00).",
-   "16:15 Daily review done. See 'Learning from losses' on the dashboard.",
-   "16:15 News review done: today's announcements and price reactions recorded."
+   "13:32 Read 40 price-sensitive ASX announcements; 1 are for shares the bot can trade.",
+   "13:32 Scanned 1836 ASX listings; 233 pass the liquidity and volatility filters."
   ],
-  "news": {},
+  "news": {
+   "WOW": {
+    "category": "Other",
+    "headline": "Update on Woolworths Group cyber incidents",
+    "time": "2026-12-31T09:40:29+11:00"
+   }
+  },
   "news_rules": {
    "block": [
     "Quarterly report",
@@ -340,23 +327,10 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  },
-  "news_refreshed": true,
-  "tracks": {
-   "GNG": {
-    "pv": 2689271.633864403,
-    "v": 306574.0,
-    "low": 8.65999984741211,
-    "vwap": 8.77201469747729
-   }
-  },
-  "news_checked_at": "2026-12-30T15:50:06.381923+11:00",
-  "news_today": [],
-  "end_equity": 8719.39,
-  "reviewed": true
+  }
  },
- "status": "Day finished. Equity $8,719.39",
- "last_run": "2026-12-30T16:15:06.947149+11:00",
+ "status": "Morning scan done. Waiting for the 10:00 open.",
+ "last_run": "2026-12-31T13:32:16.099231+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
