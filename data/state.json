@@ -295,19 +295,33 @@
  ],
  "day": {
   "date": "2026-12-31",
-  "phase": "waiting_open",
+  "phase": "trading",
   "start_equity": 8719.39,
   "universe_size": 234,
-  "watchlist": [],
+  "watchlist": [
+   {
+    "sym": "GTK",
+    "rvol": 13.41,
+    "or_high": 4.650000095367432,
+    "or_low": 4.579999923706055,
+    "or_open": 4.579999923706055,
+    "or_close": 4.610000133514404,
+    "atr": 0.1657,
+    "gap_pct": -0.43,
+    "news": null
+   }
+  ],
   "entered": [],
   "realized": 0.0,
   "losses_in_row": 0,
   "no_new_entries": false,
-  "market_change_pct": null,
-  "last_ts": null,
+  "market_change_pct": -0.63,
+  "last_ts": "2026-12-31T13:10:00+11:00",
   "log": [
    "13:32 Read 40 price-sensitive ASX announcements; 1 are for shares the bot can trade.",
-   "13:32 Scanned 1836 ASX listings; 233 pass the liquidity and volatility filters."
+   "13:32 Scanned 1836 ASX listings; 233 pass the liquidity and volatility filters.",
+   "Stocks in play: GTK (13.41x)",
+   "13:35 Hourly news check: 5 new price-sensitive announcements, 0 for shares the bot trades."
   ],
   "news": {
    "WOW": {
@@ -327,10 +341,21 @@
     "Exploration / drilling",
     "Acquisition / sale"
    ]
-  }
+  },
+  "news_refreshed": true,
+  "tracks": {
+   "GTK": {
+    "pv": 442880.88929875684,
+    "v": 95977.0,
+    "low": 4.559999942779541,
+    "vwap": 4.61444814172934
+   }
+  },
+  "news_checked_at": "2026-12-31T13:35:06.735134+11:00",
+  "news_today": []
  },
- "status": "Morning scan done. Waiting for the 10:00 open.",
- "last_run": "2026-12-31T13:32:16.099231+11:00",
+ "status": "Past the entry cut-off. Managing open trades until the close.",
+ "last_run": "2026-12-31T13:35:06.735134+11:00",
  "learning": {
   "risk_multiplier": 0.5,
   "blocks": [
